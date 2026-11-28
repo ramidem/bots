@@ -44,7 +44,7 @@ Output shape lives in `templates/`. Parenting fills `parenting-report.md` plus t
 
 ## Model
 
-Claude Haiku 5.5, high effort (2026-11-28, user; automation bot).
+OpenCode DeepSeek V4.1 Flash Free, high effort (2026-11-29, user).
 
 ## Skills
 

@@ -35,7 +35,7 @@ Calendar write with no guest invites. Standing write authority over the user's c
 
 ## Model
 
-Claude Haiku 5.5, high effort (2026-11-28, user; automation bot).
+OpenCode DeepSeek V4.1 Flash Free, high effort (2026-11-29, user).
 
 ## Skills
 
