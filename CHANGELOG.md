@@ -4,6 +4,7 @@ This file records changes to the fleet records.
 
 ## 2026-11
 
+- 2026-11-28: Whole fleet (user), reversing the Grok switch. Cable, Mail Man, Schedule and Parenting (automation bots) on Claude Haiku 5.5, high effort. Agency, Career, Engineering Lead, Grook and Dr Egghead on Claude Sonnet 5.5, medium effort.
 - 2026-11-28: Whole fleet (user). Every live bot set to Grok 4.7, medium effort (was Claude Sonnet 5.5, medium). Cable and Dr Egghead switch when their current turn ends.
 - 2026-11-27: Schedule: apple-calendar-event-edits v2 (names the apple-apps update-event route plus osascript fallback, cuts Pitfalls); profile now says kids' school events go on the Apple Calendar LOML with that skill (user via the bot review).
 - 2026-11-27: srs-card-upgrade v4 (user via Engineering Lead). New docs-link step: an upgraded ml-stack card gets one last line `docs: <url>` from its source note's sources list (never invented; none when the list is empty). Already-upgraded cards get a docs-only pass first, tracked in `docs_checked`. A `priority_deck` state field lets the user pick which deck goes first; otherwise file order. Scope already listed the sql and design-principles decks since v3. Installed on Engineering Lead and the CEO bot.

@@ -24,7 +24,7 @@ Mail only from the vault copies (mail-from-vault); it does not check mail itself
 
 ## Model
 
-Grok 4.7, medium effort (2026-11-28, user).
+Claude Sonnet 5.5, medium effort (2026-11-28, user).
 
 ## Skills
 

@@ -31,7 +31,7 @@ transcript-healthcheck on weekdays exists but stays paused. Absorbed from Dr. Eg
 
 ## Model
 
-Grok 4.7, medium effort (2026-11-28, user).
+Claude Sonnet 5.5, medium effort (2026-11-28, user).
 
 ## Skills
 

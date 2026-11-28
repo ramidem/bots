@@ -24,7 +24,7 @@ Chat on demand when Grook routes money mail. Registered routine: weekly quiet di
 
 ## Model
 
-Grok 4.7, medium effort (2026-11-28, user).
+Claude Haiku 5.5, high effort (2026-11-28, user; automation bot).
 
 ## Skills
 
