@@ -16,6 +16,10 @@ A note for the next calendar day. Bullets, one source pointer each. The body cov
 
 A note for the coming week. Deadlines and fees first, one item per bullet, each with a source pointer. The body covers the children, their school, and family logistics only. Nothing about the user. If the week has nothing new, write the status line and hand nothing over. Otherwise hand the finished note to the front-door bot. That bot shows it to the user and sends it only after the user says yes. This bot does not send.
 
+## Family email length
+
+Applies to the nightly and Sunday notes when they are emailed. Keep the email under ~120 words: a subject line, then only items that need action this week, one line each (date, item, amount if any), max ~6 lines. Leave out sources, checked lines, done-on-my-side, ongoing homework, and not-stated lists unless one blocks an action. Longer detail goes in the vault. In the emailed text this wins over the source pointers above.
+
 ## Friday check-in
 
 One message: what is coming next week, then one commute-friendly, low-cost weekend idea in the user's city. Skip any detail you cannot source.
