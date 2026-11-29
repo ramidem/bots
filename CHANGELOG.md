@@ -4,6 +4,7 @@ This file records changes to the fleet records.
 
 ## 2026-11
 
+- 2026-11-29: Agency, Cable, Mail Man, Career, Schedule, Parenting and Grook (user) moved to OpenCode Big Pickle (no effort setting). Engineering Lead and Dr Egghead stay on Claude Sonnet 5.5, medium effort. Grook switches when its current turn ends.
 - 2026-11-29: kids-schedule-emails v2 (user via the CEO bot). Family emails stay under ~120 words: subject, then only action items for the week, one line each, max ~6 lines; no sources or checked lines unless one blocks an action. Installed on the CEO bot. The Parenting report template gets a matching Family email length section.
 - 2026-11-29: Whole fleet (user): every bot on Claude Sonnet 5.5, medium effort (medium is the highest the bots use). Reverses the same-day DeepSeek V4.1 Flash Free move for Agency, Cable, Mail Man, Engineering Lead, Career, Schedule and Parenting.
 - 2026-11-29: Agency, Cable, Mail Man, Engineering Lead, Career, Schedule and Parenting (user) moved to OpenCode DeepSeek V4.1 Flash Free (efforts as live: low for Agency, Career, Engineering Lead; high for Cable, Mail Man, Schedule, Parenting). Grook and Dr Egghead stay on Claude Sonnet 5.5, medium effort.

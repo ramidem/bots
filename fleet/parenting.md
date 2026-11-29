@@ -44,7 +44,7 @@ Output shape lives in `templates/`. Parenting fills `parenting-report.md` plus t
 
 ## Model
 
-Claude Sonnet 5.5, medium effort (2026-11-29, user).
+OpenCode Big Pickle, no effort setting (2026-11-29, user).
 
 ## Skills
 

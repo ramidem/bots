@@ -24,7 +24,7 @@ Mail only from the vault copies (mail-from-vault); it does not check mail itself
 
 ## Model
 
-Claude Sonnet 5.5, medium effort (2026-11-29, user).
+OpenCode Big Pickle, no effort setting (2026-11-29, user).
 
 ## Skills
 

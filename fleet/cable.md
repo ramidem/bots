@@ -24,7 +24,7 @@ Chat on demand when Grook routes money mail. Registered routine: weekly quiet di
 
 ## Model
 
-Claude Sonnet 5.5, medium effort (2026-11-29, user).
+OpenCode Big Pickle, no effort setting (2026-11-29, user).
 
 ## Skills
 

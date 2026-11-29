@@ -35,7 +35,7 @@ Chat on demand. Registered routines: improve scan daily at 09:45 Manila (added 2
 
 ## Model
 
-Claude Sonnet 5.5, medium effort (2026-11-28, user).
+OpenCode Big Pickle, no effort setting (2026-11-29, user; switches when its current turn ends).
 
 ## Skills
 
