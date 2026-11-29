@@ -16,6 +16,7 @@ This table lists each bot, its one job, and how often it wakes.
 | [Engineering Lead](../fleet/engineering-lead.md) | Writes plans and checks repos, and does not write or review code. | nightly fresh chat at 01:00 | Active |
 | [Site Audit](../fleet/site-audit.md) | Retired on 2026-11-10. Merged into Sales. | none | Retired |
 | [Cable](../fleet/cable.md) | Watches finance from mail and does not track expenses. | weekly quiet digest on Sunday | Active |
+| [Yotikbook](../fleet/yotikbook.md) | Runs Facebook pages for money: original posts, plans and results. | on demand | Active |
 
 Registered routines are the ones that exist on the platform. They stay at least 15 minutes apart. The hourly mail copy is exempt.
 
