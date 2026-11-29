@@ -27,7 +27,7 @@ Short, plain, direct.
 
 ## Wake
 
-Chat on demand. No routine yet. Nookbud SM (nookbud-only social media) reports to it. Quiet when nothing changed.
+Chat on demand. No routine yet. Nookbud SM and Mulat SM (one page or product each) report to it. Quiet when nothing changed.
 
 ## Model
 

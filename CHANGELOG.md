@@ -4,6 +4,7 @@ This file records changes to the fleet records.
 
 ## 2026-11
 
+- 2026-11-30: New bot Mulat SM (user, relayed by Yotikbook): social media for the Mulat Facebook page only, reports to Yotikbook. Drafts only. OpenCode Big Pickle, workspace access, Computer Use off, no routine.
 - 2026-11-30: Reply-length rule (user): a long answer may also be split into several messages of 160 characters max, sent in a row or one after each of the user's replies.
 - 2026-11-30: New standing rule (user): every bot replies in 160 characters max, spaces included. Long detail goes in the notes vault as a link, or one long reply after the user says yes. Added to every live bot's instructions file.
 - 2026-11-29: New bot Nookbud SM (user): social media for the nookbud product only, reports to Yotikbook. Drafts only; no real family details or legal advice. OpenCode Big Pickle, workspace access, Computer Use off, no routine.
