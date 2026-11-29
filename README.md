@@ -17,6 +17,7 @@ Public, generic records of one OpenBot agent fleet. Each file says what that bot
 | [Site Audit](fleet/site-audit.md) | Retired on 2026-11-10. Merged into Sales. | Retired |
 | [Cable](fleet/cable.md) | Watches finance from mail and does not track expenses. | Active |
 | [Yotikbook](fleet/yotikbook.md) | Runs Facebook pages for money: original posts, plans and results. Drafts first; the user approves batches. | Active |
+| [Nookbud SM](fleet/nookbud-sm.md) | Social media for nookbud only. Reports to Yotikbook; drafts first. | Active |
 
 ## What is here
 

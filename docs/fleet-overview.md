@@ -17,6 +17,7 @@ This table lists each bot, its one job, and how often it wakes.
 | [Site Audit](../fleet/site-audit.md) | Retired on 2026-11-10. Merged into Sales. | none | Retired |
 | [Cable](../fleet/cable.md) | Watches finance from mail and does not track expenses. | weekly quiet digest on Sunday | Active |
 | [Yotikbook](../fleet/yotikbook.md) | Runs Facebook pages for money: original posts, plans and results. | on demand | Active |
+| [Nookbud SM](../fleet/nookbud-sm.md) | Social media for nookbud only; reports to Yotikbook. | on demand | Active |
 
 Registered routines are the ones that exist on the platform. They stay at least 15 minutes apart. The hourly mail copy is exempt.
 
