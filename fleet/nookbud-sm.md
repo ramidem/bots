@@ -28,7 +28,7 @@ Chat on demand from Yotikbook. No routine. Quiet when nothing changed.
 
 ## Model and access
 
-OpenCode Big Pickle, no effort setting. Workspace access only, Computer Use off (set at creation, 2026-11-29).
+Claude Sonnet 5.5, medium effort (2026-11-30, user: all bots Claude, Sonnet 5.5 medium is the ceiling). Workspace access only, Computer Use off (set at creation, 2026-11-29).
 
 ## Skills
 

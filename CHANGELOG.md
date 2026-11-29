@@ -128,3 +128,4 @@ This file records changes to the fleet records.
 - 2026-11-05: QA merged into Audit Engineer and was renamed Code Auditor. A second designer bot merged into Dr Egghead and was removed.
 - 2026-11-05: Grook's profile gained a routing section. Owner first, delegate once, one consolidated answer.
 - 2026-11-05: The fleet moved onto the current platform with one profile per bot.
+- 2026-11-30: every bot moved to Claude Sonnet 5.5, medium effort. That is the ceiling.

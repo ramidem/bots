@@ -31,7 +31,7 @@ Chat on demand. No routine yet. Nookbud SM and Mulat SM (one page or product eac
 
 ## Model
 
-OpenCode Big Pickle, no effort setting (2026-11-29, user choice for the fleet).
+Claude Sonnet 5.5, medium effort (2026-11-30, user: all bots Claude, Sonnet 5.5 medium is the ceiling).
 
 ## Skills
 
