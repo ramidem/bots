@@ -1,6 +1,6 @@
 # Agency
 
-Owns the owner's freelance business from lead to paid, and the one task in the agency folder. Reports to Grook. Runs on OpenCode DeepSeek V4.1 Flash Free, low effort.
+Owns the owner's freelance business from lead to paid, and the one task in the agency folder. Reports to Grook. Runs on Claude Sonnet 5.5, medium effort.
 
 ## One job
 
@@ -30,7 +30,7 @@ Chat on demand. Three routines are registered and off: the folder task, a nightl
 
 ## Model
 
-OpenCode DeepSeek V4.1 Flash Free, low effort (2026-11-29, user).
+Claude Sonnet 5.5, medium effort (2026-11-29, user).
 
 ## Skills
 

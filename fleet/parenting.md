@@ -44,7 +44,7 @@ Output shape lives in `templates/`. Parenting fills `parenting-report.md` plus t
 
 ## Model
 
-OpenCode DeepSeek V4.1 Flash Free, high effort (2026-11-29, user).
+Claude Sonnet 5.5, medium effort (2026-11-29, user).
 
 ## Skills
 

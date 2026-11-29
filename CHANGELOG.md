@@ -4,6 +4,7 @@ This file records changes to the fleet records.
 
 ## 2026-11
 
+- 2026-11-29: Whole fleet (user): every bot on Claude Sonnet 5.5, medium effort (medium is the highest the bots use). Reverses the same-day DeepSeek V4.1 Flash Free move for Agency, Cable, Mail Man, Engineering Lead, Career, Schedule and Parenting.
 - 2026-11-29: Agency, Cable, Mail Man, Engineering Lead, Career, Schedule and Parenting (user) moved to OpenCode DeepSeek V4.1 Flash Free (efforts as live: low for Agency, Career, Engineering Lead; high for Cable, Mail Man, Schedule, Parenting). Grook and Dr Egghead stay on Claude Sonnet 5.5, medium effort.
 - 2026-11-28: Whole fleet (user), reversing the Grok switch. Cable, Mail Man, Schedule and Parenting (automation bots) on Claude Haiku 5.5, high effort. Agency, Career, Engineering Lead, Grook and Dr Egghead on Claude Sonnet 5.5, medium effort.
 - 2026-11-28: Whole fleet (user). Every live bot set to Grok 4.7, medium effort (was Claude Sonnet 5.5, medium). Cable and Dr Egghead switch when their current turn ends.

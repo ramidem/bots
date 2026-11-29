@@ -35,7 +35,7 @@ Chat on demand. One routine: a nightly fresh chat at 01:00 that sends nothing.
 
 ## Model
 
-OpenCode DeepSeek V4.1 Flash Free, low effort (2026-11-29, user).
+Claude Sonnet 5.5, medium effort (2026-11-29, user).
 
 ## Skills
 
