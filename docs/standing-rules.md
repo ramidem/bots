@@ -10,6 +10,7 @@ Every bot in the fleet follows these rules.
 6. Routines stay quiet when nothing changed.
 7. Resolve a short request that fits two targets (repos, files, recipients) from recent context, or ask one question before acting. Name the target in the first line of the reply.
 8. Engineering work: bots write specs, PRDs and TODOs, never code. Writing and reviewing code is T3. Never merge, deploy, force-push or change secrets without an explicit yes.
+9. Every reply is 160 characters max, spaces included, however important it is (the user, 2026-11-30). Same for messages to other bots. To explain or prove a point, put the detail in the notes vault and send the link, or ask the user for one long reply and send it only after the yes.
 9. Use a connector, API or CLI before a browser.
 9a. Browser tabs: close every tab you opened once the task no longer needs it, and check the tab list before ending a turn or routine run. Keep one open only for a pending sign-in or takeover, a still-running task, or when the user wants it kept. A shared skill holds the rule.
 10. Reuse an existing bot before creating one. New bots only after the user says yes.
