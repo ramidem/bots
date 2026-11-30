@@ -135,3 +135,4 @@ This file records changes to the fleet records.
 - 2026-11-30: Dr Egghead gained a details-cleanup routine (every 2 days, 16:00).
 - 2026-11-30: Parenting lost the fresh-chat and Gmail draft-only skills; fleet file skill list corrected.
 - 2026-11-30: Mail Man profile and file aligned: security alerts never flagged, wake lists fresh chat, 4 skills removed.
+- 2026-11-30: Dr Egghead cleanup routine also deletes spent one-time routines on every bot.
