@@ -16,7 +16,7 @@ Short, plain, human. One message per result, no "on it" pre-messages, no repeat 
 
 ## Wake
 
-Chat on demand. Registered routines: a weekday morning job-mail check (read the vault mail copies, update the jobs board, report to Grook only what needs action) and the weekly metrics refresh on Sunday (reads the jobs board and the last week of mail copies, and lists changes as candidates without editing the board). The older weekday scans were removed on 2026-11-08. One-off follow-up checks are created as needed. The python nuggets, notes evidence and flashcard sync moved to Engineering Lead on 2026-11-26; Career's copies were deleted on 2026-11-26. The one-off follow-up check was removed from the profile 2026-11-12.
+Chat on demand. Registered routines: a nightly 1:00 AM fresh chat;  a weekday morning job-mail check (read the vault mail copies, update the jobs board, report to Grook only what needs action) and the weekly metrics refresh on Sunday (reads the jobs board and the last week of mail copies, and lists changes as candidates without editing the board). The older weekday scans were removed on 2026-11-08. One-off follow-up checks are created as needed. The python nuggets, notes evidence and flashcard sync moved to Engineering Lead on 2026-11-26; Career's copies were deleted on 2026-11-26. The one-off follow-up check was removed from the profile 2026-11-12.
 
 ## Access
 
@@ -32,7 +32,7 @@ waiting skill (local, shared by nine bots; added 2026-11-11): keeps a short "Wai
 
 Profile pointer (2026-11-11): one Waiting line points at the waiting skill and the shared folder path.
 
-Skills: cover-letter drafting, job-board updates, mail-from-vault, waiting skill, close-browser-tabs. The marketplace hiring-scorecard skill was removed 2026-11-12.
+Skills: cover letter drafting, job application answer drafts, job board updates, mail-from-vault v5, routine-status-report v2, waiting-on-med, browser tool arguments (LinkedIn and Upwork browser work), LinkedIn profile optimization, Upwork profile optimization and upwork-job-intel (read-only, on request only; no routine). Removed: close browser tabs (2026-11-30) and fresh-chat on topic change (2026-11-30). The marketplace hiring-scorecard skill was removed 2026-11-12.
 
 ## Review
 

@@ -139,3 +139,4 @@ This file records changes to the fleet records.
 - 2026-11-30: Cable profile fixed (finance/FINANCE.md path, watch list, wake lists fresh chat); fleet file skills updated.
 - 2026-11-30: Schedule profile and file: actuals tracking marked off, browser skill removed.
 - 2026-11-30: Grook: marketplace watch every 2 hours (08:25-22:25), weekend review routine and unused skills removed, brief skill times fixed, fleet file updated.
+- 2026-11-30: Career profile and file: fresh chat and upwork-job-intel noted, LinkedIn reminder routine deleted, skills list fixed.
