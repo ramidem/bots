@@ -141,3 +141,4 @@ This file records changes to the fleet records.
 - 2026-11-30: Grook: marketplace watch every 2 hours (08:25-22:25), weekend review routine and unused skills removed, brief skill times fixed, fleet file updated.
 - 2026-11-30: Career profile and file: fresh chat and upwork-job-intel noted, LinkedIn reminder routine deleted, skills list fixed.
 - 2026-11-30: Kids schedule moved from Apple LOML to the Google LOML calendar; Schedule and Parenting use calma-calendar-writes v5; apple-calendar-event-edits removed from Schedule.
+- 2026-11-30: Parenting profile and file: kids events go on the Google calendar LOML, not Apple.

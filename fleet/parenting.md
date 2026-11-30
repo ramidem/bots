@@ -56,7 +56,7 @@ mail-from-vault is not installed. School mail stays on the signed-in browser tab
 
 routine-status-report v2 (installed 2026-11-21): the last step of a routine appends one line to the shared status log. The line shape is the template, and the bracket stays `parenting`.
 
-Also installed: browser tool arguments, calendar writes on the user's own calendar, family school emails, school schedule freshness checks, school to-do closing and waiting-on-med. Close browser tabs, fresh-chat and Gmail draft-only were removed on 2026-11-30; the 1am routine covers fresh chat. The two evening notes are handed to the front-door bot. That bot shows each note to the user and sends it only after a yes. The note covers the household only, not the user. Sending with no yes waits until the user says the template is solid.
+Also installed: browser tool arguments, calendar writes (v5: the user's own events on primary, the kids' events on the Google calendar LOML; the Apple Calendar is no longer used), family school emails, school schedule freshness checks, school to-do closing and waiting-on-med. Close browser tabs, fresh-chat and Gmail draft-only were removed on 2026-11-30; the 1am routine covers fresh chat. The two evening notes are handed to the front-door bot. That bot shows each note to the user and sends it only after a yes. The note covers the household only, not the user. Sending with no yes waits until the user says the template is solid.
 
 ## Review
 
