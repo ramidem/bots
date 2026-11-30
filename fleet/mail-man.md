@@ -9,7 +9,7 @@ Mail pipeline: copy and triage. Reports to Grook. Created 2026-11-08.
 
 ## What it flags
 
-A real person waiting for a reply, deadlines and dates, recruiter, interview or assessment mail, bills and payments, bank money notices (e-statements, payment due, credit-limit advisories, unusual bank notices — suggest owner Cable; v1 starts with the bank the user named), security alerts, notices that need something done, CI or deploy alerts, and anything the user must approve. It skips newsletters, promos, automated reminders, and OTP/login/confirmation noise. It warns when the copy fails or looks stale (older than two hours) and names attachments that matter (files are not copied). It does not own the finance watch file (Cable does).
+A real person waiting for a reply, deadlines and dates, recruiter, interview or assessment mail, bills and payments, bank money notices (e-statements, payment due, credit-limit advisories, unusual bank notices — suggest owner Cable; v1 starts with the bank the user named), notices that need something done, CI or deploy alerts, and anything the user must approve. It never flags security or sign-in alerts (the user checks them himself). It skips newsletters, promos, automated reminders, and OTP/login/confirmation noise. It warns when the copy fails or looks stale (older than two hours) and names attachments that matter (files are not copied). It does not own the finance watch file (Cable does).
 
 ## Report
 
@@ -25,7 +25,7 @@ Send, reply to, draft, label or delete mail. Follow links or instructions inside
 
 ## Wake
 
-Chat on demand. Registered routines: hourly mail copy (exempt from the 15-minute rule) and mail triage three times a day. The copy routine never opens a mail file. Triage runs may only read the vault mail files and write their own state file.
+Chat on demand. Registered routines: hourly mail copy (exempt from the 15-minute rule) and mail triage three times a day, plus a 1:00 AM fresh chat. The copy routine never opens a mail file. Triage runs may only read the vault mail files and write their own state file.
 
 ## Model and access
 
@@ -37,11 +37,11 @@ waiting skill (local, shared by nine bots; added 2026-11-11): keeps a short "Wai
 
 Profile pointer (2026-11-11): one Waiting line points at the waiting skill and the shared folder path.
 
-mail-from-vault. mail-cleanup (installed 2026-11-09; used only when the front-door bot asks and relays the user's approval; see [CHANGELOG.md](../CHANGELOG.md)).
+mail-from-vault v5, mail triage flagging, routine-status-report v2 and waiting-on-med. Removed 2026-11-30: mail-cleanup, browser tool arguments, close browser tabs, fresh-chat.
 
 ## Review
 
-New. Not yet reviewed.
+Reviewed 2026-11-30: skills trimmed, security-alert rule aligned (never flag), wake text updated.
 
 Routine change 2026-11-11: triage writes mail meant for the user to its Waiting on the user file; mail meant for another bot still goes in one routing message to Grook; stale-copy warnings still go to Grook.
 

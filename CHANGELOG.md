@@ -134,3 +134,4 @@ This file records changes to the fleet records.
 - 2026-11-30: reply standard revised: 160 default, details in the shared details folder, decision and result formats.
 - 2026-11-30: Dr Egghead gained a details-cleanup routine (every 2 days, 16:00).
 - 2026-11-30: Parenting lost the fresh-chat and Gmail draft-only skills; fleet file skill list corrected.
+- 2026-11-30: Mail Man profile and file aligned: security alerts never flagged, wake lists fresh chat, 4 skills removed.
