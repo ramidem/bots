@@ -43,7 +43,7 @@ waiting skill (local, shared by nine bots; added 2026-11-11): keeps a short "Wai
 
 Profile pointer (2026-11-11): one Waiting line points at the waiting skill and the shared folder path.
 
-mail-from-vault v5, apple-calendar-event-edits v2, calma-calendar-writes v4, routine-status-report v2 and waiting-on-med. Removed 2026-11-30: browser tool arguments (it uses no browser).
+mail-from-vault v5, calma-calendar-writes v5, routine-status-report v2 and waiting-on-med. Removed 2026-11-30: browser tool arguments (it uses no browser) and apple-calendar-event-edits (Apple Calendar is no longer used for the kids).
 
 ## Review
 
@@ -56,9 +56,9 @@ Reviewed 2026-11-30: skills trimmed, planned-vs-actual wording removed from prof
 ## Calendar rule
 - Before proposing or booking any time, read Shared/CALENDAR-RULES.md: the user is free except pick-up, drop-off and salah; a 🚸 event means no new scheduled item, only light work like email or reading. (Live profile carries a one-line version.)
 
-Calendar skills (2026-11-25): Calendar event cleanup removed (Google-only, did not know kids events live on LOML). Calma calendar writes v4 installed instead; it covers delete and duplicate cleanup for the user own Google events only.
+Calendar skills (2026-11-30): the user moved the kids' schedule from the Apple Calendar to the Google calendar LOML (renamed from Actual). Calma calendar writes v5 writes the user's own events to primary and the kids' events to LOML. Calendar event cleanup was removed on 2026-11-25.
 
-Apple Calendar event edits v2 (2026-11-27, user via the bot review): names the apple-apps update-event tool as the route with an osascript fallback, and drops the repeated Pitfalls block. Profile now says kids' school events go on the Apple Calendar "LOML" with that skill; the profile line "not with a daily plan" was cut for length.
+Apple Calendar event edits was removed on 2026-11-30 when the kids' schedule moved to Google LOML.
 
 ## Notes vault rules
 
