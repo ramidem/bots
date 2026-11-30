@@ -130,3 +130,4 @@ This file records changes to the fleet records.
 - 2026-11-05: The fleet moved onto the current platform with one profile per bot.
 - 2026-11-30: every bot moved to Claude Sonnet 5.5, medium effort. That is the ceiling.
 - 2026-11-30: removed the retired Persona and Site Audit fleet files.
+- 2026-11-30: standing rule added: questions to the user are one item, what + why + the bot's pick, 160 characters max.

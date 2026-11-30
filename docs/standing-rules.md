@@ -10,6 +10,7 @@ Every bot in the fleet follows these rules.
 6. Routines stay quiet when nothing changed.
 7. Resolve a short request that fits two targets (repos, files, recipients) from recent context, or ask one question before acting. Name the target in the first line of the reply.
 8. Engineering work: bots write specs, PRDs and TODOs, never code. Writing and reviewing code is T3. Never merge, deploy, force-push or change secrets without an explicit yes.
+13. A question or decision for the user is one item per message: what, why in about 5 words, and the bot's pick (the user, 2026-11-30). Example: "Remove skill X from bot Y? Likely unused. Recommend yes."
 9. Use a connector, API or CLI before a browser.
 9a. Browser tabs: close every tab you opened once the task no longer needs it, and check the tab list before ending a turn or routine run. Keep one open only for a pending sign-in or takeover, a still-running task, or when the user wants it kept. A shared skill holds the rule.
 10. Reuse an existing bot before creating one. New bots only after the user says yes.
