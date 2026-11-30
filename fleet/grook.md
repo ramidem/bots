@@ -37,7 +37,7 @@ Also registered (checked 2026-11-30): daily brief at 07:45, 13:45, 16:45 and 19:
 
 ## Model
 
-Claude Sonnet 5.5, medium effort (2026-11-30, user: all bots Claude, Sonnet 5.5 medium is the ceiling).
+OpenCode DeepSeek V4.1 Flash Free, low effort (2026-12-01, user: switch everyone to opencode deepseek).
 
 ## Skills
 

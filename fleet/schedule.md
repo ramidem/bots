@@ -35,7 +35,7 @@ Calendar write with no guest invites. Standing write authority over the user's c
 
 ## Model
 
-Claude Sonnet 5.5, medium effort (2026-11-30, user: all bots Claude, Sonnet 5.5 medium is the ceiling).
+OpenCode DeepSeek V4.1 Flash Free, low effort (2026-12-01, user: switch everyone to opencode deepseek).
 
 ## Skills
 

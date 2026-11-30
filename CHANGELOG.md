@@ -2,6 +2,10 @@
 
 This file records changes to the fleet records.
 
+## 2026-12
+
+- 2026-12-01: Whole fleet (user): every live bot moved to OpenCode DeepSeek V4.1 Flash Free, low effort (was Claude Sonnet 5.5, medium). A one-time routine reverts everyone to Claude Sonnet 5.5 at 11:09 on 2026-12-01. Sales (paused) and retired bots unchanged.
+
 ## 2026-11
 
 - 2026-11-30: New bot Mulat SM (user, relayed by Yotikbook): social media for the Mulat Facebook page only, reports to Yotikbook. Drafts only. OpenCode Big Pickle, workspace access, Computer Use off, no routine.

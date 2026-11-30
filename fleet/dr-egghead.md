@@ -32,7 +32,7 @@ transcript-healthcheck on weekdays exists but stays paused. Absorbed from Dr. Eg
 
 ## Model
 
-Claude Sonnet 5.5, medium effort (2026-11-28, user).
+OpenCode DeepSeek V4.1 Flash Free, low effort (2026-12-01, user: switch everyone to opencode deepseek).
 
 ## Skills
 
