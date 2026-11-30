@@ -12,9 +12,7 @@ Public, generic records of one OpenBot agent fleet. Each file says what that bot
 | [Sales](fleet/sales.md) | Deleted on 2026-11-25. The lead-to-paid job sits on Agency. | Retired |
 | [Agency](fleet/agency.md) | Lead to paid, lead website audits, and the one task in the agency folder. Routines off. | Active |
 | [Parenting](fleet/parenting.md) | Handles household logistics. | Active |
-| [Persona](fleet/persona.md) | Retired on 2026-11-11. The user deleted this bot. | Retired |
 | [Engineering Lead](fleet/engineering-lead.md) | Writes plans and checks repos, and does not write or review code. | Active |
-| [Site Audit](fleet/site-audit.md) | Retired on 2026-11-10. Merged into Sales. | Retired |
 | [Cable](fleet/cable.md) | Watches finance from mail and does not track expenses. | Active |
 | [Yotikbook](fleet/yotikbook.md) | Runs Facebook pages for money: original posts, plans and results. Drafts first; the user approves batches. | Active |
 | [Nookbud SM](fleet/nookbud-sm.md) | Social media for nookbud only. Reports to Yotikbook; drafts first. | Active |

@@ -129,3 +129,4 @@ This file records changes to the fleet records.
 - 2026-11-05: Grook's profile gained a routing section. Owner first, delegate once, one consolidated answer.
 - 2026-11-05: The fleet moved onto the current platform with one profile per bot.
 - 2026-11-30: every bot moved to Claude Sonnet 5.5, medium effort. That is the ceiling.
+- 2026-11-30: removed the retired Persona and Site Audit fleet files.

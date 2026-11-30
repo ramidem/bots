@@ -12,9 +12,7 @@ This table lists each bot, its one job, and how often it wakes.
 | [Sales](../fleet/sales.md) | Paused. The lead-to-paid job now sits on Agency. Not deleted. | Monday lead scan, Saturday lesson, nightly fresh chat (all paused 2026-11-23; not copied) | Paused |
 | [Agency](../fleet/agency.md) | Lead to paid, lead website audits, and the one task in the agency folder. | folder task, nightly fresh chat, old weekly nudge (all off) | Active |
 | [Parenting](../fleet/parenting.md) | Handles household logistics. | weekday digest, noon mail save, nightly email, Sunday week-ahead, Friday check-in, monthly note, weekly cleanup, fresh chat | Active |
-| [Persona](../fleet/persona.md) | Retired on 2026-11-11. The user deleted this bot. | none | Retired |
 | [Engineering Lead](../fleet/engineering-lead.md) | Writes plans and checks repos, and does not write or review code. | nightly fresh chat at 01:00 | Active |
-| [Site Audit](../fleet/site-audit.md) | Retired on 2026-11-10. Merged into Sales. | none | Retired |
 | [Cable](../fleet/cable.md) | Watches finance from mail and does not track expenses. | weekly quiet digest on Sunday | Active |
 | [Yotikbook](../fleet/yotikbook.md) | Runs Facebook pages for money: original posts, plans and results. | on demand | Active |
 | [Nookbud SM](../fleet/nookbud-sm.md) | Social media for nookbud only; reports to Yotikbook. | on demand | Active |
