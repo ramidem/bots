@@ -32,11 +32,11 @@ waiting skill (local, shared by nine bots; added 2026-11-11): keeps a short "Wai
 
 Profile pointer (2026-11-11): one Waiting line points at the waiting skill and the shared folder path.
 
-mail-from-vault, books-watch.
+mail-from-vault v5, books-watch v5, routine-status-report v2, waiting-on-med and browser tool arguments. Removed earlier: close browser tabs and the finance ledger skills.
 
 ## Review
 
-New. Renamed Books → Cable 2026-11-09. FINANCE moved to finance/ 2026-11-25. Not yet reviewed.
+New. Renamed Books → Cable 2026-11-09. FINANCE moved to finance/ 2026-11-25. Reviewed 2026-11-30: profile path and watch list fixed.
 
 Routine change 2026-11-11: the weekly digest now syncs open Action needed rows to its Waiting on the user file instead of messaging Grook.
 
