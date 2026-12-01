@@ -30,7 +30,7 @@ Chat on demand. Three routines are registered and off: the folder task, a nightl
 
 ## Model
 
-OpenCode DeepSeek V4.1 Flash Free, low effort (2026-12-01, user: switch everyone to opencode deepseek).
+Claude Sonnet 5.5, medium effort (2026-12-01, user: back to Claude after the DeepSeek test).
 
 ## Skills
 

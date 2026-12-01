@@ -24,7 +24,7 @@ Chat on demand when Grook routes money mail. Registered routine: weekly quiet di
 
 ## Model
 
-OpenCode DeepSeek V4.1 Flash Free, low effort (2026-12-01, user: switch everyone to opencode deepseek).
+Claude Sonnet 5.5, medium effort (2026-12-01, user: back to Claude after the DeepSeek test).
 
 ## Skills
 

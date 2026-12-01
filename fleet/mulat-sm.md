@@ -28,7 +28,7 @@ Chat on demand from Yotikbook. No routine. Quiet when nothing changed.
 
 ## Model and access
 
-OpenCode DeepSeek V4.1 Flash Free, low effort (2026-12-01, user: switch everyone to opencode deepseek). Workspace access only, Computer Use off.
+Claude Sonnet 5.5, medium effort (2026-12-01, user: back to Claude after the DeepSeek test). Workspace access only, Computer Use off.
 
 ## Skills
 

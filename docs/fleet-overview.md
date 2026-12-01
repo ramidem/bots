@@ -20,4 +20,4 @@ This table lists each bot, its one job, and how often it wakes.
 
 Registered routines are the ones that exist on the platform. They stay at least 15 minutes apart. The hourly mail copy is exempt.
 
-Every live bot runs OpenCode DeepSeek V4.1 Flash Free at low effort (2026-12-01, user: switch everyone to opencode deepseek). Retired bots are unchanged. T3 and pstack were not moved.
+Every live bot runs Claude (2026-12-01, user): Mail Man, Schedule and Parenting on Haiku 5.5 at high effort, all others on Sonnet 5.5 at medium effort. Retired bots are unchanged. T3 and pstack were not moved.
