@@ -41,7 +41,7 @@ Claude Sonnet 5.5, medium effort (2026-12-01, user: back to Claude after the Dee
 
 ## Skills
 
-Installed 2026-11-30: improve-scan, hourly-nudge (paused routine; the user wants it kept), daily-brief-write v10 (times 07:45/13:45/16:45/19:45), daily-brief-archive, agent-message-sending v2, kids schedule emails, marketplace buyer reply drafts, browser tool arguments (used by the marketplace watch), mail-from-vault v5 and routine-status-report v2. Removed 2026-11-30: n8n, Anki sync and srs-card-upgrade skills, fresh-chat on topic change.
+Installed 2026-11-30: improve-scan, hourly-nudge (paused routine; the user wants it kept), daily-brief-write v10 (times 07:45/13:45/16:45/19:45), daily-brief-archive v6 (times fixed to 07:45/13:45/16:45/19:45), agent-message-sending v2, kids schedule emails, marketplace buyer reply drafts, browser tool arguments (used by the marketplace watch), mail-from-vault v5 and routine-status-report v2. Removed 2026-11-30: n8n, Anki sync and srs-card-upgrade skills, fresh-chat on topic change.
 
 ## Access
 
