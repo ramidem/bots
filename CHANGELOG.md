@@ -7,6 +7,7 @@ This file records changes to the fleet records.
 - 2026-12-01: Whole fleet (user): every live bot moved to OpenCode DeepSeek V4.1 Flash Free, low effort (was Claude Sonnet 5.5, medium). A one-time routine reverts everyone to Claude Sonnet 5.5 at 11:09 on 2026-12-01. Sales (paused) and retired bots unchanged.
 - 2026-12-01: Whole fleet (user): back on Claude. Mail Man, Schedule and Parenting on Haiku 5.5 high; the other nine on Sonnet 5.5 medium. The 11:09 revert routine was deleted (superseded).
 - 2026-12-01: Cable and Career also moved to Haiku 5.5 high (user).
+- 2026-12-02: Grook hourly-nudge v13 and daily-brief-write v11 (user via the CEO bot): the pending list gains a first "Done" column (`[ ]`, the user ticks `[x]`); Item is column 2. A ticked row is treated as done on the next sync (cleared, removed); the brief ignores ticked rows. Installed on the CEO bot.
 - 2026-12-01: Grook daily-brief-archive v6: brief times fixed to 07:45, 13:45, 16:45, 19:45.
 
 ## 2026-11
