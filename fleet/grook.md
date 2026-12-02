@@ -27,7 +27,7 @@ Plain, warm, direct, short. Pushes back honestly. For a simple question, answers
 
 ## Pending list
 
-Keeps one private file of everything the user owes, sorted into four tiers (P1 now, P2 soon, P3 later, P4 someday). Most rows come from the bots' own "Waiting on the user" files in a shared folder (one file per bot, one line per item with a stable id); the hourly nudge reads them with no bot turns. The file also keeps a short "Fallback sources" list (a path and a one-line rule per source: the job board, the user's own notes in the daily brief, and the mail copies) that is read only when no bot item is eligible, and it is easy to extend. The nudge prefers bot items. When the user says done or drop, the item is removed from the list, its waiting line is deleted, its id goes in a shared cleared list, matching lines in the daily brief are cleared, and the Career or Cable bot is told to update the job board or finance file when that is the source. Snooze changes only the pending list. Local skill `hourly-nudge` (v13: first column "Done" with `[ ]`; the user ticks `[x]` and the next sync clears the row; Item is column 2). The file lives in the agent's own folder and is never published.
+Keeps one private file of everything the user owes, sorted into four tiers (P1 now, P2 soon, P3 later, P4 someday). Most rows come from the bots' own "Waiting on the user" files in a shared folder (one file per bot, one line per item with a stable id); the hourly nudge reads them with no bot turns. The file also keeps a short "Fallback sources" list (a path and a one-line rule per source: the job board, the user's own notes in the daily brief, and the mail copies) that is read only when no bot item is eligible, and it is easy to extend. The nudge prefers bot items. When the user says done or drop, the item is removed from the list, its waiting line is deleted, its id goes in a shared cleared list, matching lines in the daily brief are cleared, and the Career or Cable bot is told to update the job board or finance file when that is the source. Snooze changes only the pending list. Local skill `hourly-nudge` (v14: first column "Done" with `[ ]`, last column "Note" typed by the user and never overwritten; the user ticks `[x]` and the next sync clears the row; Item is column 2). The file lives in the agent's own folder and is never published.
 
 ## Wake
 
@@ -41,7 +41,7 @@ Claude Sonnet 5.5, medium effort (2026-12-01, user: back to Claude after the Dee
 
 ## Skills
 
-Installed 2026-11-30: improve-scan, hourly-nudge v13 (paused routine; the user wants it kept), daily-brief-write v11 (times 07:45/13:45/16:45/19:45), daily-brief-archive v6 (times fixed to 07:45/13:45/16:45/19:45), agent-message-sending v2, kids schedule emails, marketplace buyer reply drafts, browser tool arguments (used by the marketplace watch), mail-from-vault v5 and routine-status-report v2. Removed 2026-11-30: n8n, Anki sync and srs-card-upgrade skills, fresh-chat on topic change.
+Installed 2026-11-30: improve-scan, hourly-nudge v14 (paused routine; the user wants it kept), daily-brief-write v12 (times 07:45/13:45/16:45/19:45), daily-brief-archive v6 (times fixed to 07:45/13:45/16:45/19:45), agent-message-sending v2, kids schedule emails, marketplace buyer reply drafts, browser tool arguments (used by the marketplace watch), mail-from-vault v5 and routine-status-report v2. Removed 2026-11-30: n8n, Anki sync and srs-card-upgrade skills, fresh-chat on topic change.
 
 ## Access
 
