@@ -47,6 +47,10 @@ PR Follow-up stays limited to tracking and classifying pull requests. The instal
 
 Not installed: mail-from-vault (reading mail belongs to Mail Man; the mail copy script stays a spec for T3 Code). The coding skills (pstack, secure-code-guidance, Bug Triage) were removed on 2026-11-08 because code is written by T3 Code. They are planned to move to the T3 side and the repos' agent instructions (not done yet).
 
+## Python course merged into DSA (2026-12-04)
+
+User asked. The daily python nuggets routine is paused. The daily DSA challenge (07:00) is the one learning routine for programming languages (python, typescript, java, rust, go). The 06:15 notes run now only logs lapsing cards and rebuilds the notes index; it no longer reads a project repo. The two python outlines moved to the vault archive. This replaces the python parts of the tech learning section below.
+
 ## Review
 
 Reviewed. Target-check line added. Took over audits and deploy checks on 2026-11-08.

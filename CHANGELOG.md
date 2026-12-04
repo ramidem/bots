@@ -4,6 +4,7 @@ This file records changes to the fleet records.
 
 ## 2026-12
 
+- 2026-12-04: Engineering Lead (user): python nuggets routine merged into the daily DSA challenge and paused; the notes-evidence run now only logs lapsing cards and rebuilds the index; one profile line updated.
 - 2026-12-03: Grook marketplace watch routine paused (user).
 - 2026-12-03: Dr Egghead (user): the 160-character reply cap applies to regular chat; bot reviews and skill reviews are exempt.
 - 2026-12-01: Whole fleet (user): every live bot moved to OpenCode DeepSeek V4.1 Flash Free, low effort (was Claude Sonnet 5.5, medium). A one-time routine reverts everyone to Claude Sonnet 5.5 at 11:09 on 2026-12-01. Sales (paused) and retired bots unchanged.
