@@ -30,7 +30,7 @@ Chat on demand. Registered routines:
 - skill health every 3 days (read-only review of every bot's skills: unused, overlapping, stale, off-job, mergeable, delete candidates; reports only when it finds something; changes nothing without the user's yes; state in skill-health-state.json)
 - daily records sync (paused; records are committed and pushed at once when a directive changes)
 - weekly status-log cleanup on Sundays at 05:00
-- cleanup every 2 days at 15:00 (deletes shared details files older than 4 days and one-time routines that already ran, on every bot; quiet when none)
+- cleanup every 2 days at 15:00 (shared details files older than 4 days; transfer folders and loose shared files older than 14 days; important ones are archived first; plus one-time routines that already ran, on every bot; quiet when nothing to do)
 
 transcript-healthcheck on weekdays exists but stays paused. Absorbed from Dr. Eggbot 2026-11-10 (Eggbot deleted).
 

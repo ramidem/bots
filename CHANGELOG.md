@@ -4,6 +4,7 @@ This file records changes to the fleet records.
 
 ## 2026-12
 
+- 2026-12-05: Dr Egghead (user): the 2-day cleanup now also removes transfer folders and loose shared files older than 14 days, and archives important files before deleting.
 - 2026-12-04: Engineering Lead (user): the finished exam reviewer skill uninstalled and its paused routine deleted; the reviewer notes stay in the vault.
 - 2026-12-04: Engineering Lead (user): python nuggets routine merged into the daily DSA challenge and paused; the notes-evidence run now only logs lapsing cards and rebuilds the index; one profile line updated.
 - 2026-12-03: Grook marketplace watch routine paused (user).
