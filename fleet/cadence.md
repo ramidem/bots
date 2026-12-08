@@ -46,34 +46,34 @@ Times are Manila. The routines came from the bots merged into Grook on 2026-12-0
 
 | name | schedule (cron + time zone) | what it does | when it stays quiet | status |
 |---|---|---|---|---|
-| mail-copy [mail man] | `0 * * * *`, Manila | copies mail into the notes vault (exempt from the 15-minute rule) | always | active |
+| mail-copy | `0 * * * *`, Manila | copies mail into the notes vault (exempt from the 15-minute rule) | always | active |
 | fresh-chat-1am | `0 1 * * *`, Manila | starts a fresh chat | always | active |
-| bujou-change-watch [engineering lead] | `50 2,5,8,11,14,17,20,23 * * *`, Manila | watches the notes vault for changes | nothing changed | active |
-| family-schedule-check-morning [schedule] | `25 5 * * *`, Manila | checks the family schedule | nothing changed | active |
-| notes-evidence [engineering lead] | `15 6 * * *`, Manila | notes evidence | nothing changed | active |
-| weekday-family-digest [parenting] | `45 6 * * 1-5`, Manila | family digest | nothing changed | active |
-| dsa-daily-release [engineering lead] | `0 7 * * *`, Manila | daily DSA release | nothing changed | active |
-| srs-sync-daily [engineering lead] | `30 7 * * *`, Manila | flashcard sync | nothing changed | active |
-| job-mail-check-morning [career] | `40 8 * * 1-5`, Manila | job mail check | nothing changed | active |
-| monthly-family-development-note [parenting] | `0 9 1 * *`, Manila | monthly development note | nothing changed | active |
-| noon-family-mail-save [parenting] | `40 12 * * 1-5`, Manila | saves family mail | nothing changed | active |
-| family-mail-local-cleanup [parenting] | `30 13 * * 0`, Manila | cleans local family mail | nothing changed | active |
-| weekly-metrics-refresh [career] | `0 16 * * 0`, Manila | job board metrics | nothing changed | active |
+| bujou-change-watch | `50 2,5,8,11,14,17,20,23 * * *`, Manila | watches the notes vault for changes | nothing changed | active |
+| family-schedule-check-morning | `25 5 * * *`, Manila | checks the family schedule | nothing changed | active |
+| notes-evidence | `15 6 * * *`, Manila | notes evidence | nothing changed | active |
+| weekday-family-digest | `45 6 * * 1-5`, Manila | family digest | nothing changed | active |
+| dsa-daily-release | `0 7 * * *`, Manila | daily DSA release | nothing changed | active |
+| srs-sync-daily | `30 7 * * *`, Manila | flashcard sync | nothing changed | active |
+| job-mail-check-morning | `40 8 * * 1-5`, Manila | job mail check | nothing changed | active |
+| monthly-family-development-note | `0 9 1 * *`, Manila | monthly development note | nothing changed | active |
+| noon-family-mail-save | `40 12 * * 1-5`, Manila | saves family mail | nothing changed | active |
+| family-mail-local-cleanup | `30 13 * * 0`, Manila | cleans local family mail | nothing changed | active |
+| weekly-metrics-refresh | `0 16 * * 0`, Manila | job board metrics | nothing changed | active |
 | weekly-finance-digest | `20 16 * * 0`, Manila | finance watch | nothing changed | active |
-| friday-family-check-in [parenting] | `20 18 * * 5`, Manila | family check-in | nothing changed | active |
-| sunday-week-ahead-family-email [parenting] | `0 19 * * 0`, Manila | week-ahead family email draft | nothing changed | active |
-| nightly-next-day-family-email [parenting] | `20 20 * * 0-4`, Manila | next-day family email draft | nothing changed | active |
-| family-schedule-check-evening [schedule] | `0 21 * * *`, Manila | checks the family schedule | nothing changed | active |
-| screens-off-nudge [schedule] | `45 22 * * *`, Manila | screens-off nudge | never | active |
+| friday-family-check-in | `20 18 * * 5`, Manila | family check-in | nothing changed | active |
+| sunday-week-ahead-family-email | `0 19 * * 0`, Manila | week-ahead family email draft | nothing changed | active |
+| nightly-next-day-family-email | `20 20 * * 0-4`, Manila | next-day family email draft | nothing changed | active |
+| family-schedule-check-evening | `0 21 * * *`, Manila | checks the family schedule | nothing changed | active |
+| screens-off-nudge | `45 22 * * *`, Manila | screens-off nudge | never | active |
 | Mulat nightly [mulat sm] | `55 23 * * *`, Manila | reviews and schedules tomorrow's posts, until 2027-01-01 | nothing changed | active |
-| agency-daily-task [agency] | `25 5,12,19 * * *`, Manila | one active agency task | | paused |
-| python-nuggets-daily [engineering lead] | `30 6 * * *`, Manila | daily python note | | paused |
-| upwork-week-nudge [agency] | `0 8 * * *`, Manila | freelance platform nudge | | paused |
+| agency-daily-task | `25 5,12,19 * * *`, Manila | one active agency task | | paused |
+| python-nuggets-daily | `30 6 * * *`, Manila | daily python note | | paused |
+| upwork-week-nudge | `0 8 * * *`, Manila | freelance platform nudge | | paused |
 | mail-prune-daily | `10 4 * * *`, Manila | `mail-prune`: deletes vault mail copies 3+ days old, no approval | nothing deleted | active |
-| mail-triage [mail man] | `5 8,14,20 * * *`, Manila | flags mail that needs action | | active |
-| srs-card-upgrade [engineering lead] | `15 9-21 * * *`, Manila | upgrades flashcards | | paused |
-| srs-ml-stack-rotate [engineering lead] | `10 6-23 * * *`, Manila | rotates a flashcard deck | | paused |
-| remit-watch [engineering lead] | `35 11-22 * * *`, Manila | remit watch | | paused |
+| mail-triage | `5 8,14,20 * * *`, Manila | flags mail that needs action | | active |
+| srs-card-upgrade | `15 9-21 * * *`, Manila | upgrades flashcards | | paused |
+| srs-ml-stack-rotate | `10 6-23 * * *`, Manila | rotates a flashcard deck | | paused |
+| remit-watch | `35 11-22 * * *`, Manila | remit watch | | paused |
 
 ## Tools needed
 

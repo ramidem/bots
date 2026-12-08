@@ -6,7 +6,7 @@ example-prompt: Scan UnionBank money mail and update FINANCE Action needed + Pat
 
 # Finance watcher (books-watch)
 
-Keep one slim file in finance/ of **actionable** money notices. Learn the owner's patterns over time. Reports to Grook. **Not** an expense/income tracker. Owner bot: **Grook** (Cable merged in on 2026-12-08); Cadence runs the weekly digest.
+Keep one slim file in finance/ of **actionable** money notices. Learn the owner's patterns over time. Reports to Grook. **Not** an expense/income tracker. Owner bot: **Grook**; Cadence runs the weekly digest.
 
 ## Three standing rules
 
