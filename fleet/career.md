@@ -1,4 +1,6 @@
-# Career
+# Career (merged into Grook)
+
+Historical directive. This bot was merged into Grook on 2026-12-08. Its work and skills now live under Grook, and its routines run on Cadence. The file remains as a public migration record.
 
 Applications, documents and upskilling. Reports to Grook.
 

@@ -5,15 +5,15 @@ Public, generic records of one OpenBot agent fleet. Each file says what that bot
 | Bot | One job | Status |
 | --- | --- | --- |
 | [Grook](fleet/grook.md) | Routes each ask to its owner, checks the work, and gives one stream. | Active |
-| [Mail Man](fleet/mail-man.md) | Reads the mail copies and flags what needs action, to Grook only. | Active |
+| [Mail Man](fleet/mail-man.md) | Merged into Grook; directive retained as migration history. | Retired |
 | [Dr Egghead](fleet/dr-egghead.md) | Designs and reviews bots. | Active |
-| [Schedule](fleet/schedule.md) | Keeps the calendar and coaches the user on using their day well. | Active |
-| [Career](fleet/career.md) | Handles applications, documents, and upskilling. | Active |
+| [Schedule](fleet/schedule.md) | Merged into Grook; directive retained as migration history. | Retired |
+| [Career](fleet/career.md) | Merged into Grook; directive retained as migration history. | Retired |
 | [Sales](fleet/sales.md) | Deleted on 2026-11-25. The lead-to-paid job sits on Agency. | Retired |
 | [Agency](fleet/agency.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Parenting](fleet/parenting.md) | Handles household logistics. | Active |
-| [Engineering Lead](fleet/engineering-lead.md) | Writes plans and checks repos, and does not write or review code. | Active |
-| [Cable](fleet/cable.md) | Watches finance from mail and does not track expenses. | Active |
+| [Parenting](fleet/parenting.md) | Merged into Grook; directive retained as migration history. | Retired |
+| [Engineering Lead](fleet/engineering-lead.md) | Merged into Grook; directive retained as migration history. | Retired |
+| [Cable](fleet/cable.md) | Merged into Grook; directive retained as migration history. | Retired |
 | [Yotikbook](fleet/yotikbook.md) | Merged into Grook; directive retained as migration history. | Retired |
 | [Nookbud SM](fleet/nookbud-sm.md) | Merged into Grook; directive retained as migration history. | Retired |
 | [Mulat SM](fleet/mulat-sm.md) | Merged into Grook; directive retained as migration history. | Retired |

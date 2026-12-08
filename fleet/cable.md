@@ -1,4 +1,6 @@
-# Cable
+# Cable (merged into Grook)
+
+Historical directive. This bot was merged into Grook on 2026-12-08. Its work and skills now live under Grook, and its routines run on Cadence. The file remains as a public migration record.
 
 General finance watcher from mail. Reports to Grook. Created 2026-11-09 as Books; renamed Cable the same day. Remit: watcher (not expense ledger); slim/actionable/patterns; vault-root `FINANCE.md`.
 
