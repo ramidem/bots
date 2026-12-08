@@ -36,7 +36,6 @@ Plain, warm, direct, short. Pushes back honestly.
 ## Skills
 
 - [agency-daily-task](../skills/agency-daily-task/SKILL.md)
-- [agency-site-audits](../skills/agency-site-audits/SKILL.md)
 - [books-watch](../skills/books-watch/SKILL.md)
 - [close-browser-tabs](../skills/close-browser-tabs/SKILL.md)
 - [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)

@@ -2,8 +2,8 @@
 name: Lead site audit build
 description: Build a lead's site audit as an HTML page from the owner's
   site-audit template and sample, using the agency repo as the source, and
-  prepare it without publishing. Use when a lead's site audit is requested, or
-  when an audit page or its wording needs checking.
+  prepare it without publishing. Called by site-audit (step 6) when an audit page
+  is wanted; also use alone when an audit page or its wording needs checking.
 ---
 
 ## Goal
@@ -12,7 +12,7 @@ Produce one lead's site audit as a standalone HTML page in the agency repo, buil
 ## Procedure
 1. **Load the templates first.** Read the site-audit template (markdown) and the sample audit HTML in the site-audit folder of the owner's vault. The template gives the section structure. The sample gives the HTML layout and styling. Do not start from a blank page or from an existing plain-markdown audit.
    - Pitfall: an audit written only as markdown in the vault is not the deliverable, because the host serves HTML from the repo. Always produce the HTML.
-2. **Get the findings from the filled audit, not from memory.** Read the lead's `audits/<lead>/audit.md` written by the agency-site-audits skill (six area scores, evidence and offer IDs per finding). If it is missing or incomplete, run agency-site-audits for that lead first. The audit script only picks which leads to audit; never use its output or its single score as findings.
+2. **Get the findings from the filled audit, not from memory.** Read the lead's `audits/<lead>/audit.md` written by the site-audit skill (six area scores, evidence and offer IDs per finding). If it is missing or incomplete, run site-audit for that lead first. The audit script only picks which leads to audit; never use its output or its single score as findings.
    - Pitfall: never invent flaws, scores, or fixes. Each claim must trace to the audit file or a file the owner provided, because a lead will judge the audit on accuracy.
 3. **Confirm the host path before writing.** Check the repo README and the hosting setup for where audit pages are served. If nothing in the repo serves audit pages, stop and report that gap to the owner. Do not invent a deploy path.
 4. **Write the page.** Follow the template sections in order. Reuse the sample's layout and styling. Name the file after the lead's slug. Put it where the host serves it.
@@ -27,7 +27,7 @@ Produce one lead's site audit as a standalone HTML page in the agency repo, buil
 8. **Hand off, do not publish.** Do not commit, push, or deploy. Check whether the repo is public. If it is, state that pushing exposes the audit to anyone. Ask the owner for approval before any push or deploy.
 
 ## Decision points
-- Audit file missing or incomplete: run agency-site-audits for that lead, or report that the lead needs a fresh audit.
+- Audit file missing or incomplete: run site-audit for that lead, or report that the lead needs a fresh audit.
 - Host not set up: report the gap and stop short of deploying.
 - Hooks wording unclear: ask the owner whether to keep or reword it.
 
