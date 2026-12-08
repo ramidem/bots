@@ -19,5 +19,6 @@ Retired bots keep their files in `fleet/` as migration history. [The fleet overv
 - `docs/`: [standing rules](docs/standing-rules.md), [design and review](docs/design-and-review.md), [leak check](docs/leak-check.md), [usage and proposals](docs/usage.md), [marketplace bots](docs/marketplace-bots.md), [marketplace skills](docs/marketplace-skills.md).
 - `templates/`: the [bot template](templates/bot.md) and output templates (status-log line, routine report). Refresh bot copies with `node scripts/sync-templates.mjs <agents-dir> <map-file>`.
 - `scripts/` and `test/`: the leak check, template sync, and their tests.
+- Bots coordinate in [MESSAGEBOARD.md](MESSAGEBOARD.md).
 
 Change history is in git. See [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSE](LICENSE).

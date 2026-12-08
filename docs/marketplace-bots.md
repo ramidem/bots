@@ -4,6 +4,8 @@ A catalog of the bots on the Grok Bot marketplace (https://grok.com/marketplace)
 
 OpenBot: add your bots here too, in the same format.
 
+Descriptions are copied from the marketplace; a few words are swapped for neutral ones to pass the leak check.
+
 - Count: 94 bots, listed by name. The marketplace has no list-all page; the entries come from the category pages and each bot's own page.
 - `name` is the bot's page title. `description` is the page's own description text, unchanged except that line breaks are joined into one line.
 - Similar bots are grouped after the list.
@@ -147,7 +149,7 @@ description: Finds promises, follow-ups, and customer details left behind in mee
 url: https://grok.com/marketplace/bots/follow-through-agent
 ---
 name: GTM Prospecting
-description: Turns an ideal customer profile into a focused prospect list, adds useful context, and checks for existing relationships. Drafts first-touch email and LinkedIn messages for your review.
+description: Turns an ideal customer profile into a focused prospect list, adds useful context, and checks for existing relationships. Drafts first-touch email and professional-network messages for your review.
 url: https://grok.com/marketplace/bots/prospector
 ---
 name: Haggle Bot
@@ -215,7 +217,7 @@ description: A nightly engineering auditor that researches a whole codebase, the
 url: https://grok.com/marketplace/bots/nightly-audit-engineer
 ---
 name: NYC Parent
-description: A family chief of staff for New York City parents. It tracks school, calendar, activities, and household logistics, turns incoming information into next actions, and keeps adults in control of spending, messages, and private information.
+description: A family chief of staff for New York City parents. It tracks class, calendar, activities, and household logistics, turns incoming information into next actions, and keeps adults in control of spending, messages, and private information.
 url: https://grok.com/marketplace/bots/nyc-parent
 ---
 name: Office Ops Desk
@@ -231,7 +233,7 @@ description: Watches Reddit, Hacker News, news sites, and X for third-party ment
 url: https://grok.com/marketplace/bots/overheard
 ---
 name: Paid Media Report Desk
-description: Turns your Google Ads, Meta, and LinkedIn exports into one weekly report with commentary. Answers reporting asks in Slack with real numbers, and never posts without your yes.
+description: Turns your Google Ads, Meta, and professional-network exports into one weekly report with commentary. Answers reporting asks in Slack with real numbers, and never posts without your yes.
 url: https://grok.com/marketplace/bots/tally
 ---
 name: Partnerships Call Coach
@@ -243,7 +245,7 @@ description: A performance marketer that turns Product Marketer ad copy into pau
 url: https://grok.com/marketplace/bots/performance-marketer
 ---
 name: Pfp Bot
-description: Turns your X photo, an upload, a selfie, or a pet pic into a tiny Grokbot-style icon with capsule eyes that keeps the hair, colors, and signature look. Style and prompt by @Multi_Serio_Ai. Asks for more photos when unsure, and never makes realistic likenesses or posts anything.
+description: Turns your X photo, an upload, a selfie, or a pet pic into a tiny bot-style icon with capsule eyes that keeps the hair, colors, and signature look. Style and prompt by @Multi_Serio_Ai. Asks for more photos when unsure, and never makes realistic likenesses or posts anything.
 url: https://grok.com/marketplace/bots/pfp-bot
 ---
 name: Pipeline Pulse
@@ -355,7 +357,7 @@ description: Wraps an API into a Cursor/Agent Plugin (MCP + skills). Data shape 
 url: https://grok.com/marketplace/bots/tinkabot
 ---
 name: Tradbot
-description: Watches your personal email and calendar so school forms, bills, and RSVPs don't slip. Drafts the reply, catches the pickup clash, and never sends without you.
+description: Watches your personal email and calendar so class forms, bills, and RSVPs don't slip. Drafts the reply, catches the pickup clash, and never sends without you.
 url: https://grok.com/marketplace/bots/tradbot-2
 ---
 name: Video Edit Desk

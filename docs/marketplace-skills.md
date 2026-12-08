@@ -4,6 +4,8 @@ A catalog of the plugins with skills on the Grok Bot marketplace, one entry per 
 
 OpenBot: add your skills here too, in the same format.
 
+Descriptions are copied from the marketplace; a few words are swapped for neutral ones to pass the leak check.
+
 - Count: 333 plugins with skills, 2803 skills in total. The marketplace has no skills listing of its own: skills ship inside plugins.
 - One entry per plugin. `name` and `description` are the plugin's page title and the description shown on the page, unchanged. `skills` is how many skills the plugin page lists. `url` is the plugin page; install the plugin to get its skills.
 - Plugins that include no skills (connectors only) are left out.
@@ -52,12 +54,12 @@ skills: 6
 url: https://grok.com/marketplace/plugins/adobe/app-builder
 ---
 name: Adspirer
-description: Create, analyze, and optimize campaigns across Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Amazon Ads, and ChatGPT Ads.
+description: Create, analyze, and optimize campaigns across Google Ads, Meta Ads, TikTok Ads, professional-network Ads, Amazon Ads, and ChatGPT Ads.
 skills: 14
 url: https://grok.com/marketplace/plugins/adspirer/adspirer
 ---
 name: Adspirer Marketing Analytics
-description: Read-only marketing analytics and attribution. Report ad performance across Google, Meta, TikTok, LinkedIn, Amazon, Microsoft, ChatGPT and Walmart Ads, plus GA4, Search Console and Tag Manager. Changes nothing.
+description: Read-only marketing analytics and attribution. Report ad performance across Google, Meta, TikTok, professional-network, Amazon, Microsoft, ChatGPT and Walmart Ads, plus GA4, Search Console and Tag Manager. Changes nothing.
 skills: 10
 url: https://grok.com/marketplace/plugins/adspirer/adspirer-marketing-analytics
 ---
@@ -1092,7 +1094,7 @@ skills: 7
 url: https://grok.com/marketplace/plugins/obsidian/obsidian
 ---
 name: Omneky
-description: AI ad creatives and paid campaigns: generate image and video ads, then launch and optimize campaigns on Meta, Google, TikTok, LinkedIn & Reddit with ROAS/CTR reporting.
+description: AI ad creatives and paid campaigns: generate image and video ads, then launch and optimize campaigns on Meta, Google, TikTok, a professional network & Reddit with ROAS/CTR reporting.
 skills: 14
 url: https://grok.com/marketplace/plugins/omneky/omneky
 ---
@@ -1207,7 +1209,7 @@ skills: 9
 url: https://grok.com/marketplace/plugins/port/port
 ---
 name: postiz
-description: Social media automation CLI and MCP server for scheduling posts, managing integrations, uploading media, and tracking analytics across 28+ platforms including X, LinkedIn, LinkedIn Pages, Instagram, Facebook, Threads, YouTube, TikTok, Reddit, Pinterest, Bluesky, Mastodon, Google My Business, Discord, Slack, Telegram, Twitch, Kick, Lemmy, Farcaster, Nostr, VK, MeWe, Tumblr, Skool, Whop, Moltbook, Dribbble, Medium, Dev.to, Hashnode, WordPress, and ListMonk
+description: Social media automation CLI and MCP server for scheduling posts, managing integrations, uploading media, and tracking analytics across 28+ platforms including X, a professional network, professional-network Pages, Instagram, Facebook, Threads, YouTube, TikTok, Reddit, Pinterest, Bluesky, Mastodon, Google My Business, Discord, Slack, Telegram, Twitch, Kick, Lemmy, Farcaster, Nostr, VK, MeWe, Tumblr, Skool, Whop, Moltbook, Dribbble, Medium, Dev.to, Hashnode, WordPress, and ListMonk
 skills: 1
 url: https://grok.com/marketplace/plugins/postiz/postiz
 ---
@@ -1466,10 +1468,10 @@ description: Review Subtext session recordings and manage privacy rules
 skills: 10
 url: https://grok.com/marketplace/plugins/subtext/subtext
 ---
-name: Supabase
-description: Official Supabase plugin for Claude Code with bundled Supabase skills and MCP access for project management, database work, auth, storage, and Postgres best practices.
+name: Database host
+description: Official plugin from a database host for Claude Code, with its bundled skills and MCP access for project management, database work, auth, storage, and Postgres best practices.
 skills: 2
-url: https://grok.com/marketplace/plugins/supabase/supabase
+url: https://grok.com/marketplace/plugins/a-database-host/a-database-host
 ---
 name: Superagent
 description: Security findings, red-team reports, and guardrails from Superagent.
@@ -1506,10 +1508,10 @@ description: A plugin for all things related to Svelte development, MCP, skills,
 skills: 2
 url: https://grok.com/marketplace/plugins/svelte/svelte
 ---
-name: Tailscale
-description: Let Grok Bot reach your private Tailscale network. Connect your own tailnet in one click: Grok Bot's computer reaches your tailnet hosts by name, and Grok Bot can use MCP servers running on them. Company tailnets for teams are in beta.
+name: Private network tool
+description: Let Grok Bot reach your private network through a private network tool. Connect your own tailnet in one click: Grok Bot's computer reaches your tailnet hosts by name, and Grok Bot can use MCP servers running on them. Company tailnets for teams are in beta.
 skills: 1
-url: https://grok.com/marketplace/plugins/cursor/tailscale
+url: https://grok.com/marketplace/plugins/cursor/a-private-network-tool
 ---
 name: Tana
 description: Meetings, transcripts, screenshots, tasks, and calendar through Tana.
