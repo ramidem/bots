@@ -65,7 +65,7 @@ Times are Manila. The routines came from the bots merged into Grook on 2026-12-0
 | nightly-next-day-family-email | `20 20 * * 0-4`, Manila | next-day family email draft | nothing changed | active |
 | family-schedule-check-evening | `0 21 * * *`, Manila | checks the family schedule | nothing changed | active |
 | screens-off-nudge | `45 22 * * *`, Manila | screens-off nudge | never | active |
-| Mulat nightly [mulat sm] | `55 23 * * *`, Manila | reviews and schedules tomorrow's posts, until 2027-01-01 | nothing changed | active |
+| Mulat nightly [mulat sm] | `55 23 * * *`, Manila | reviews and schedules tomorrow's posts, until 2027-01-01 | nothing changed | paused 2026-12-09 (Med) |
 | agency-daily-task | `25 5,12,19 * * *`, Manila | one active agency task | | paused |
 | python-nuggets-daily | `30 6 * * *`, Manila | daily python note | | paused |
 | upwork-week-nudge | `0 8 * * *`, Manila | freelance platform nudge | | paused |
