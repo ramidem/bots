@@ -34,7 +34,7 @@ Skip a finding when either holds:
 Highest value for the goals first. Triage each:
 
 - **[done]** a mundane, reversible step inside the vault that you do yourself. Only edit files you own: `IMPROVE.md`, `PENDING.md`, and `DAILY.md` within the daily-brief layout. Never edit another bot's file or rows. Never delete, merge or move notes.
-- **[handed]** send one self-contained message with `openbot.send_message` to the owner bot: Career for jobs, Agency for freelance, Cable for money, Mail Man for mail, Engineering Lead for code, Parenting, Schedule. Use `expectsReply` false unless you need the result.
+- **[handed]** send one self-contained message with `openbot.send_message` to the owner bot: Grook owns jobs, freelance, money, mail, code, family and calendar since the 2026-12-08 merge (do it yourself when you are Grook), Cadence runs routines, Dr Egghead owns bots, skills and routines. Use `expectsReply` false unless you need the result.
 - **[egghead]** a bot, skill or routine change goes to Dr Egghead in one self-contained message with the exact wording. Dr Egghead reports to the user and changes nothing until the user picks.
 - **[user]** needs a human (a person, send, post, spend, delete, sign-in, anything hard to undo): add one `PENDING.md` row, owner: the user or the bot, source `IMPROVE:<short id>`. The check-ins send it.
 

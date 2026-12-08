@@ -51,7 +51,7 @@ Plain, warm, direct, short. Pushes back honestly.
 - [site-audit](../skills/site-audit/SKILL.md) and its sections: [14](../skills/site-audit-14/SKILL.md), [seo](../skills/site-audit-seo/SKILL.md), [content](../skills/site-audit-content/SKILL.md), [speed](../skills/site-audit-speed/SKILL.md), [a11y](../skills/site-audit-a11y/SKILL.md), [cro](../skills/site-audit-cro/SKILL.md), [schema](../skills/site-audit-schema/SKILL.md), [report](../skills/site-audit-report/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
 
-Installed with no repo copy: agent message sending, browser tool arguments, family schedule emails, mail triage flagging, marketplace buyer reply drafts, Mulat post drafting, Mulat quiz post, a third page's social drafts, routine status report.
+Installed with no repo copy: agent message sending, browser tool arguments, family schedule emails, mail triage flagging, marketplace buyer reply drafts, Mulat post drafting, Mulat quiz post (moved from Dr Egghead 2026-12-08), a third page's social drafts, routine status report.
 
 ## Routines
 

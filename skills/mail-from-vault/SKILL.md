@@ -6,7 +6,7 @@ example-prompt: Any job replies in my mail since yesterday?
 
 # Read mail from the vault
 
-Mail is copied into the vault by one hourly job (run by Mail Man). Read those copies; do not open Gmail, run calma, or use a browser for mail.
+Mail is copied into the vault by one hourly job (the mail-copy routine on Cadence). Read those copies; do not open Gmail, run calma, or use a browser for mail.
 
 ## Where
 

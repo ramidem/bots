@@ -8,4 +8,4 @@ This is how a bot is designed, reviewed, and merged.
 
 **Merging bots.** Prefer fewer bots. Merge dormant or overlapping ones into the closest owner, keep one profile with explicit anti-jobs, and retire the other.
 
-Review cycle: one bot per day, rotating through every live bot except Dr Egghead. New bots join the end.
+Review cycle: one bot per day, rotating through every live bot, Dr Egghead included (it reviews itself by the same bar). New bots join the end.

@@ -1,16 +1,16 @@
 ---
 name: site-audit
-description: Orchestrate a full lead website audit by running the modular section skills (14-checks, seo, content, speed, a11y, cro, schema, report) into audit.md + audit.json. Use when Grook or Sales asks for a full site audit or re-audit. For one section only, invoke that section skill instead.
+description: Orchestrate a full lead website audit by running the modular section skills (14-checks, seo, content, speed, a11y, cro, schema, report) into audit.md + audit.json. Use when Grook asks for a full site audit or re-audit. For one section only, invoke that section skill instead.
 example-prompt: Full audit https://example.com/ for lead acme-co.
 ---
 
 # Lead website audit (orchestrator)
 
-Run the full audit by calling the section skills in order. Human report and machine twin must match. Sales owns pitch, prices and offer ranking.
+Run the full audit by calling the section skills in order. Human report and machine twin must match. Grook owns pitch, prices and offer ranking.
 
 ## When
 
-- Grook or Sales names a lead and URL (or next lead from the tracker).
+- Grook names a lead and URL (or next lead from the tracker).
 - A re-audit (new dated folder; never overwrite).
 - One-command full run: use this skill. One section only: use `site-audit-14`, `site-audit-seo`, `site-audit-content`, `site-audit-speed`, `site-audit-a11y`, `site-audit-cro`, `site-audit-schema`, or `site-audit-report`.
 

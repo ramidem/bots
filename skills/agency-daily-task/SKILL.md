@@ -26,10 +26,10 @@ Goal: always exactly one active task in `02-TODAY.md`. Never 0, never 2.
    - Remove it from the backlog (do NOT renumber), write it into `02-TODAY.md` as one task with `Active since: today`.
    - Waiting line: rewrite `<shared>/waiting/agency.md` to exactly one line `- [agency-<bn>-<YYYYMMDD>] <title> (agency task) | due today | <why> | work/agency/02-TODAY.md`. On done or drop of the task, delete that line (empty file is fine). Never edit `PENDING.md`; the hourly nudge reads this file.
    - If none is eligible: put `## No task yet` in `02-TODAY.md` with `Active since: today` and `Asked: <bot> <today>` (skip the message if an `Asked:` for that bot is already there). Message the blocking bot once (send_message, expectsReply false): what the owner's task needs from it, and "write `Ready: <bot> <date>` under that item in 05-BACKLOG.md when done". Tell the owner in one line.
-4. If fewer than 3 eligible-or-soon items remain, add that to the one the owner line, or message Sales once to refill (items tagged with its name). Keep a fallback item (no Needs) in the backlog.
+4. If fewer than 3 eligible-or-soon items remain, add that to the one the owner line, or refill it yourself from lead research (Sales was merged into Grook). Keep a fallback item (no Needs) in the backlog.
 
 ## Roles for Needs/Ready
-Anything in the work/agency folder, including lead audits and audit pages: Agency (you do it, then write `Ready: Agency <date>` yourself). Offer, price, pitch, outreach rules, lead research: Sales. PRDs, specs, repo setup, hosting: Engineering Lead. Any code: T3. Voice edits: Sales or Grook.
+Agency, Sales and Engineering Lead were merged into Grook (2026-12-08). An item that names one of them is Grook's: Grook does it, then writes that `Ready: <name> <date>` line itself. Agency folder, lead audits and audit pages, offers, prices, pitch, outreach rules, lead research, PRDs, specs, repo setup, hosting and voice edits: Grook. Any code: T3.
 
 ## Rules
 - Write only inside work/agency/ and `Shared/waiting/agency.md`. Never send, spend or publish for the owner. One the owner message at most per run, 3 lines max. Nothing changed → no message (routine_no_update).

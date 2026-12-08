@@ -1,12 +1,12 @@
 ---
 name: books-watch
-description: Slim actionable finance watcher from money mail for Cable. Index only act-on lines into finance/FINANCE.md, learn bank/statement/due patterns over time, prune stale noise. UnionBank first. Text only — never PDF parse, bank login, or OTP links. Not an expense ledger.
+description: Slim actionable finance watcher from money mail. Index only act-on lines into finance/FINANCE.md, learn bank/statement/due patterns over time, prune stale noise. UnionBank first. Text only — never PDF parse, bank login, or OTP links. Not an expense ledger.
 example-prompt: Scan UnionBank money mail and update FINANCE Action needed + Patterns.
 ---
 
-# Cable finance watcher (books-watch v4)
+# Finance watcher (books-watch)
 
-Keep one slim file in finance/ of **actionable** money notices. Learn the owner's patterns over time. Reports to Grook. **Not** an expense/income tracker. Owner bot: **Cable** (formerly Books).
+Keep one slim file in finance/ of **actionable** money notices. Learn the owner's patterns over time. Reports to Grook. **Not** an expense/income tracker. Owner bot: **Grook** (Cable merged in on 2026-12-08); Cadence runs the weekly digest.
 
 ## Three standing rules
 

@@ -5,7 +5,7 @@ description: Keep your own "Waiting on the owner" file, one line per thing only 
 
 # waiting-on-owner
 
-Your file: `<shared>/waiting/<slug>.md`, where `<slug>` is your name in lowercase with hyphens (career, cable, parenting, schedule, sales, persona, engineering-lead, mail-man, dr-egghead). Header line: `# Waiting on the owner: <Name>`. You are the only writer of this file, except that Grook may delete a line when the user says it is done.
+Your file: `<shared>/waiting/<slug>.md`, where `<slug>` is your name in lowercase with hyphens (grook, cadence, dr-egghead; files of bots merged into Grook keep their old slug). Header line: `# Waiting on the owner: <Name>`. You are the only writer of this file, except that Grook may delete a line when the user says it is done.
 
 ## Line format
 

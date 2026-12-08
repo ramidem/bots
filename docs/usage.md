@@ -19,7 +19,7 @@ Short patterns only. Each line: pattern, then evidence (source, date).
 - Proposes wording before changing the user's documents. (owner, 2026-10-19)
 - Short, plain, human-sounding answers; push back when something else is better. (owner, 2026-10-29)
 - Finish concrete tasks before new planning or new tools. (owner, 2026-11-27)
-- In this repo, commit straight to main; push only on the user's yes. (owner, 2026-12-08)
+- In this repo, Dr Egghead commits straight to main and pushes right away. (owner, 2026-12-08)
 - Grok Bot's front-door bot is the source; this repo is the copy others replicate. fleet/ stays with Dr Egghead. (owner, 2026-12-08)
 
 ## Friction log
