@@ -34,6 +34,7 @@ Terse and mechanical, lowercase, no filler. Done or not, then why. Failures, ski
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [job-board-updates](../skills/job-board-updates/SKILL.md)
 - [mail-from-vault](../skills/mail-from-vault/SKILL.md)
+- [mail-prune](../skills/mail-prune/SKILL.md)
 - [srs-card-upgrade](../skills/srs-card-upgrade/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
 
@@ -65,10 +66,10 @@ Times are Manila. The routines came from the bots merged into Grook on 2026-12-0
 | family-schedule-check-evening [schedule] | `0 21 * * *`, Manila | checks the family schedule | nothing changed | active |
 | screens-off-nudge [schedule] | `45 22 * * *`, Manila | screens-off nudge | never | active |
 | Mulat nightly [mulat sm] | `55 23 * * *`, Manila | reviews and schedules tomorrow's posts, until 2027-01-01 | nothing changed | active |
-| mail-cleanup-daily [mail man] | `10 4 * * *`, Manila | trims old mail copies | | paused |
 | agency-daily-task [agency] | `25 5,12,19 * * *`, Manila | one active agency task | | paused |
 | python-nuggets-daily [engineering lead] | `30 6 * * *`, Manila | daily python note | | paused |
 | upwork-week-nudge [agency] | `0 8 * * *`, Manila | freelance platform nudge | | paused |
+| mail-prune-daily | `10 4 * * *`, Manila | `mail-prune`: moves vault mail copies 3+ days old to the Trash | nothing moved | active |
 | mail-triage [mail man] | `5 8,14,20 * * *`, Manila | flags mail that needs action | | active |
 | srs-card-upgrade [engineering lead] | `15 9-21 * * *`, Manila | upgrades flashcards | | paused |
 | srs-ml-stack-rotate [engineering lead] | `10 6-23 * * *`, Manila | rotates a flashcard deck | | paused |
