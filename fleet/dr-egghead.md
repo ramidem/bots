@@ -29,7 +29,6 @@ Chat on demand. Registered routines:
 - weekly routine check on Mondays (token and waste audit across all routines; quiet when nothing to propose)
 - skill health every 3 days (read-only review of every bot's skills: unused, overlapping, stale, off-job, mergeable, delete candidates; reports only when it finds something; changes nothing without the user's yes; state in skill-health-state.json)
 - daily records sync (paused; records are committed and pushed at once when a directive changes)
-- repo watch every 15 minutes: reports only when files in this repo change; does not commit or edit; quiet when nothing changed
 - weekly status-log cleanup on Sundays at 05:00
 - cleanup every 2 days at 15:00 (shared details files older than 4 days; transfer folders and loose shared files older than 14 days; important ones are archived first; plus one-time routines that already ran, on every bot; quiet when nothing to do)
 

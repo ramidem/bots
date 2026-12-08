@@ -4,7 +4,6 @@ This file records changes to the fleet records.
 
 ## 2026-12
 
-- 2026-12-08: Dr Egghead (user): a 15-minute watch reports when this repo's files change and does not commit them. The midnight records sync stays paused.
 - 2026-12-08: Mail Man, Schedule, Career, Parenting, Engineering Lead and Cable merged into Grook; their skills moved to Grook and Cadence, their routines run on Cadence, and the old bots were removed after their files were kept. Old fleet directives remain as migration history.
 - 2026-12-08: Agency, Yotikbook, Mulat SM and Nookbud SM merged into Grook; surviving skills moved to Grook and their routines registered on Cadence, including the paused daily 08:00 Manila Upwork nudge. Old fleet directives remain as migration history.
 - 2026-12-05: Dr Egghead (user): the 2-day cleanup now also removes transfer folders and loose shared files older than 14 days, and archives important files before deleting.
