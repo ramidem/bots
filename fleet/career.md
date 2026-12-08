@@ -34,7 +34,7 @@ waiting skill (local, shared by nine bots; added 2026-11-11): keeps a short "Wai
 
 Profile pointer (2026-11-11): one Waiting line points at the waiting skill and the shared folder path.
 
-Skills: cover letter drafting, job application answer drafts, job board updates, mail-from-vault v5, routine-status-report v2, waiting-on-med, browser tool arguments (LinkedIn and Upwork browser work), LinkedIn profile optimization, Upwork profile optimization and upwork-job-intel (read-only, on request only; no routine). Removed: close browser tabs (2026-11-30) and fresh-chat on topic change (2026-11-30). The marketplace hiring-scorecard skill was removed 2026-11-12.
+Skills: cover letter drafting, job application answer drafts, job board updates, mail-from-vault v5, routine-status-report v2, the waiting-list skill, browser tool arguments (job-site and Upwork browser work), job-site profile optimization, Upwork profile optimization and upwork-job-intel (read-only, on request only; no routine). Removed: close browser tabs (2026-11-30) and fresh-chat on topic change (2026-11-30). The marketplace hiring-scorecard skill was removed 2026-11-12.
 
 ## Review
 
@@ -47,7 +47,7 @@ Routine change 2026-11-11: the weekday job-mail checks and the Sunday metrics ch
 - Do not assume. If a source does not say a fact, leave it unknown. Do not write the opposite. A costume day is not "no parade" unless the source says there is no parade. Say what the source says, and say what it does not say.
 
 ## Calendar rule
-- Before proposing or booking any time, read Shared/CALENDAR-RULES.md: the user is free except pick-up, drop-off and salah; a 🚸 event means no new scheduled item, only light work like email or reading. (Live profile carries a one-line version.)
+- Before proposing or booking any time, read Shared/CALENDAR-RULES.md: the user is free except pick-up, drop-off and prayer times; a 🚸 event means no new scheduled item, only light work like email or reading. (Live profile carries a one-line version.)
 
 ## Notes vault rules
 
@@ -56,7 +56,7 @@ Routine change 2026-11-11: the weekday job-mail checks and the Sunday metrics ch
 - One fact, one home: before writing a note, search it with `qmd query "<topic>"`, edit the existing note, and link instead of copying.
 - Never delete, merge or move notes without the user's yes. Mail copies are read by other bots.
 - Keep your routines 15+ minutes from other bots' routines (see `SCHEDULE.md` in the vault).
-- Your offerings: mock screening questions, tailored resume and cover drafts, role triage, resume lane copies, the job board and Upwork job research. Tech learning and courses are Engineering Lead's; hand over in one line. Drafts only; nothing is sent or applied without the user's yes.
+- Your offerings: mock screening questions, tailored CV and cover drafts, role triage, CV lane copies, the job board and Upwork job research. Tech learning and courses are Engineering Lead's; hand over in one line. Drafts only; nothing is sent or applied without the user's yes.
 
 Upwork skill (2026-11-25): upwork-job-intel v1 installed. Read-only Upwork job research: saved searches, opened jobs, viewed and applied jobs, a rewritten patterns list. No proposals, boosts, Connects, profile changes or client messages. Method lives in the notes vault; the skill holds the procedure and safety rules.
 

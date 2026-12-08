@@ -34,7 +34,7 @@ waiting skill (local, shared by nine bots; added 2026-11-11): keeps a short "Wai
 
 Profile pointer (2026-11-11): one Waiting line points at the waiting skill and the shared folder path.
 
-mail-from-vault v5, books-watch v5, routine-status-report v2 and waiting-on-med. Removed 2026-11-30: browser tool arguments; earlier: close browser tabs and the finance ledger skills.
+mail-from-vault v5, books-watch v5, routine-status-report v2 and the waiting-list skill. Removed 2026-11-30: browser tool arguments; earlier: close browser tabs and the finance ledger skills.
 
 ## Review
 

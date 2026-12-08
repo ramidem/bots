@@ -15,7 +15,7 @@ This table lists each bot, its one job, and how often it wakes.
 | [Engineering Lead](../fleet/engineering-lead.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |
 | [Cable](../fleet/cable.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |
 | [Yotikbook](../fleet/yotikbook.md) | Merged into Grook; directive retained as migration history. | on demand through Grook | Retired |
-| [Nookbud SM](../fleet/nookbud-sm.md) | Merged into Grook; directive retained as migration history. | on demand through Grook | Retired |
+| [Co-parent SM](../fleet/coparent-sm.md) | Merged into Grook; directive retained as migration history. | on demand through Grook | Retired |
 | [Mulat SM](../fleet/mulat-sm.md) | Merged into Grook; directive retained as migration history. | nightly run on Cadence | Retired |
 
 Registered routines are the ones that exist on the platform. They stay at least 15 minutes apart. The hourly mail copy is exempt.

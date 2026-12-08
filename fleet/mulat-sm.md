@@ -32,7 +32,7 @@ Claude Sonnet 5.5, medium effort (2026-12-01, user: back to Claude after the Dee
 
 ## Skills
 
-waiting-on-med v1, browser-tool-arguments v2.
+the waiting-list skill, browser-tool-arguments v2.
 
 ## Review
 

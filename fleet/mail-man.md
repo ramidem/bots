@@ -39,7 +39,7 @@ waiting skill (local, shared by nine bots; added 2026-11-11): keeps a short "Wai
 
 Profile pointer (2026-11-11): one Waiting line points at the waiting skill and the shared folder path.
 
-mail-from-vault v5, mail triage flagging, routine-status-report v2 and waiting-on-med. Removed 2026-11-30: mail-cleanup, browser tool arguments, close browser tabs, fresh-chat.
+mail-from-vault v5, mail triage flagging, routine-status-report v2 and the waiting-list skill. Removed 2026-11-30: mail-cleanup, browser tool arguments, close browser tabs, fresh-chat.
 
 ## Review
 
