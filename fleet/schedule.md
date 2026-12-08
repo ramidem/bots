@@ -33,7 +33,7 @@ Chat on demand. Routines that run: a daily screens-off nudge (one short message,
 
 ## Access
 
-Calendar write with no guest invites. Standing write authority over the user's calendar (see [CHANGELOG.md](../CHANGELOG.md)). Mail only from the vault copies (mail-from-vault). It does not check mail itself.
+Calendar write with no guest invites. Standing write authority over the user's calendar. Mail only from the vault copies (mail-from-vault). It does not check mail itself.
 
 ## Model
 

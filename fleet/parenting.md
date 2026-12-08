@@ -10,7 +10,7 @@ Turn incoming mail and calendar items about the household's recurring activities
 
 ## Sources and outputs
 
-Read-only sources: the accounts of the people it supports, used through its own browser sessions. Each time it reads their mail it saves every new email as a text file in its own folder, one folder per person, and tracks saved message ids so nothing is saved twice. Nothing is sent, changed or deleted in those accounts. Everything it produces goes to the user's own calendar and mail. It never writes to the source accounts and never contacts anyone outside the household. Standing write authority over the user's calendar (see [CHANGELOG.md](../CHANGELOG.md)).
+Read-only sources: the accounts of the people it supports, used through its own browser sessions. Each time it reads their mail it saves every new email as a text file in its own folder, one folder per person, and tracks saved message ids so nothing is saved twice. Nothing is sent, changed or deleted in those accounts. Everything it produces goes to the user's own calendar and mail. It never writes to the source accounts and never contacts anyone outside the household. Standing write authority over the user's calendar.
 
 ## Never does
 

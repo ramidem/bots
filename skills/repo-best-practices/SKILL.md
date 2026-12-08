@@ -11,7 +11,7 @@ Review `<repo>` read-only. Name the repo first. Change no file and no setting.
 
 - The README says what the repo is, who it is for, the current status, how to start, and where the detail lives, and it stays under about 60 lines. A reader should learn that without opening another file.
 - The README has no changelog, no rules, and no routine schedules. Those belong in their own files.
-- The repo has LICENSE, CONTRIBUTING, SECURITY, CHANGELOG, `.github/` CI, and `docs/` for the long detail. Visitors look for these names.
+- The repo has LICENSE, CONTRIBUTING, SECURITY, `.github/` CI, and `docs/` for the long detail. Visitors look for these names.
 - Folders are grouped by purpose. A mixed folder hides what to open.
 - Where the repo describes bots, each file opens with the bot name and a one-job heading. One job is the contract.
 - Scan the files for personal data. Look for names, emails, addresses, hostnames, clock times, places, and ids. Git history still holds the old text.

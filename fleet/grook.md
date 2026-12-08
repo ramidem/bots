@@ -49,7 +49,7 @@ Installed 2026-12-08: fresh-chat-on-topic-change v2 (resets on resolved). Instal
 
 ## Access
 
-Repo host connector. Standing write authority over the user's calendar (see [CHANGELOG.md](../CHANGELOG.md)).
+Repo host connector. Standing write authority over the user's calendar.
 
 ## Review
 
