@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Move dated mail copies older than the keep window from the vault to the macOS Trash.
+"""Delete dated mail copies older than the keep window from the vault.
 
 Usage: prune.py --vault <vault> --tz <IANA zone> [--keep-days 3] [--apply]
 Every non-dot folder under <vault>/personal/mail is a mailbox.
@@ -10,7 +10,6 @@ import datetime
 import json
 import os
 import re
-import shutil
 import zoneinfo
 
 DATED = re.compile(r"^(\d{4}-\d{2}-\d{2})")
@@ -26,8 +25,7 @@ def main():
 
     today = datetime.datetime.now(zoneinfo.ZoneInfo(args.tz)).date()
     cutoff = today - datetime.timedelta(days=args.keep_days)
-    trash = os.path.expanduser(f"~/.Trash/mail-prune-{today.isoformat()}")
-    result = {"ok": True, "applied": args.apply, "cutoff": cutoff.isoformat(), "trash": trash, "moved": {}, "errors": []}
+    result = {"ok": True, "applied": args.apply, "cutoff": cutoff.isoformat(), "deleted": {}, "errors": []}
 
     root = os.path.join(args.vault, "personal", "mail")
     if not os.path.isdir(root):
@@ -50,21 +48,14 @@ def main():
                 continue
             count += 1
             if args.apply:
-                target_dir = os.path.join(trash, box)
-                target = os.path.join(target_dir, name)
-                if os.path.exists(target):
-                    result["errors"].append(f"exists:{box}")
-                    count -= 1
-                    continue
                 try:
-                    os.makedirs(target_dir, exist_ok=True)
-                    shutil.move(path, target)
+                    os.remove(path)
                 except OSError as error:
                     result["errors"].append(f"{box}:{error.__class__.__name__}")
                     count -= 1
-        result["moved"][box] = count
+        result["deleted"][box] = count
 
-    result["total"] = sum(result["moved"].values())
+    result["total"] = sum(result["deleted"].values())
     result["ok"] = not result["errors"]
     print(json.dumps(result))
 
