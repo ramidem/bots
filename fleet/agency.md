@@ -1,6 +1,6 @@
-# Agency
+# Agency (merged into Grook)
 
-Owns the owner's freelance business from lead to paid, and the one task in the agency folder. Reports to Grook. Runs on Claude Sonnet 5.5, medium effort
+Historical directive. This bot was merged into Grook on 2026-12-08. The freelance business, agency folder, skills and paused routines now live under Grook/Cadence. The file remains as a public migration record.
 
 ## One job
 

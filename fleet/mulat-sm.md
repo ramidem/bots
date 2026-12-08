@@ -1,6 +1,6 @@
-# Mulat SM
+# Mulat SM (merged into Grook)
 
-Social media for one Facebook page, Mulat. Reports to Yotikbook, who reports to Grook. Created 2026-11-30 (user request, relayed by Yotikbook).
+Historical directive. This bot was merged into Grook on 2026-12-08. Mulat skills and the scheduled nightly run now live under Grook/Cadence. The file remains as a public migration record.
 
 ## One job
 

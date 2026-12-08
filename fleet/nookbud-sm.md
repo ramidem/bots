@@ -1,6 +1,6 @@
-# Nookbud SM
+# Nookbud SM (merged into Grook)
 
-Social media for one product, nookbud (a tamper-resistant co-parenting record system). Reports to Yotikbook, who reports to Grook. Created 2026-11-29 (user request).
+Historical directive. This bot was merged into Grook on 2026-12-08. Nookbud social drafting now lives under Grook. The file remains as a public migration record.
 
 ## One job
 

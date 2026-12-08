@@ -1,6 +1,6 @@
-# Yotikbook
+# Yotikbook (merged into Grook)
 
-Facebook social media manager. Reports to Grook. Created 2026-11-29 (user request, after web research). Facebook first; other platforms only when the user says.
+Historical directive. This bot was merged into Grook on 2026-12-08. Facebook social work and the Mulat/Nookbud page capabilities now live under Grook; scheduled work runs on Cadence. The file remains as a public migration record.
 
 ## One job
 

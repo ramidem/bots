@@ -10,13 +10,13 @@ This table lists each bot, its one job, and how often it wakes.
 | [Schedule](../fleet/schedule.md) | Keeps the calendar and coaches the user on using their day well. | a daily screens-off nudge, a nightly fresh chat | Active |
 | [Career](../fleet/career.md) | Handles applications, documents, and upskilling. | weekday job-mail checks, Sunday metrics, daily flashcard sync | Active |
 | [Sales](../fleet/sales.md) | Paused. The lead-to-paid job now sits on Agency. Not deleted. | Monday lead scan, Saturday lesson, nightly fresh chat (all paused 2026-11-23; not copied) | Paused |
-| [Agency](../fleet/agency.md) | Lead to paid, lead website audits, and the one task in the agency folder. | folder task, nightly fresh chat, old weekly nudge (all off) | Active |
+| [Agency](../fleet/agency.md) | Merged into Grook; directive retained as migration history. | paused folder task and fresh chat now registered on Cadence | Retired |
 | [Parenting](../fleet/parenting.md) | Handles household logistics. | weekday digest, noon mail save, nightly email, Sunday week-ahead, Friday check-in, monthly note, weekly cleanup, fresh chat | Active |
 | [Engineering Lead](../fleet/engineering-lead.md) | Writes plans and checks repos, and does not write or review code. | nightly fresh chat at 01:00 | Active |
 | [Cable](../fleet/cable.md) | Watches finance from mail and does not track expenses. | weekly quiet digest on Sunday | Active |
-| [Yotikbook](../fleet/yotikbook.md) | Runs Facebook pages for money: original posts, plans and results. | on demand | Active |
-| [Nookbud SM](../fleet/nookbud-sm.md) | Social media for nookbud only; reports to Yotikbook. | on demand | Active |
-| [Mulat SM](../fleet/mulat-sm.md) | Social media for the Mulat page only; reports to Yotikbook. | on demand | Active |
+| [Yotikbook](../fleet/yotikbook.md) | Merged into Grook; directive retained as migration history. | on demand through Grook | Retired |
+| [Nookbud SM](../fleet/nookbud-sm.md) | Merged into Grook; directive retained as migration history. | on demand through Grook | Retired |
+| [Mulat SM](../fleet/mulat-sm.md) | Merged into Grook; directive retained as migration history. | nightly run on Cadence | Retired |
 
 Registered routines are the ones that exist on the platform. They stay at least 15 minutes apart. The hourly mail copy is exempt.
 
