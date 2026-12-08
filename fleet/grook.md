@@ -66,7 +66,7 @@ Times are Manila.
 | daily-brief | `45 7,13,16,19 * * *`, Manila | writes the daily brief; messages at 07:45 and 19:45 | later runs with nothing new | active |
 | improve-scan | `45 9 * * *`, Manila | takes up to 3 findings, fixes vault-only ones, hands off the rest | no findings | active |
 | sunday-cleanup | `0 10 * * 0`, Manila | lists stale pending rows; removes nothing without a yes | nothing stale | active |
-| hourly-nudge | `50 7-21/2 * * *`, Manila | one pending item per run | empty or cooling down | paused 2026-11-23 |
+| hourly-nudge | `30 8-18/2 * * *`, Manila | one pending item per run, 8am to 7pm only | empty or cooling down | active (resumed 2026-12-08) |
 | marketplace-watch | `25 8-22/2 * * *`, Manila | watches a marketplace listing | nothing new | paused 2026-12-03 |
 
 ## Tools needed
