@@ -7,6 +7,7 @@ This table lists each bot, its one job, and how often it wakes.
 | [Grook](../fleet/grook.md) | Routes each ask to its owner, checks the work, and gives one stream. | daily brief four times a day, daily archive, hourly nudge (paused 2026-11-23), Sunday cleanup, Sunday weekend review (paused 2026-11-22) | Active |
 | [Mail Man](../fleet/mail-man.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |
 | [Dr Egghead](../fleet/dr-egghead.md) | Designs and reviews bots. | daily bot review (paused until the user turns it on), weekly routine check on Mondays, skill health every 3 days, daily records sync | Active |
+| [Cadence](../fleet/cadence.md) | Runs the scheduled routines and reports to Grook. | the routines moved from the merged bots (20 active, 8 paused on 2026-12-08) | Active |
 | [Schedule](../fleet/schedule.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |
 | [Career](../fleet/career.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |
 | [Sales](../fleet/sales.md) | Paused. The lead-to-paid job now sits on Agency. Not deleted. | Monday lead scan, Saturday lesson, nightly fresh chat (all paused 2026-11-23; not copied) | Paused |
