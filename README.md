@@ -17,7 +17,7 @@ Retired bots keep their files in `fleet/` as migration history. [The fleet overv
 - `fleet/`: one file per bot.
 - `skills/`: generic copies of the fleet's skills and the global skills. [Setup](docs/setup.md) links them into place.
 - `docs/`: [standing rules](docs/standing-rules.md), [design and review](docs/design-and-review.md), [leak check](docs/leak-check.md), [usage and proposals](docs/usage.md), [marketplace bots](docs/marketplace-bots.md), [marketplace skills](docs/marketplace-skills.md).
-- `templates/`: output templates (status-log line, routine report). Refresh bot copies with `node scripts/sync-templates.mjs <agents-dir> <map-file>`.
+- `templates/`: the [bot template](templates/bot.md) and output templates (status-log line, routine report). Refresh bot copies with `node scripts/sync-templates.mjs <agents-dir> <map-file>`.
 - `scripts/` and `test/`: the leak check, template sync, and their tests.
 
 Change history is in git. See [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSE](LICENSE).
