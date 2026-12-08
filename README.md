@@ -10,13 +10,13 @@ Public, generic records of one OpenBot agent fleet. Each file says what that bot
 | [Schedule](fleet/schedule.md) | Keeps the calendar and coaches the user on using their day well. | Active |
 | [Career](fleet/career.md) | Handles applications, documents, and upskilling. | Active |
 | [Sales](fleet/sales.md) | Deleted on 2026-11-25. The lead-to-paid job sits on Agency. | Retired |
-| [Agency](fleet/agency.md) | Lead to paid, lead website audits, and the one task in the agency folder. Routines off. | Active |
+| [Agency](fleet/agency.md) | Merged into Grook; directive retained as migration history. | Retired |
 | [Parenting](fleet/parenting.md) | Handles household logistics. | Active |
 | [Engineering Lead](fleet/engineering-lead.md) | Writes plans and checks repos, and does not write or review code. | Active |
 | [Cable](fleet/cable.md) | Watches finance from mail and does not track expenses. | Active |
-| [Yotikbook](fleet/yotikbook.md) | Runs Facebook pages for money: original posts, plans and results. Drafts first; the user approves batches. | Active |
-| [Nookbud SM](fleet/nookbud-sm.md) | Social media for nookbud only. Reports to Yotikbook; drafts first. | Active |
-| [Mulat SM](fleet/mulat-sm.md) | Social media for the Mulat page only. Reports to Yotikbook; drafts first. | Active |
+| [Yotikbook](fleet/yotikbook.md) | Merged into Grook; directive retained as migration history. | Retired |
+| [Nookbud SM](fleet/nookbud-sm.md) | Merged into Grook; directive retained as migration history. | Retired |
+| [Mulat SM](fleet/mulat-sm.md) | Merged into Grook; directive retained as migration history. | Retired |
 
 ## What is here
 
