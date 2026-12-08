@@ -66,7 +66,7 @@ Times are Manila.
 | improve-scan | `45 9 * * *`, Manila | takes up to 3 findings, fixes vault-only ones, hands off the rest | no findings | active |
 | sunday-cleanup | `0 10 * * 0`, Manila | lists stale pending rows; removes nothing without a yes | nothing stale | active |
 | hourly-nudge | `30 8-18/2 * * *`, Manila | one pending item per run, 8am to 7pm only | empty or cooling down | active (resumed 2026-12-08) |
-| bujou-roadmap-move | every 5 min | one phase 5 roadmap move per run; lock file stops overlap; pauses itself after the first 10 slugs | lock held | active (temporary, added 2026-12-08) |
+| bujou-roadmap-move | daily 09:20 Manila | moves one roadmap a day from the inbox into notes; lock file stops overlap; pauses itself when none are left | lock held | active (added 2026-12-08; daily since 2026-12-09) |
 
 ## Tools needed
 
