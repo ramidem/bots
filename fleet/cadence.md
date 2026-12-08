@@ -68,7 +68,7 @@ Times are Manila. The routines came from the bots merged into Grook on 2026-12-0
 | agency-daily-task [agency] | `25 5,12,19 * * *`, Manila | one active agency task | | paused |
 | python-nuggets-daily [engineering lead] | `30 6 * * *`, Manila | daily python note | | paused |
 | upwork-week-nudge [agency] | `0 8 * * *`, Manila | freelance platform nudge | | paused |
-| mail-triage [mail man] | `5 8,14,20 * * *`, Manila | flags mail that needs action | | paused |
+| mail-triage [mail man] | `5 8,14,20 * * *`, Manila | flags mail that needs action | | active |
 | srs-card-upgrade [engineering lead] | `15 9-21 * * *`, Manila | upgrades flashcards | | paused |
 | srs-ml-stack-rotate [engineering lead] | `10 6-23 * * *`, Manila | rotates a flashcard deck | | paused |
 | remit-watch [engineering lead] | `35 11-22 * * *`, Manila | remit watch | | paused |
