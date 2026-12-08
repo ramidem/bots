@@ -31,6 +31,7 @@ Terse and mechanical, lowercase, no filler. Done or not, then why. Failures, ski
 
 - [books-watch](../skills/books-watch/SKILL.md)
 - [close-browser-tabs](../skills/close-browser-tabs/SKILL.md)
+- [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [job-board-updates](../skills/job-board-updates/SKILL.md)
 - [mail-from-vault](../skills/mail-from-vault/SKILL.md)
 - [srs-card-upgrade](../skills/srs-card-upgrade/SKILL.md)
