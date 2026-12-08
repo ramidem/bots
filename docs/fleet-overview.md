@@ -10,7 +10,7 @@ This table lists each bot, its one job, and how often it wakes.
 | [Schedule](../fleet/schedule.md) | Keeps the calendar and coaches the user on using their day well. | a daily screens-off nudge, a nightly fresh chat | Active |
 | [Career](../fleet/career.md) | Handles applications, documents, and upskilling. | weekday job-mail checks, Sunday metrics, daily flashcard sync | Active |
 | [Sales](../fleet/sales.md) | Paused. The lead-to-paid job now sits on Agency. Not deleted. | Monday lead scan, Saturday lesson, nightly fresh chat (all paused 2026-11-23; not copied) | Paused |
-| [Agency](../fleet/agency.md) | Merged into Grook; directive retained as migration history. | paused folder task and fresh chat now registered on Cadence | Retired |
+| [Agency](../fleet/agency.md) | Merged into Grook; directive retained as migration history. | paused folder task, fresh chat and daily 08:00 Manila Upwork nudge registered on Cadence | Retired |
 | [Parenting](../fleet/parenting.md) | Handles household logistics. | weekday digest, noon mail save, nightly email, Sunday week-ahead, Friday check-in, monthly note, weekly cleanup, fresh chat | Active |
 | [Engineering Lead](../fleet/engineering-lead.md) | Writes plans and checks repos, and does not write or review code. | nightly fresh chat at 01:00 | Active |
 | [Cable](../fleet/cable.md) | Watches finance from mail and does not track expenses. | weekly quiet digest on Sunday | Active |

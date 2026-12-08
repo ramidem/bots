@@ -26,7 +26,7 @@ Plain, short. One message per result, three lines at most. Quiet when nothing ch
 
 ## Wake
 
-Chat on demand. Three routines are registered and off: the folder task, a nightly fresh chat, and an old weekly nudge. None runs until the owner turns one on. The Monday lead scan and the Saturday lesson were not copied here.
+Chat on demand. Three routines are registered and off on Cadence: the folder task, a nightly fresh chat, and the migrated Upwork nudge (daily 08:00 Manila). None runs until the owner turns one on. The Monday lead scan and the Saturday lesson were not copied here.
 
 ## Model
 
