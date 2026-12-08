@@ -1,30 +1,23 @@
 # Agent fleet records
 
-Public, generic records of one OpenBot agent fleet. Each file says what that bot does, what it must not do, and how it is woken. The user is the person the bots serve. No personal data lives here.
+Public, generic records of one OpenBot agent fleet: what each bot does, what it must not do, and how it is woken. The user is the person the bots serve. No personal data lives here.
 
-| Bot | One job | Status |
-| --- | --- | --- |
-| [Grook](fleet/grook.md) | Routes each ask to its owner, checks the work, and gives one stream. | Active |
-| [Mail Man](fleet/mail-man.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Dr Egghead](fleet/dr-egghead.md) | Designs and reviews bots. | Active |
-| [Schedule](fleet/schedule.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Career](fleet/career.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Sales](fleet/sales.md) | Deleted on 2026-11-25. The lead-to-paid job sits on Agency. | Retired |
-| [Agency](fleet/agency.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Parenting](fleet/parenting.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Engineering Lead](fleet/engineering-lead.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Cable](fleet/cable.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Yotikbook](fleet/yotikbook.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Co-parent SM](fleet/coparent-sm.md) | Merged into Grook; directive retained as migration history. | Retired |
-| [Mulat SM](fleet/mulat-sm.md) | Merged into Grook; directive retained as migration history. | Retired |
+## Active bots
+
+| Bot | One job |
+| --- | --- |
+| [Grook](fleet/grook.md) | Routes each ask to its owner, checks the work, and gives one stream. |
+| [Dr Egghead](fleet/dr-egghead.md) | Designs and reviews bots. |
+| Cadence | Runs the scheduled routines and reports to Grook. |
+
+Retired bots keep their files in `fleet/` as migration history. [The fleet overview](docs/fleet-overview.md) lists every bot with its status and routines.
 
 ## What is here
 
-- `fleet/` holds one file per bot.
-- `skills/` holds generic copies of the skills the fleet uses.
-- `scripts/` holds the leak check and `sync-templates.mjs`.
-- `templates/` holds the output templates (status-log line, routine report). Each bot keeps a copy in its own folder; the repo file is the source. Run `node scripts/sync-templates.mjs <agents-dir> <map-file>` to refresh the copies.
-- `test/` holds the leak-check tests.
-- `docs/` holds the standing rules, the design method, the leak check, the fleet overview, the usage and proposals file, and the global setup.
+- `fleet/`: one file per bot.
+- `skills/`: generic copies of the fleet's skills and the global skills. [Setup](docs/setup.md) links them into place.
+- `docs/`: [standing rules](docs/standing-rules.md), [design and review](docs/design-and-review.md), [leak check](docs/leak-check.md), [usage and proposals](docs/usage.md).
+- `templates/`: output templates (status-log line, routine report). Refresh bot copies with `node scripts/sync-templates.mjs <agents-dir> <map-file>`.
+- `scripts/` and `test/`: the leak check, template sync, and their tests.
 
-See [the standing rules](docs/standing-rules.md), [design and review](docs/design-and-review.md), [the leak check](docs/leak-check.md), [the fleet overview](docs/fleet-overview.md), [usage and proposals](docs/usage.md), [the global skills setup](docs/setup.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [LICENSE](LICENSE).
+Change history is in git. See [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSE](LICENSE).
