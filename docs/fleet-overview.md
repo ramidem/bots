@@ -10,7 +10,7 @@ This table lists each bot, its one job, and how often it wakes.
 | [Schedule](../fleet/schedule.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |
 | [Career](../fleet/career.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |
 | [Sales](../fleet/sales.md) | Paused. The lead-to-paid job now sits on Agency. Not deleted. | Monday lead scan, Saturday lesson, nightly fresh chat (all paused 2026-11-23; not copied) | Paused |
-| [Agency](../fleet/agency.md) | Merged into Grook; directive retained as migration history. | paused folder task, fresh chat and daily 08:00 Manila Upwork nudge registered on Cadence | Retired |
+| [Agency](../fleet/agency.md) | Merged into Grook; directive retained as migration history. | paused folder task and daily 08:00 Manila Upwork nudge registered on Cadence | Retired |
 | [Parenting](../fleet/parenting.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |
 | [Engineering Lead](../fleet/engineering-lead.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |
 | [Cable](../fleet/cable.md) | Merged into Grook; directive retained as migration history. | routines on Cadence | Retired |

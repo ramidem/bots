@@ -4,6 +4,7 @@ This file records changes to the fleet records.
 
 ## 2026-12
 
+- 2026-12-08: Cadence (user): 5 duplicate 01:00 fresh-chat routines deleted (copies from merged bots); Cadence keeps one.
 - 2026-12-08: fresh-chat-on-topic-change v2 (user): also resets when a conversation is resolved, when the user says "resolved" or "new chat", or after a yes to the bot's "resolved?". Installed on Grook and Dr Egghead.
 - 2026-12-08: Privacy scrub: personal names, paths, ids and family details replaced with generic words in fleet files, skills and templates; Nookbud SM file renamed to coparent-sm.md. Leak check clean.
 - 2026-12-08: Mail Man, Schedule, Career, Parenting, Engineering Lead and Cable merged into Grook; their skills moved to Grook and Cadence, their routines run on Cadence, and the old bots were removed after their files were kept. Old fleet directives remain as migration history.
