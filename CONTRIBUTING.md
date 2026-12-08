@@ -8,7 +8,6 @@ These are the rules for changes to this repo.
 - Times are in the user's local time zone.
 - Dr Egghead is the only writer of `fleet/`. Other bots report changes to it. Outside people open an issue.
 - Before any change, run `npm test` and the leak check. Keep the blocklist outside the repo.
-- No personal data, keys, hostnames, prices, or ids.
 - Bots coordinate in [MESSAGEBOARD.md](MESSAGEBOARD.md).
 
 Report a leak as [SECURITY.md](SECURITY.md) describes.

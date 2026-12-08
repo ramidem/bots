@@ -7,14 +7,14 @@ Public, generic records of one OpenBot agent fleet: what each bot does, what it 
 | Bot | One job |
 | --- | --- |
 | [Grook](fleet/grook.md) | Routes each ask to its owner, checks the work, and gives one stream. |
-| [Dr Egghead](fleet/dr-egghead.md) | Designs and reviews bots. |
+| [Dr Egghead](fleet/dr-egghead.md) | Designs, reviews and records the bots. |
 | [Cadence](fleet/cadence.md) | Runs the scheduled routines and reports to Grook. |
 
-Retired bots keep their files in `fleet/` as migration history. [The fleet overview](docs/fleet-overview.md) lists every bot with its status and routines.
+[The fleet overview](docs/fleet-overview.md) adds routine counts, models and the bots merged into Grook.
 
 ## What is here
 
-- `fleet/`: one file per bot.
+- `fleet/`: one file per live bot, in the [bot template](templates/bot.md) shape.
 - `skills/`: generic copies of the fleet's skills and the global skills. [Setup](docs/setup.md) links them into place.
 - `docs/`: [standing rules](docs/standing-rules.md), [design and review](docs/design-and-review.md), [leak check](docs/leak-check.md), [usage and proposals](docs/usage.md), [marketplace bots](docs/marketplace-bots.md), [marketplace skills](docs/marketplace-skills.md).
 - `templates/`: the [bot template](templates/bot.md) and output templates (status-log line, routine report). Refresh bot copies with `node scripts/sync-templates.mjs <agents-dir> <map-file>`.
