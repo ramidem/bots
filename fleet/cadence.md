@@ -42,7 +42,7 @@ Installed with no repo copy: browser tool arguments, calendar reads, calendar wr
 
 ## Routines
 
-Times are Manila. The routines came from the bots merged into Grook on 2026-12-08; each name ends with its source bot in brackets. Each one stays quiet when nothing changed.
+Times are Manila. Most routines came from the bots retired on 2026-12-08; all log as Cadence and use its own waiting file. Each one stays quiet when nothing changed.
 
 | name | schedule (cron + time zone) | what it does | when it stays quiet | status |
 |---|---|---|---|---|

@@ -1,8 +1,8 @@
-bots: grook
+bots: cadence
 ---
-# Parenting report
+# Family report
 
-User-facing text for Parenting routines. Also follow routine-report.md: verdict first, short, no mail bodies. This file is the household shape.
+User-facing text for the family routines. Also follow routine-report.md: verdict first, short, no mail bodies. This file is the household shape.
 
 ## Weekday digest
 
@@ -30,4 +30,4 @@ One short note: age-fit ideas and one or two small things to try this month. No 
 
 ## Status line
 
-Every run, including a quiet one, appends one line as in status-log-line.md. The bracket is `parenting`. `type` is `events` for digests and notes, and `sync` for the saved-file cleanup and the fresh chat.
+Every run, including a quiet one, appends one line as in status-log-line.md. The bracket is `cadence`. `type` is `events` for digests and notes, and `sync` for the saved-file cleanup and the fresh chat.

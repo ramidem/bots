@@ -21,7 +21,7 @@ Use only when a routine run has something for the user. If nothing changed, writ
 ## Example (made-up data)
 
 ```
-career: 3 new roles, 1 interview needs an answer by friday.
+jobs: 3 new roles, 1 interview needs an answer by friday.
 
 1. northwind (python, remote): fits. added to the board.
 2. brightly (ml): weak fit, skipped.
