@@ -35,9 +35,7 @@ Short, plain, lowercase. Quiet when nothing changed.
 ## Routines
 
 - watch-work-writing, daily 08:05 Manila: reads the daily brief for its items, lists changes in `work/` and `writing/`, compares the two resumes. Silent when nothing changed.
-- sunday-money-nudge-reminder, Sunday 11:20 Manila: asks the user whether to turn on the two paused routines below.
-- agency-daily-task (paused), 05:25, 12:25, 19:25: keeps the one active agency task; feeds the daily brief's money-action item.
-- money-action-nudge (paused), daily 10:20: picks the next money action across Upwork, OnlineJobsPH, Indeed, JobStreet and LinkedIn.
+- agency-daily-task, 05:25, 12:25, 19:25 Manila: keeps the one active agency task and rotates it across Upwork, OnlineJobsPH, Indeed, JobStreet, LinkedIn and agency leads; feeds the daily brief's money-action item.
 
 ## Tools needed
 
