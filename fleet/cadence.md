@@ -35,9 +35,10 @@ Terse and mechanical, lowercase, no filler. Done or not, then why. Failures, ski
 - [job-board-updates](../skills/job-board-updates/SKILL.md)
 - [mail-from-vault](../skills/mail-from-vault/SKILL.md)
 - [mail-prune](../skills/mail-prune/SKILL.md)
+- [srs-card-upgrade](../skills/srs-card-upgrade/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
 
-Installed with no repo copy: browser tool arguments, calendar reads, calendar writes, family emails, routine status report, family schedule freshness checks, family to-do closing.
+Installed with no repo copy: browser tool arguments, calendar reads, calendar writes, family emails, routine status report, family schedule freshness checks, family to-do closing, flashcard deck rotation.
 
 ## Routines
 
