@@ -67,6 +67,7 @@ Times are Manila.
 | sunday-cleanup | `0 10 * * 0`, Manila | lists stale pending rows; removes nothing without a yes | nothing stale | active |
 | hourly-nudge | `30 8-18/2 * * *`, Manila | one pending item per run, 8am to 7pm only | empty or cooling down | active (resumed 2026-12-08) |
 | bujou-roadmap-move | daily 09:20 Manila | moves one roadmap a day from the inbox into notes; lock file stops overlap; pauses itself when none are left | lock held | active (added 2026-12-08; daily since 2026-12-09) |
+| mail-received | webhook, event `mail.received` | wakes on new mail from the n8n "Inbox watch → Grook" flow | no mail | added 2026-12-09; feed off until mail logins are added |
 
 ## Tools needed
 
