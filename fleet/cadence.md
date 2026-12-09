@@ -46,8 +46,6 @@ Times are Manila. The routines came from the bots merged into Grook on 2026-12-0
 
 | name | schedule (cron + time zone) | what it does | when it stays quiet | status |
 |---|---|---|---|---|
-| mail-copy | webhook, hourly caller | copies mail into the notes vault | always | paused 2026-12-09 (n8n replaces it; delete after 1 day with no mail gaps) |
-| New mail copied, alert owner | webhook, after each copy | flags copied mail that needs action | nothing to flag | paused 2026-12-09 (n8n flow does it; delete with mail-copy) |
 | fresh-chat-1am | `0 1 * * *`, Manila | starts a fresh chat | always | active |
 | bujou-change-watch | `50 2,5,8,11,14,17,20,23 * * *`, Manila | watches the notes vault for changes | nothing changed | active |
 | family-schedule-check-morning | `25 5 * * *`, Manila | checks the family schedule | nothing changed | active |

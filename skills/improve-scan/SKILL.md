@@ -11,7 +11,7 @@ Act as the user's proactive VA: find things to improve, fix, add, remove or call
 
 - `work/plan/GOALS.md` (the user's top 3 goals).
 - `work/plan/IMPROVE.md`: the last 14 days of blocks.
-- `PENDING.md` at the vault root, `DAILY.md`, `work/plan/ACTIONS.md`, `work/plan/OFFERINGS.md`, `work/plan/DEDUPE.md`, `SCHEDULE.md`.
+- `PENDING.md` at the vault root, `DAILY.md`, `work/plan/ACTIONS.md`, `work/plan/OFFERINGS.md`, `work/plan/DEDUPE.md`.
 - `~/OpenBot/Shared/waiting/`: `status-log.md` and every bot's waiting file. These are the bots' waiting lists, so bots never need to message Grook.
 - `work/jobs/JOBBOARD.md` and the `work/agency/` files, for the job and freelance goals (Upwork, job sites).
 
