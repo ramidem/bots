@@ -55,7 +55,6 @@ Times are Manila. The routines came from the bots merged into Grook on 2026-12-0
 | srs-sync-daily | `30 7 * * *`, Manila | flashcard sync | nothing changed | active |
 | job-mail-check-morning | `40 8 * * 1-5`, Manila | job mail check | nothing changed | active |
 | monthly-family-development-note | `0 9 1 * *`, Manila | monthly development note | nothing changed | active |
-| noon-family-mail-save | `40 12 * * 1-5`, Manila | saves family mail | nothing changed | active |
 | family-mail-local-cleanup | `30 13 * * 0`, Manila | cleans local family mail | nothing changed | active |
 | weekly-metrics-refresh | `0 16 * * 0`, Manila | job board metrics | nothing changed | active |
 | weekly-finance-digest | `20 16 * * 0`, Manila | finance watch | nothing changed | active |
