@@ -35,10 +35,9 @@ Terse and mechanical, lowercase, no filler. Done or not, then why. Failures, ski
 - [job-board-updates](../skills/job-board-updates/SKILL.md)
 - [mail-from-vault](../skills/mail-from-vault/SKILL.md)
 - [mail-prune](../skills/mail-prune/SKILL.md)
-- [srs-card-upgrade](../skills/srs-card-upgrade/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
 
-Installed with no repo copy: browser tool arguments, calendar reads, calendar writes, family emails, routine status report, family schedule freshness checks, family to-do closing, flashcard deck rotation.
+Installed with no repo copy: browser tool arguments, calendar reads, calendar writes, family emails, routine status report, family schedule freshness checks, family to-do closing.
 
 ## Routines
 
@@ -65,12 +64,8 @@ Times are Manila. The routines came from the bots merged into Grook on 2026-12-0
 | screens-off-nudge | `45 22 * * *`, Manila | screens-off nudge | never | active |
 | Mulat nightly [mulat sm] | `55 23 * * *`, Manila | reviews and schedules tomorrow's posts, until 2027-01-01 | nothing changed | paused 2026-12-09 (owner) |
 | agency-daily-task | `25 5,12,19 * * *`, Manila | one active agency task | | paused |
-| python-nuggets-daily | `30 6 * * *`, Manila | daily python note | | paused |
 | upwork-week-nudge | `0 8 * * *`, Manila | freelance platform nudge | | paused |
 | mail-prune-daily | `10 4 * * *`, Manila | `mail-prune`: deletes vault mail copies 3+ days old, no approval | nothing deleted | active |
-| srs-card-upgrade | `15 9-21 * * *`, Manila | upgrades flashcards | | paused |
-| srs-ml-stack-rotate | `10 6-23 * * *`, Manila | rotates a flashcard deck | | paused |
-| remit-watch | `35 11-22 * * *`, Manila | remit watch | | paused |
 
 ## Tools needed
 
