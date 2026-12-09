@@ -1,6 +1,6 @@
 ---
 name: site-audit-report
-description: Finalize a lead audit report — area score table, top findings to offer IDs, companion audit.json, Shared Sales summary, and one handoff message. Use after section probes and the 14 checks, or alone to close a draft that is already filled.
+description: Finalize a lead audit report — area score table, top findings to offer IDs, companion audit.json, Shared summary, and one handoff message. Use after section probes and the 14 checks, or alone to close a draft that is already filled.
 example-prompt: Finalize audit report for lead acme-co.
 ---
 
@@ -29,7 +29,7 @@ Pitch, prices, offer ranking, or overall site score out of 100. Invent metrics. 
    - Re-measure the asset size on the live site before the report is final; say who measured each number.
 6. **Evidence pack.** Prefer relative paths under `audits/<lead>/` (`lighthouse-*.json`, `shots/`, `html/`) when files exist.
 7. **Write `audit.json`.** Same folder. Match `audit-schema.ts`: required `audited_url`, `area_scores`, `crawl_scope`, `summary`, `findings[].area` and `findings[].result`; measurements only with real `tool`/`metric`/`value`/`run_at`. Priorities lowercase (`p0`…). `report_path` = `audits/<lead>/audit.md`.
-8. **Sales summary.** Short fact-only file at `<shared>/Data/audits/<lead>.md` (lead, URL, date, P0/P1/P2 counts, top fails, path to full report).
+8. **Shared summary.** Short fact-only file at `<shared>/Data/audits/<lead>.md` (lead, URL, date, P0/P1/P2 counts, top fails, path to full report).
 9. **Hand off once.** Message Grook (or the asker): lead, URL, status, counts, summary line, paths. Stop.
 
 ## Verify
