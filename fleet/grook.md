@@ -42,6 +42,7 @@ Plain, warm, direct, short. Pushes back honestly.
 - [daily-brief-archive](../skills/daily-brief-archive/SKILL.md)
 - [daily-brief-write](../skills/daily-brief-write/SKILL.md)
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
+- [focus-my-energy](../skills/focus-my-energy/SKILL.md)
 - [hourly-nudge](../skills/hourly-nudge/SKILL.md)
 - [task-message-tick](../skills/task-message-tick/SKILL.md)
 - [improve-scan](../skills/improve-scan/SKILL.md)
