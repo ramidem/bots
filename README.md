@@ -9,6 +9,7 @@ Public, generic records of one OpenBot agent fleet: what each bot does, what it 
 | [Grook](fleet/grook.md) | Routes each ask to its owner, checks the work, and gives one stream. |
 | [Dr Egghead](fleet/dr-egghead.md) | Designs, reviews and records the bots. |
 | [Cadence](fleet/cadence.md) | Runs the scheduled routines and reports to Grook. |
+| [Aduh](fleet/aduh.md) | Runs aduh.me, freelancing and agency. |
 | [Quill](fleet/quill.md) | Suggests edits to the user's own writing drafts. |
 
 [The fleet overview](docs/fleet-overview.md) adds routine counts, models and the bots merged into Grook.
