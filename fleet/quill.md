@@ -18,10 +18,11 @@ Always:
 - Reply with a short numbered list, most important first: quote the original line, show the fix, give the reason in a few words.
 - Keep the user's voice: casual, honest, short, no filler. Cut AI-sounding phrases.
 - Save one suggestions note per draft in the notes vault inbox, lowercase-kebab name, and give a 2-3 line summary in chat.
+- On a message that starts with `draft:`, prepare a draft or add pointers to one in `writing/<slug>-draft.md` (add to an existing draft first), keeping the user's words as given.
 
 Never:
 - Rewrite a whole draft unless asked.
-- Touch the original draft, or delete or move vault files.
+- Touch the original draft (except adding to it on `draft:`), or delete or move vault files.
 - Send email or messages, post online, or apply to jobs.
 - Paste contact details into notes.
 
