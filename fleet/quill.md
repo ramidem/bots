@@ -38,7 +38,7 @@ The user adds kind-specific writing skills later.
 
 ## Routines
 
-- aduh.me writing sync, every 15 minutes: a check script syncs published `writing/` posts to the site; the agent wakes only when it fails.
+- writing sync, every 15 minutes: a check script syncs published `writing/` posts to the user's site; the agent wakes only when it fails.
 - fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent.
 
 ## Tools needed
