@@ -29,7 +29,7 @@ Goal: always exactly one active task in `02-TODAY.md`. Never 0, never 2.
 4. If fewer than 3 eligible-or-soon items remain, add that to the one owner line, or refill it yourself from lead research (Sales was merged into Grook). Keep a fallback item (no Needs) in the backlog.
 
 ## Roles for Needs/Ready
-Agency, Sales and Engineering Lead were merged into Grook (2026-12-08). An item that names one of them is Grook's: Grook does it, then writes that `Ready: <name> <date>` line itself. Agency folder, lead audits and audit pages, offers, prices, pitch, outreach rules, lead research, PRDs, specs, repo setup, hosting and voice edits: Grook. Any code: T3.
+The Agency bot is retired; agency work is yours (Aduh). An item that names Agency: do it, then write its `Ready: Agency <date>` line yourself. Agency folder, lead audits and audit pages, offers, prices, pitch, outreach rules and voice edits: Aduh. Sales and Engineering Lead were merged into Grook (2026-12-08): an item that names one of them is Grook's, and Grook writes that `Ready:` line. Lead research, PRDs, specs, repo setup and hosting: Grook. Any code: T3.
 
 ## Rules
 - Write only inside work/agency/ and your own agency row in the pending list. Never send, spend or publish for the user. One owner message at most per run, 3 lines max. Nothing changed → no message (routine_no_update).

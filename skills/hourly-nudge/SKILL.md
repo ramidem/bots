@@ -74,7 +74,7 @@ Another routine can ask for a quick refresh before it reads the pending list. Do
      - If Source contains `JOB:` or Owner is Career: follow the job-board-updates skill: move the row out of Active and log it in Metrics history.
      - If Source contains `FINANCE:` or Owner is Cable: follow the books-watch skill for `FINANCE.md` (vault root): update the matching row's cells in place (paid: its §3 status and balance; decided: drop it from §9). Never append log lines.
      - `MAIL:`, bare `BOT:`, or other sources: nothing beyond the tombstone steps.
-  5b. Agency task: if the id starts with `agency-` (source `work/agency/02-TODAY.md`), follow the agency-daily-task skill (Agency was merged into Grook): write the Status line under the task in 02-TODAY.md (`done`, `dropped` or `swap`), log it, and promote the next task.
+  5b. Agency task: if the id starts with `agency-` (source `work/agency/02-TODAY.md`), write the Status line under the task in 02-TODAY.md (`done`, `dropped` or `swap`). Aduh's agency-daily-task run logs it and promotes the next task.
   6. Confirm to the user in one short line that X is cleared (and which source file you updated, if any).
 - "snooze X 2d": set `nudged` to `snz <MM-DD>`, the day the snooze ends, computed in Manila time for N days (`TZ=Asia/Manila date -v+Nd +%m-%d`, N = the days asked, 1 if none; plain `date` returned the wrong day). The item stays and is not picked until that day. Do not change `DAILY.md`, the job board, or the finance file.
 - "what's pending": list the items by tier, one short line each, no mail text.

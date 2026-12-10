@@ -64,7 +64,6 @@ Times are Manila. Most routines came from the bots retired on 2026-12-08; all lo
 | family-schedule-check-evening | `0 21 * * *`, Manila | checks the family schedule | nothing changed | active |
 | screens-off-nudge | `45 22 * * *`, Manila | screens-off nudge | never | active |
 | Mulat nightly [mulat sm] | `55 23 * * *`, Manila | reviews and schedules tomorrow's posts, until 2027-01-01 | nothing changed | paused 2026-12-09 (owner) |
-| agency-daily-task | `25 5,12,19 * * *`, Manila | one active agency task | | paused |
 | upwork-week-nudge | `0 8 * * *`, Manila | freelance platform nudge | | paused |
 | mail-prune-daily | `10 4 * * *`, Manila | `mail-prune`: deletes vault mail copies 3+ days old, no approval | nothing deleted | active |
 
