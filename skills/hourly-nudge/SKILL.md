@@ -72,7 +72,7 @@ Another routine can ask for a quick refresh before it reads the pending list. Do
   4. Clear the daily brief (`DAILY.md` at the vault root above). You own this file. Find Focus bullets and any `**notes**` lines that match X by words in the item. Remove matching Focus bullets. For matching notes lines, change the marker to `**notes-done**` and keep the text; never delete notes. Leave the `## 📅 Weekly review` section untouched. Write to a temp file, rename over `DAILY.md`, then read back the first 12 lines to verify.
   5. Clear the owned source file (Career and Cable were merged into Grook on 2026-12-08, so Grook does this itself):
      - If Source contains `JOB:` or Owner is Career: follow the job-board-updates skill: move the row out of Active and log it in Metrics history.
-     - If Source contains `FINANCE:` or Owner is Cable: follow the books-watch skill for `FINANCE.md`: remove or tick the Action needed line, keep the file slim.
+     - If Source contains `FINANCE:` or Owner is Cable: follow the books-watch skill for `FINANCE.md` (vault root): update the matching row's cells in place (paid: its §3 status and balance; decided: drop it from §9). Never append log lines.
      - `MAIL:`, bare `BOT:`, or other sources: nothing beyond the tombstone steps.
   5b. Agency task: if the id starts with `agency-` (source `work/agency/02-TODAY.md`), follow the agency-daily-task skill (Agency was merged into Grook): write the Status line under the task in 02-TODAY.md (`done`, `dropped` or `swap`), log it, and promote the next task.
   6. Confirm to the user in one short line that X is cleared (and which source file you updated, if any).
