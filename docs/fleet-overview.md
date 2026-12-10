@@ -3,7 +3,7 @@
 | Bot | One job | Routines | Model |
 | --- | --- | --- | --- |
 | [Grook](../fleet/grook.md) | Routes each ask to its owner, checks the work, and gives one stream. | 9 active, 1 webhook | Claude Sonnet 5.5, medium |
-| [Dr Egghead](../fleet/dr-egghead.md) | Designs, reviews and records the bots. | 8 active, 1 paused | Claude Sonnet 5.5, medium |
+| [Dr Egghead](../fleet/dr-egghead.md) | Designs, reviews and records the bots. | 6 active | Claude Sonnet 5.5, medium |
 | [Cadence](../fleet/cadence.md) | Runs the scheduled routines and reports to Grook. | 20 active, 8 paused | Claude Sonnet 5.5, medium |
 | [Aduh](../fleet/aduh.md) | Runs aduh.me, freelancing and agency. | 2 active | Claude Sonnet 5.5, medium |
 | [Quill](../fleet/quill.md) | Suggests edits to the user's own writing drafts. | none, on demand | Claude Sonnet 5.5, medium |

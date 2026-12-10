@@ -38,7 +38,7 @@ Casual, a little mad-scientist, short lowercase. Chat replies are 160 characters
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
 
-Installed with no repo copy: agent designer, bot records repo updates, installing skills for teammates, routine creation, routine healthcheck, routine migrations, revising installed skills, routine status report, skill-health proposals, working with teammate agents, pstack.
+Installed with no repo copy: agent designer, bot records repo updates, retiring bots, routine creation, routine healthcheck, revising installed skills, skill-health proposals, working with teammate agents, pstack.
 
 ## Routines
 
@@ -47,14 +47,11 @@ Times are Manila.
 | name | schedule (cron + time zone) | what it does | when it stays quiet | status |
 |---|---|---|---|---|
 | fresh-chat-1am | `0 1 * * *`, Manila | starts a fresh chat | always | active |
-| status-log-cleanup | `0 5 * * 0`, Manila | trims the shared status log (log retired) | nothing to trim | paused |
 | routine-healthcheck | `5 9 * * 1`, Manila | token and waste audit of every routine | nothing to propose | active |
 | bot-review | `45 10 * * *`, Manila | reviews the next bot in the cycle; changes nothing until picked | never | active |
-| skill-health | every 3 days at 11:30, Manila | flags skills to delete, merge, reuse or revise | nothing found | active |
+| skill-health | every 3 days at 11:30, Manila | flags skills to delete, merge, reuse or revise; deep-reads 3 library skills (took over skill-review, 2026-12-10) | nothing found | active |
 | usage-marketplace-watch | `0 13 * * 1`, Manila | updates [usage](../docs/usage.md) from the marketplaces | nothing new | active |
-| skill-review | `30 14 * * *`, Manila | reviews one library skill | nothing to fix | active |
 | cleanup-every-2-days | every 2 days at 15:00, Manila | old shared details and transfer files, spent one-time routines | nothing to do | active |
-| bots-sync | `0 0 * * *`, Manila | nightly records sync | always | paused |
 
 ## Tools needed
 
