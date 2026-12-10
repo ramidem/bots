@@ -13,7 +13,7 @@ example-prompt: Scan money mail since the last scan and update FINANCE.md in pla
 | What | Where |
 |---|---|
 | FINANCE (only copy) | `<notes-vault>/FINANCE.md` (vault root) |
-| Mail copies | use **mail-from-vault** (`personal/mail/me/…`) |
+| Money mail | `MAIL:me/…` rows in the pending list (`dailies/data.json`); mail is no longer saved to the vault |
 
 The old `finance/` folder is gone. Its log is archived at `archive/finance/`; never write there.
 
@@ -31,15 +31,14 @@ The old `finance/` folder is gone. Its log is archived at `archive/finance/`; ne
 
 ## Steps (scan / update)
 
-1. Freshness via mail-from-vault (`.status.json`).
-2. Search `personal/mail/me` for bank and bill senders since the header's **As of** date (or the window Grook named).
-3. Keep only hits that change a cell: a balance, limit, min due, due date, status, or a new open decision.
-4. Update the matching row's cells in §2 or §3. Add a row only for a new account or creditor. Last-4 only, never full numbers.
-5. A new or moved due date: update the §4 gantt line. A new main-card available-credit reading: add the point to §7.
-6. Recompute §1 cells only when every input is known; otherwise leave `?`. Update **Accounts past due** with what it counts.
-7. A paid or decided item: update its §3 status or remove it from §9. Remove the matching pending row (waiting-on-owner).
-8. On the 1st of a month, fill the §8 row for the month that ended, with `?` where unknown.
-9. Set **As of** in the header to today (Manila).
+1. Read the `MAIL:me/` pending rows from bank and bill senders since the header's **As of** date (or the window Grook named).
+2. Keep only hits that change a cell: a balance, limit, min due, due date, status, or a new open decision.
+3. Update the matching row's cells in §2 or §3. Add a row only for a new account or creditor. Last-4 only, never full numbers.
+4. A new or moved due date: update the §4 gantt line. A new main-card available-credit reading: add the point to §7.
+5. Recompute §1 cells only when every input is known; otherwise leave `?`. Update **Accounts past due** with what it counts.
+6. A paid or decided item: update its §3 status or remove it from §9. Remove the matching pending row (waiting-on-owner).
+7. On the 1st of a month, fill the §8 row for the month that ended, with `?` where unknown.
+8. Set **As of** in the header to today (Manila).
 
 ## Never
 
@@ -49,7 +48,6 @@ The old `finance/` folder is gone. Its log is archived at `archive/finance/`; ne
 - Full account or card numbers
 - Dated log lines, new sections, expense ledgers, categories or spend lists
 - Paste mail bodies into chat or shared tables
-- Edit mail copies
 - Message anyone but Grook (and the user when asked through Grook)
 
 ## Weekly quiet digest (to Grook only)

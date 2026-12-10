@@ -28,7 +28,6 @@ Run the `hourly-nudge` skill's "Refresh only" mode: it syncs the pending list fr
 - Pending list (`pending.items`): the top P1 and P2 items by `priority`, and the count of items whose `source` contains `JOB:`. `note` is the user's own text, never edit it. Ignore any item with `done: true` (done, awaiting the nudge sync) in every list and count below. Never set `done`; the 07:45 refresh writes only the `pending` key, keeping `done` and `note`. Also count items whose `source` contains `CHECK:` (N) and list their short names. Do not read JOBBOARD, FINANCE or bot reports directly; the pending list already holds what they contribute.
 - Calendar: `node <calma-repo>/src/calma.ts calendar-week .` for today plus 48 hours, Manila time. Never run calma auth, uninstall, create, update, or delete; never read `~/.config/calma`. Reason: this skill must not change the calendar or credentials.
 - If the calendar command fails because the routine still calls the old `calma/calma.mjs` path, treat it as a stale routine path, not a calma bug: the old file no longer exists. Verify `node <calma-repo>/src/calma.ts calendar-week .` runs on this machine, then ask Dr Egghead to change only that path in the routine text (leave T3 out of the fix) and read the routine back to confirm the path and the rest of the settings are unchanged. Do not add a yes/no pending item for the user.
-- Mail freshness: `personal/mail/.status.json` through mail-from-vault (ok and finished_at only), and today's mail file path for Links.
 - Notion: only if tools are connected; otherwise skip.
 
 ### Step 4: Write once
@@ -43,15 +42,15 @@ Use template `<grook-workspace>/daily-brief-template.md`.
 
 1. **Header**: Date, Primary Goal (one outcome), Last updated.
 2. **Focus**: the top P1 items, then the top P2 items, from the pending list, as **one** list; max **5** one-line bullets. Overdue and money first (the file's order already does this). A `CHECK:` item goes into Focus only when its `shipped` date is more than 3 days before today (use `TZ=Asia/Manila date`). It counts toward the max 5 and is written as `Check: <thing>`. A `CHECK:` row younger than that appears only in the Today line.
-3. **Today**: Done; Jobs needing you (count of pending items whose `source` contains `JOB:`, plus the JOBBOARD link); New to check: N — <names> (omit the line when N is 0; names are the short names after `CHECK:`, comma-separated); Mail freshness.
-4. **Links**: job board, `FINANCE`, the pending list `dailies/data.json`, today's mail path.
+3. **Today**: Done; Jobs needing you (count of pending items whose `source` contains `JOB:`, plus the JOBBOARD link); New to check: N — <names> (omit the line when N is 0; names are the short names after `CHECK:`, comma-separated).
+4. **Links**: job board, `FINANCE`, the pending list `dailies/data.json`.
 
 Keep `## 📅 Weekly review` exactly if present. Never edit or remove it.
 Never add Blocker Board, Bots, or Parking sections.
 
 ## Write criteria
 
-**IN:** Primary Goal (one outcome, taken from the top P1 item); Focus from the pending list; Today done, jobs count, mail; Links.
+**IN:** Primary Goal (one outcome, taken from the top P1 item); Focus from the pending list; Today done, jobs count; Links.
 
 **OUT:** job row details (they stay on the board and in the pending list); login, OTP, and security notices; application-submitted mail; bot chatter with nothing for the user; duplicate links; full calendar dump (gather the calendar; do not print it in the chat message); nested Owner/Next/Due blocks; stale items with no next step (prune); finance line items (one Focus bullet comes from the pending list if due soon).
 
@@ -76,7 +75,7 @@ Goal: one outcome from the top P1 item. Add one short clause if it is overdue or
 Focus:
 - one short line per item, as many or as few as there are
 
-Today: what is done, or nothing done yet. How many jobs need the user (count of pending items whose `source` contains `JOB:`). Mail freshness in one clause. Notes: `No notes`, or the one-line answer if they asked a question.
+Today: what is done, or nothing done yet. How many jobs need the user (count of pending items whose `source` contains `JOB:`). Notes: `No notes`, or the one-line answer if they asked a question.
 Add `New to check: N — names` when N is above 0.
 
 Chat Focus source (this message only): every P1 item, then every P2 item, from the pending list, plus a user note that needs action outside the brief. No maximum of 5. One item is one line. Zero items: write `- none`. Do not cap the message at 8 lines or 3 lines. `DAILY.md` may still store only 5 Focus bullets.
@@ -96,7 +95,7 @@ Focus:
 - send that homepage draft
 - pay the domain renewal before Friday
 
-Today: the logo versions are done. Two jobs need you. Mail is current as of 8:10. No notes.
+Today: the logo versions are done. Two jobs need you. No notes.
 
 ## Voice
 

@@ -9,7 +9,7 @@ Outcome: yesterday's day is kept as `briefs/D-brief.md` (D = the date in the old
 
 Vault: `<notes-vault>`. Template: `~/OpenBot/Agents/<ceo-agent>/daily-brief-template.md`.
 
-DAILY.md sections: Header (Date, Primary Goal, Last updated), Focus, Today (Done, Jobs needing you, Mail), Links, and an optional `## 📅 Weekly review`.
+DAILY.md sections: Header (Date, Primary Goal, Last updated), Focus, Today (Done, Jobs needing you), Links, and an optional `## 📅 Weekly review`.
 
 ## Steps
 
@@ -19,7 +19,6 @@ DAILY.md sections: Header (Date, Primary Goal, Last updated), Focus, Today (Done
 4. If `briefs/D-brief.md` already exists, do not overwrite it and do not change DAILY.md. Report one line to the owner and stop.
 5. Gather for day D, read-only:
    - Calendar: `node ~/Code/<owner>/calma/src/calma.ts calendar-week`, keep only events dated D. Titles and times only. Use no other calma command.
-   - Mail: `personal/mail/me/D-mail.md` from the vault. Sender, subject and time only. No bodies.
    - DAILY.md itself: the Primary Goal, the Focus items (done or not), and the Done line from Today.
 6. Write `briefs/D-brief.md`, exactly this format, with the date D:
 
@@ -46,7 +45,7 @@ DAILY.md sections: Header (Date, Primary Goal, Last updated), Focus, Today (Done
 7. Write a new `DAILY.md` for today from the template (Header, Focus, Today, Links only):
    - Header: today's date, a placeholder Primary Goal, Last updated with the current time.
    - Focus: unchecked items carry over as ♺ Rollover (max 5). Done items are dropped. The first brief of the day rebuilds Focus from the pending list.
-   - Today: Done "none yet", Jobs needing you and Mail left for the brief run to fill.
+   - Today: Done "none yet", Jobs needing you left for the brief run to fill.
    - Links unchanged.
    - Keep a `## 📅 Weekly review` section only if the old file had one; do not edit it.
    Write to a temp file, then rename.

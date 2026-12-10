@@ -33,8 +33,6 @@ Terse and mechanical, lowercase, no filler. Done or not, then why. Failures, ski
 - [close-browser-tabs](../skills/close-browser-tabs/SKILL.md)
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [job-board-updates](../skills/job-board-updates/SKILL.md)
-- [mail-from-vault](../skills/mail-from-vault/SKILL.md)
-- [mail-prune](../skills/mail-prune/SKILL.md)
 - [srs-card-upgrade](../skills/srs-card-upgrade/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
 
@@ -65,7 +63,7 @@ Times are Manila. Most routines came from the bots retired on 2026-12-08; all lo
 | screens-off-nudge | `45 22 * * *`, Manila | screens-off nudge | never | active |
 | Mulat nightly [mulat sm] | `55 23 * * *`, Manila | reviews and schedules tomorrow's posts, until 2027-01-01 | nothing changed | paused 2026-12-09 (owner) |
 | upwork-week-nudge | `0 8 * * *`, Manila | freelance platform nudge | | paused |
-| mail-prune-daily | `10 4 * * *`, Manila | `mail-prune`: deletes vault mail copies 3+ days old, no approval | nothing deleted | active |
+| mail-prune-daily | `10 4 * * *`, Manila | `mail-prune`: deletes vault mail copies 3+ days old, no approval | nothing deleted | paused 2026-12-10 (mail no longer saved to the vault) |
 
 ## Tools needed
 
