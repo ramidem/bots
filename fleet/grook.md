@@ -60,6 +60,7 @@ Times are Manila.
 |---|---|---|---|---|
 | fresh-chat-1am | `0 1 * * *`, Manila | starts a fresh chat | always | active |
 | dedupe-daily | `30 4 * * *`, Manila | lists up to 5 duplicate groups | nothing to list | active |
+| calendar-pending-sync | `0 5 * * *`, Manila | read-only: compares the calendar with the pending list | nothing differs | active (added 2026-12-10) |
 | daily-brief-archive | `40 5 * * *`, Manila | archives yesterday's brief, starts today's | always; no message | active |
 | checkin-3x | `0 6,12,19 * * *`, Manila | sends the user one item: due, dedupe batch, offering, next action | nothing to send | active |
 | daily-brief | `45 7,13,16,19 * * *`, Manila | writes the daily brief; messages at 07:45 and 19:45 | later runs with nothing new | active |
