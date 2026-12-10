@@ -57,8 +57,8 @@ Times are Manila. Most routines came from the bots retired on 2026-12-08; all lo
 | weekly-metrics-refresh | `0 16 * * 0`, Manila | job board metrics | nothing changed | active |
 | weekly-finance-digest | `20 16 * * 0`, Manila | finance watch | nothing changed | active |
 | friday-family-check-in | `20 18 * * 5`, Manila | family check-in | nothing changed | active |
-| sunday-week-ahead-family-email | `0 19 * * 0`, Manila | week-ahead family email draft | nothing changed | active |
-| nightly-next-day-family-email | `20 20 * * 0-4`, Manila | next-day family email draft | nothing changed | active |
+| sunday-week-ahead-family-email | `0 19 * * 0`, Manila | week-ahead family email draft; a moved date goes on the calendar at once, plus a check-calendar task row | nothing changed | active |
+| nightly-next-day-family-email | `20 20 * * 0-4`, Manila | next-day family email draft; a moved date goes on the calendar at once, plus a check-calendar task row | nothing changed | active |
 | family-schedule-check-evening | `0 21 * * *`, Manila | checks the family schedule | nothing changed | active |
 | screens-off-nudge | `45 22 * * *`, Manila | screens-off nudge | never | active |
 | Mulat nightly [mulat sm] | `55 23 * * *`, Manila | reviews and schedules tomorrow's posts, until 2027-01-01 | nothing changed | paused 2026-12-09 (owner) |
