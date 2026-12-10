@@ -32,11 +32,14 @@ Short, plain words. Quiet when there is nothing to say.
 
 ## Skills
 
-None yet. The user adds kind-specific writing skills later.
+- [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
+
+The user adds kind-specific writing skills later.
 
 ## Routines
 
-None. Wakes on demand only.
+- aduh.me writing sync, every 15 minutes: a check script syncs published `writing/` posts to the site; the agent wakes only when it fails.
+- fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent.
 
 ## Tools needed
 

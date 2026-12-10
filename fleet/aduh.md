@@ -31,11 +31,13 @@ Short, plain, lowercase. Quiet when nothing changed.
 - [agency-daily-task](../skills/agency-daily-task/SKILL.md)
 - [site-audit](../skills/site-audit/SKILL.md)
 - [lead-site-audit-build](../skills/lead-site-audit-build/SKILL.md)
+- [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 
 ## Routines
 
 - watch-work-writing, daily 08:05 Manila: reads the daily brief for its items, lists changes in `work/` and `writing/`, compares the two resumes. Silent when nothing changed.
 - agency-daily-task, 05:25, 12:25, 19:25 Manila: keeps the one active agency task and rotates it across Upwork, OnlineJobsPH, Indeed, JobStreet, LinkedIn and agency leads; feeds the daily brief's money-action item.
+- fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent.
 
 ## Tools needed
 
