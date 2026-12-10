@@ -40,7 +40,7 @@ Installed with no repo copy: browser tool arguments, calendar reads, calendar wr
 
 ## Routines
 
-Times are Manila. Most routines came from the bots retired on 2026-12-08; all log as Cadence and put anything for the user in the pending list. Each one stays quiet when nothing changed.
+Times are Manila. Most routines came from the bots retired on 2026-12-08; all log as Cadence and put anything for the user in the task list. Each one stays quiet when nothing changed.
 
 | name | schedule (cron + time zone) | what it does | when it stays quiet | status |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Calendar, notes vault with the mail copies, browser, chat to Grook.
 
 ## Hand-offs
 
-Every run reports to Grook. Anything only the user can decide goes in the pending list (waiting-on-owner).
+Every run reports to Grook. Anything only the user can decide goes in the task list (waiting-on-owner).
 
 ## Do not assume
 

@@ -1,6 +1,6 @@
 ---
 name: books-watch
-description: Keep the owner's money tracker FINANCE.md current from money mail and the owner's word. A running tracker, not a log: edit cells in place, no dated log lines, no new sections, unknown stays '?'. Text only, never PDF parse, bank login or OTP links. Not an expense ledger.
+description: "Keep the owner's money tracker bujou/FINANCE.md current from money mail and the owner's word. A running tracker, not a log: edit cells in place, no dated log lines, no new sections, unknown stays '?'. Text only, never PDF parse, bank login or OTP links. Not an expense ledger."
 example-prompt: Scan money mail since the last scan and update FINANCE.md in place.
 ---
 
@@ -12,10 +12,10 @@ example-prompt: Scan money mail since the last scan and update FINANCE.md in pla
 
 | What | Where |
 |---|---|
-| FINANCE (only copy) | `<notes-vault>/FINANCE.md` (vault root) |
-| Money mail | `MAIL:me/…` rows in the pending list (`dailies/data.json`); mail is no longer saved to the vault |
+| FINANCE (only copy) | `<vault>/FINANCE.md` (vault root) |
+| Money mail | `MAIL:me/…` rows in the task list (open `tasks` rows in bujou `dailies/data.json`); mail is no longer saved to the vault |
 
-The old `finance/` folder is gone. Its log is archived at `archive/finance/`; never write there.
+The old `finance/` folder is gone. Its log is archived at `archive/finance/FINANCE-2026-12-10-before-rework.md`; never write there.
 
 ## Rules (from the file's "Rules for bots")
 
@@ -27,16 +27,16 @@ The old `finance/` folder is gone. Its log is archived at `archive/finance/`; ne
 
 ## Sections
 
-§1 Scorecard · §2 Assets · §3 Liabilities · §4 Next 30 days (gantt) · §5 Monthly cash flow · §6 Priority · §7 Trend (main card available credit) · §8 Month-end close · §9 Open decisions · Patterns · Rules for bots.
+§1 Scorecard · §2 Assets · §3 Liabilities · §4 Next 30 days (gantt) · §5 Monthly cash flow · §6 Priority · §7 Trend (*8735 available credit) · §8 Month-end close · §9 Open decisions · Patterns · Rules for bots.
 
 ## Steps (scan / update)
 
-1. Read the `MAIL:me/` pending rows from bank and bill senders since the header's **As of** date (or the window Grook named).
+1. Read the open `MAIL:me/…` task rows for bank and bill items added since the header's **As of** date (or the window Grook named), plus anything the owner said.
 2. Keep only hits that change a cell: a balance, limit, min due, due date, status, or a new open decision.
 3. Update the matching row's cells in §2 or §3. Add a row only for a new account or creditor. Last-4 only, never full numbers.
-4. A new or moved due date: update the §4 gantt line. A new main-card available-credit reading: add the point to §7.
+4. A new or moved due date: update the §4 gantt line. A new *8735 available-credit reading: add the point to §7.
 5. Recompute §1 cells only when every input is known; otherwise leave `?`. Update **Accounts past due** with what it counts.
-6. A paid or decided item: update its §3 status or remove it from §9. Remove the matching pending row (waiting-on-owner).
+6. A paid or decided item: update its §3 status or remove it from §9. Close the matching task row (set `completed`, waiting-on-owner).
 7. On the 1st of a month, fill the §8 row for the month that ended, with `?` where unknown.
 8. Set **As of** in the header to today (Manila).
 
@@ -52,7 +52,7 @@ The old `finance/` folder is gone. Its log is archived at `archive/finance/`; ne
 
 ## Weekly quiet digest (to Grook only)
 
-Nothing changed: send **no message**. Otherwise at most eight lines: due in the next 14 days, cells that changed, open decisions, path `FINANCE.md`. No mail bodies, no full account numbers.
+Nothing changed: send **no message**. Otherwise at most eight lines: due in the next 14 days, cells that changed, open decisions, path `bujou/FINANCE.md`. No mail bodies, no full account numbers.
 
 ## Verify
 
