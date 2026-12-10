@@ -24,7 +24,7 @@ Goal: always exactly one active task in `02-TODAY.md`. Never 0, never 2.
    End with no message unless you asked.
 3. **Promote.** Walk `05-BACKLOG.md` top to bottom; take the first eligible item. Eligible = Owner is the owner AND every id in `Needs first:` appears as `(Bn)` in `04-DONE.md` AND every `Ready: <bot>` it names exists as a `Ready: <bot> <date>` line under the item. Only these lines count; never infer readiness from chat or other files.
    - Remove it from the backlog (do NOT renumber), write it into `02-TODAY.md` as one task with `Active since: today`.
-   - Waiting line: rewrite `~/OpenBot/Shared/waiting/agency.md` to exactly one line `- [agency-<bn>-<YYYYMMDD>] <title> (agency task) | due today | <why> | work/agency/02-TODAY.md`. On done or drop of the task, delete that line (empty file is fine). Never edit the pending list (`pending` in `dailies/data.json`); the hourly nudge reads this file.
+   - Pending row: keep exactly one row for the task in the pending list per the waiting-on-owner skill: key `BOTFILE:agency-<bn>-<YYYYMMDD>`, item `<title> (agency task)`, due today, source `<key> · work/agency/02-TODAY.md`. Remove any older `BOTFILE:agency-` row first. On done or drop of the task, remove the row. Touch no other row.
    - If none is eligible: put `## No task yet` in `02-TODAY.md` with `Active since: today` and `Asked: <bot> <today>` (skip the message if an `Asked:` for that bot is already there). Message the blocking bot once (send_message, expectsReply false): what the user's task needs from it, and "write `Ready: <bot> <date>` under that item in 05-BACKLOG.md when done". Tell the owner in one line.
 4. If fewer than 3 eligible-or-soon items remain, add that to the one owner line, or refill it yourself from lead research (Sales was merged into Grook). Keep a fallback item (no Needs) in the backlog.
 
@@ -32,5 +32,5 @@ Goal: always exactly one active task in `02-TODAY.md`. Never 0, never 2.
 Agency, Sales and Engineering Lead were merged into Grook (2026-12-08). An item that names one of them is Grook's: Grook does it, then writes that `Ready: <name> <date>` line itself. Agency folder, lead audits and audit pages, offers, prices, pitch, outreach rules, lead research, PRDs, specs, repo setup, hosting and voice edits: Grook. Any code: T3.
 
 ## Rules
-- Write only inside work/agency/ and `Shared/waiting/agency.md`. Never send, spend or publish for the user. One owner message at most per run, 3 lines max. Nothing changed → no message (routine_no_update).
+- Write only inside work/agency/ and your own agency row in the pending list. Never send, spend or publish for the user. One owner message at most per run, 3 lines max. Nothing changed → no message (routine_no_update).
 - Only tasks the owner must do (decision, approval, send, call, payment, their own look). Never a task a bot can do.

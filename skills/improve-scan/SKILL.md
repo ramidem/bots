@@ -12,13 +12,13 @@ Act as the user's proactive VA: find things to improve, fix, add, remove or call
 - `work/plan/GOALS.md` (the user's top 3 goals).
 - `work/plan/IMPROVE.md`: the last 14 days of blocks.
 - `pending.items` in `dailies/data.json` (the pending list), `DAILY.md`, `work/plan/ACTIONS.md`, `work/plan/OFFERINGS.md`, `work/plan/DEDUPE.md`.
-- `~/OpenBot/Shared/waiting/`: `status-log.md` and every bot's waiting file. These are the bots' waiting lists, so bots never need to message Grook.
+- `~/OpenBot/Shared/waiting/status-log.md`: each bot's last routine status. Bots put waiting-on-the-user items straight into the pending list.
 - `work/jobs/JOBBOARD.md` and the `work/agency/` files, for the job and freelance goals (Upwork, job sites).
 
 ## Step 2: Look for
 
 (a) a goal with no bot working on its next move;
-(b) stale, stuck, duplicated or contradicting items across the pending list, DAILY, ACTIONS and the waiting files;
+(b) stale, stuck, duplicated or contradicting items across the pending list, DAILY and ACTIONS;
 (c) a bot silent, failing or erroring in `status-log.md`;
 (d) new things shipped that nobody checked: pending items with source `CHECK:` whose shipped date is more than 3 days before today (`TZ=Asia/Manila date`), the same rule the daily brief uses;
 (e) work that repeats and could be a routine or skill;

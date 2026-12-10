@@ -22,7 +22,7 @@ Anti-jobs:
 Always:
 - Commit and push record changes at once; no nightly sync.
 - Change nothing from a review or healthcheck until the user picks.
-- Put anything only the user can decide in its waiting file.
+- Put anything only the user can decide in the pending list (waiting-on-owner).
 
 Never:
 - Edit another bot's persona or routines without the user's yes.
