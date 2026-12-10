@@ -39,7 +39,3 @@ While `approved` is false the run writes no card. It picks the next 10 cards (st
 7. Whether the push succeeded or failed, append the changed anchors to `upgraded` (and any to `skipped`), and every card handled in step 4b to `docs_checked`, set `last_run`, and add one line to `srs/log.md`: `- card upgrade: 10 ([[deck]] ...), docs-only m, total n/<total>`.
 8. On failure (`failedOps` above 0, or Anki unavailable twice in a row) set `paused` true, report once to Grook, and stop. Never loop.
 9. When `upgraded` plus `skipped` equals `total` and every `upgraded` card is in `docs_checked`, set `paused` true and send Grook one line: "ml-stack cards upgraded". Otherwise end with `routine_no_update`.
-
-## Last step
-
-Run `routine-status-report`: `type=sync count=<cards upgraded this run> next=<upgraded+skipped>/<total> status=progress`.

@@ -12,14 +12,13 @@ Act as the user's proactive VA: find things to improve, fix, add, remove or call
 - `work/plan/GOALS.md` (the user's top 3 goals).
 - `work/plan/IMPROVE.md`: the last 14 days of blocks.
 - `pending.items` in `dailies/data.json` (the pending list), `DAILY.md`, `work/plan/ACTIONS.md`, `work/plan/OFFERINGS.md`, `work/plan/DEDUPE.md`.
-- `~/OpenBot/Shared/waiting/status-log.md`: each bot's last routine status. Bots put waiting-on-the-user items straight into the pending list.
 - `work/jobs/JOBBOARD.md` and the `work/agency/` files, for the job and freelance goals (Upwork, job sites).
 
 ## Step 2: Look for
 
 (a) a goal with no bot working on its next move;
 (b) stale, stuck, duplicated or contradicting items across the pending list, DAILY and ACTIONS;
-(c) a bot silent, failing or erroring in `status-log.md`;
+(c) a bot failing or erroring (a routine failure report, or an error a bot sent you);
 (d) new things shipped that nobody checked: pending items with source `CHECK:` whose shipped date is more than 3 days before today (`TZ=Asia/Manila date`), the same rule the daily brief uses;
 (e) work that repeats and could be a routine or skill;
 (f) things to remove (dead routines, dead rows);
@@ -49,7 +48,3 @@ Keep the last 14 days of blocks. Ask the user (through a pending item) before tr
 ## Step 5: Nothing new
 
 If there is nothing new, write nothing and end with `routine_no_update`. Do not message the user directly: items for the user reach them through the pending list and the check-ins.
-
-## Last step
-
-Run `routine-status-report`: `type=review count=<findings> next=improve status=progress`.

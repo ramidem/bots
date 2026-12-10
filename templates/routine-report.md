@@ -2,7 +2,7 @@ bots: all
 ---
 # Routine report
 
-Use only when a routine run has something for the user. If nothing changed, write the status-log line and end quietly.
+Use only when a routine run has something for the user. If nothing changed, end quietly with `routine_no_update`.
 
 ## Shape
 

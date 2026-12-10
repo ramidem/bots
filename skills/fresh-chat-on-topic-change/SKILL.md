@@ -9,7 +9,7 @@ Every message re-reads the whole chat, so a long chat costs more with each turn.
 
 ## When to reset
 Reset at the end of a turn only if the work of this turn is finished and one of these is true:
-- the turn is a routine run: reset after its work, status line and any report, every run, even when nothing changed
+- the turn is a routine run: reset after its work and any report, every run, even when nothing changed
 - the user says "resolved", "new chat" or the like, or answers yes to your "resolved?"
 - the conversation is clearly resolved: the user's message closes it ("ok", "thanks", "done") and nothing is open
 - the user's message moved to a different topic, task, project or bot than the earlier messages in this chat

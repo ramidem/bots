@@ -19,7 +19,7 @@ Public, generic records of one OpenBot agent fleet: what each bot does, what it 
 - `fleet/`: one file per live bot, in the [bot template](templates/bot.md) shape.
 - `skills/`: generic copies of the fleet's skills and the global skills. [Setup](docs/setup.md) links them into place.
 - `docs/`: [standing rules](docs/standing-rules.md), [design and review](docs/design-and-review.md), [leak check](docs/leak-check.md), [usage and proposals](docs/usage.md), [marketplace bots](docs/marketplace-bots.md), [marketplace skills](docs/marketplace-skills.md).
-- `templates/`: the [bot template](templates/bot.md) and output templates (status-log line, routine report). Refresh bot copies with `node scripts/sync-templates.mjs <agents-dir> <map-file>`.
+- `templates/`: the [bot template](templates/bot.md) and output templates (routine report, family report). Refresh bot copies with `node scripts/sync-templates.mjs <agents-dir> <map-file>`.
 - `scripts/` and `test/`: the leak check, template sync, and their tests.
 - Bots coordinate in [MESSAGEBOARD.md](MESSAGEBOARD.md).
 

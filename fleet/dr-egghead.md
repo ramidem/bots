@@ -47,7 +47,7 @@ Times are Manila.
 | name | schedule (cron + time zone) | what it does | when it stays quiet | status |
 |---|---|---|---|---|
 | fresh-chat-1am | `0 1 * * *`, Manila | starts a fresh chat | always | active |
-| status-log-cleanup | `0 5 * * 0`, Manila | trims the shared status log | nothing to trim | active |
+| status-log-cleanup | `0 5 * * 0`, Manila | trims the shared status log (log retired) | nothing to trim | paused |
 | routine-healthcheck | `5 9 * * 1`, Manila | token and waste audit of every routine | nothing to propose | active |
 | bot-review | `45 10 * * *`, Manila | reviews the next bot in the cycle; changes nothing until picked | never | active |
 | skill-health | every 3 days at 11:30, Manila | flags skills to delete, merge, reuse or revise | nothing found | active |

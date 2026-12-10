@@ -31,4 +31,4 @@ Do not message Grook or the user about an item that only needs the user: the row
 
 ## Never
 
-Write a file under `<shared>/waiting/` other than `status-log.md`. Edit the tombstones. Edit or remove another bot's or the user's rows.
+Write any file under `<shared>/waiting/`. Edit the tombstones. Edit or remove another bot's or the user's rows.
