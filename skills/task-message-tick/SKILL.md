@@ -7,7 +7,7 @@ description: "Edit the owner's dailies when they send a message that starts with
 
 `task: <words>` edits the dailies. The owner only chats; never ask them to confirm.
 
-Files in the notes vault: `dailies/data.json` (`tasks` list, the one task list; there is no `pending` key and never create one), `dailies/completed.json` (`items` list, append only), `DAILY.md` (Focus and Today checkboxes). Get today from `TZ=Asia/Manila date +%F`.
+Files in the notes vault: `dailies/data.json` (`tasks` list, the one task list; there is no `pending` key and never create one), `dailies/completed.json` (`items` list: today's finished tasks only; daily-brief-archive moves them into the brief and empties it each morning, so older done items are in the `## completed` sections of `briefs/`), `DAILY.md` (Focus and Today checkboxes). Get today from `TZ=Asia/Manila date +%F`.
 
 ## Pick the action
 - `task: add <words>` → **add**.

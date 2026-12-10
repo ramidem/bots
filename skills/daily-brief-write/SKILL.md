@@ -30,7 +30,7 @@ Run the `hourly-nudge` skill's "Refresh only" mode: it syncs the task list from 
 - Calendar: read `primary` and the family calendar `LOML` with the `list` action of the n8n calendar webhook (`POST http://localhost:5678/webhook/grook-calendar`, header `x-grook-key` from `<agent-folder>/.secrets/n8n-calendar-key`, never print it; body `{"action":"list","timeMin":"<ISO>","timeMax":"<ISO>"}`, plus `calendarId` for LOML as written in `<shared>/CALENDAR-RULES.md`) for today plus 48 hours, Manila time. Use only the `list` action. Never create, update or delete; never print the key. Reason: this skill must not change the calendar.
 - If the webhook fails (403 bad key, 400 bad action, or no answer), write the Today line as calendar unavailable and message Dr Egghead one line. Do not add a task row for the owner.
 - Notion: only if tools are connected; otherwise skip.
-- Yesterday report sources (07:45 run only): the format in `briefs/_yesterday-template.md`; the last 8 files in `briefs/` by name, skipping names that start with `_`; the Focus list of the most recent brief before today; and `dailies/completed.json` to see what closed, matched by item text. Reason: the report must count what was actually planned and what actually closed, not memory.
+- Yesterday report sources (07:45 run only): the format in `briefs/_yesterday-template.md`; the last 8 files in `briefs/` by name, skipping names that start with `_`; the Focus list of the most recent brief before today; and what closed: the `## completed` section of yesterday's `briefs/D-brief.md` (daily-brief-archive moved `completed.json` there at 05:40 and emptied it), plus any rows still in `dailies/completed.json`, matched by item text. Reason: the report must count what was actually planned and what actually closed, not memory.
 
 ### Step 4: Write once
 - Build Focus: the open P1 and P2 items first, overdue and money first, then the `Now` item from ACTIONS if it is not already covered. Cap at 5 lines total.
@@ -101,7 +101,7 @@ Goal: one outcome from the top P1 item. Add one short clause if it is overdue or
 Focus:
 - one short line per item, as many or as few as there are
 
-Today: what is done, or nothing done yet. How many jobs need the owner (count of open task rows whose `source` contains `JOB:`). Notes: `No notes`, or the one-line answer if he asked a question.
+Today: what is done, or nothing done yet. How many jobs need the owner (count of open task rows whose `source` contains `JOB:`). Notes: `No notes`, or the one-line answer if they asked a question.
 Add `New to check: N — names` when N is above 0.
 
 Chat Focus source (this message only): every P1 item, then every P2 item, from the task list, plus the ACTIONS Now item and a the owner note that needs action outside the brief. No maximum of 5. One item is one line. Zero items: write `- none`. Do not cap the message at 8 lines or 3 lines. `DAILY.md` may still store only 5 Focus bullets.

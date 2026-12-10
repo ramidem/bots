@@ -10,7 +10,7 @@ One file, one item per nudge. Files:
 - The list: the `tasks` key of `<vault>/dailies/data.json`; sync state in its `task_sync` key. Everywhere below, "the list" means the open rows of `tasks` (`completed` and `dropped` both null). The old `pending` key was merged into `tasks` on 2026-12-10; never recreate it. `pending-cleared.json` in your own workspace (ids the user or a bot already cleared, with dates); create it if missing.
 - Bot rows: other bots add and close their own `BOTFILE:` rows in `tasks` directly (waiting-on-owner skill) and read `pending-cleared.json`; only you write it. There are no waiting files.
 - Daily brief: `<vault>/DAILY.md` (you may edit this on done/drop only).
-- Archive: `completed.json` next to `data.json` in `dailies/`. Append-only record of finished work; see Completed archive below.
+- Archive: `completed.json` next to `data.json` in `dailies/`. Today's finished work only, emptied each morning by daily-brief-archive after it is summarized into the brief; see Completed archive below.
 - `PENDING.md` in the vault is a read-only view of `tasks`; never write to it.
 
 ## Task layout
@@ -87,10 +87,11 @@ Another routine can ask for a quick refresh before it reads the task list. Do st
 `{"from": "tasks", "id": "<task id>", "completed": "YYYY-MM-DD", "archived": "YYYY-MM-DD HH:MM", "row": {<original row, unchanged>}}`. Dates are Manila (`TZ=Asia/Manila date`). Older rows with `"from": "pending"` stay as they are; write only `"from": "tasks"` from now on.
 
 - Finished = a `tasks` row with a non-null `completed`. Dropped rows are never archived.
-- Skip a row whose `id` already exists in the archive. Never edit or delete an archive row.
+- Skip a row whose `id` already exists in the archive. Never edit an archive row; only daily-brief-archive empties the file.
 - Write `completed.json` first (temp file in `dailies/`, rename, read back, confirm valid JSON and the rows are there), then remove the rows from `tasks` (write rule above). A crash between the two is safe: next time the row is already archived and only the removal is left.
 - Nightly sweep (dailies-completed routine): load both files. For each `tasks` row with `completed` set, do step 1b, archive it and remove it from `tasks`. If nothing is finished, change nothing.
-- Readers: an archived task is finished. Before adding a missing `tasks` row (daily brief carry-over, fallback sync), check `completed.json` for that id and do not re-add it.
+- Readers: an archived task is finished. Before adding a missing `tasks` row (daily brief carry-over, fallback sync), check `completed.json` and the `## completed` sections of the last 8 `briefs/` files for that id and do not re-add it.
+- Daily reset: `completed.json` holds only finished tasks not yet in a brief. The 05:40 daily-brief-archive run writes them into `briefs/D-brief.md` under `## completed`, then empties `items`. Never let it grow across days.
 
 ## Never
 
