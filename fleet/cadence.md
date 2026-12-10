@@ -52,7 +52,7 @@ Times are Manila. Most routines came from the bots retired on 2026-12-08; all lo
 | notes-evidence | `15 6 * * *`, Manila | notes evidence | nothing changed | active |
 | weekday-family-digest | `45 6 * * 1-5`, Manila | family digest | nothing changed | active |
 | dsa-daily-release | `0 7 * * *`, Manila | daily DSA release | nothing changed | active |
-| srs-sync-daily | `30 7 * * *`, Manila | flashcard sync | nothing changed | active |
+| srs-sync-daily | `30 7 * * *`, Manila | flashcard sync | nothing changed | paused (2026-12-10) |
 | job-mail-check-morning | `40 8 * * 1-5`, Manila | job mail check | nothing changed | active |
 | monthly-family-development-note | `0 9 1 * *`, Manila | monthly development note | nothing changed | active |
 | family-mail-local-cleanup | `30 13 * * 0`, Manila | cleans local family mail | nothing changed | active |
