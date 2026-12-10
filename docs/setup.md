@@ -48,12 +48,11 @@ Each skill is a folder with a `SKILL.md`. Check the agent's docs for its skills 
 
 ## Plugins
 
-Install these in Claude Code. The global skills do not call either one. The global instructions mention `/no-comments`, which comes from pstack.
+Install this in Claude Code. The global skills do not call it. The global instructions mention `/no-comments`, which comes from pstack.
 
 | Plugin | Needed for | Install |
 | --- | --- | --- |
 | [t3-pstack](https://github.com/chhoumann/t3-pstack) | pstack workflows in T3 Code | `claude plugin marketplace add chhoumann/t3-pstack`, then `claude plugin install t3-pstack@t3-pstack` |
-| [claude-mem](https://github.com/thedotmack/claude-mem) | Memory across sessions | `claude plugin marketplace add thedotmack/claude-mem`, then `claude plugin install claude-mem@thedotmack` |
 
 After installing t3-pstack, run `/setup-pstack` to choose its models. The choice is per machine and is not kept here.
 
