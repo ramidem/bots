@@ -62,11 +62,12 @@ Times are Manila.
 | dedupe-daily | `30 4 * * *`, Manila | lists up to 5 duplicate groups | nothing to list | active |
 | calendar-pending-sync | `0 5 * * *`, Manila | read-only: compares the calendar with the pending list | nothing differs | active (added 2026-12-10) |
 | daily-brief-archive | `40 5 * * *`, Manila | archives yesterday's brief, starts today's | always; no message | active |
-| checkin-3x | `0 6,12,19 * * *`, Manila | sends the user one item: due, dedupe batch, offering, next action | nothing to send | active |
-| daily-brief | `45 7,13,16,19 * * *`, Manila | writes the daily brief; messages at 07:45 and 19:45 | later runs with nothing new | active |
+| checkin-3x | `0 6,12,19 * * *`, Manila | sends the user one item: due, dedupe batch, offering, next action; text sharpens with repeat asks | nothing to send | active |
+| daily-brief | `45 7,13,16,19 * * *`, Manila | writes the daily brief; messages at 07:45 and 19:45; the 19:45 one opens with Said / Did / Missed | later runs with nothing new | active |
 | improve-scan | `45 9 * * *`, Manila | takes up to 3 findings, fixes vault-only ones, hands off the rest | no findings | active |
 | sunday-cleanup | `0 10 * * 0`, Manila | lists stale pending rows; removes nothing without a yes | nothing stale | active |
-| hourly-nudge | `30 8-18/2 * * *`, Manila | one pending item per run, 8am to 7pm only | empty or cooling down | active (resumed 2026-12-08) |
+| hourly-nudge | `30 8-18 * * *`, Manila | one pending item per run; each item waits its weight (1-3 h) between nudges, text sharpens with repeat asks | empty or cooling down | active (hourly 2026-12-10) |
+| block-check | `15 9-19 * * *`, Manila | reads the calendar (read only), logs whether the current block happened, one short message | nothing to log | active (2026-12-10) |
 | dailies-completed | `30 23 * * *`, Manila | moves finished tasks and done pending items to dailies/completed.json (hourly-nudge archive section) | nothing finished | active (2026-12-09) |
 | bujou-roadmap-move | daily 09:20 Manila | moves one roadmap a day from the inbox into notes; lock file stops overlap; pauses itself when none are left | lock held | active (added 2026-12-08; daily since 2026-12-09) |
 | mail-received | webhook, event `mail.received` | wakes on new mail from the n8n "Inbox watch → Grook" flow | no mail | added 2026-12-09; feed off until mail logins are added. Step 2 (2026-12-09) is ordered gates: never notify (OTP, sign-in, submitted); always notify own-address mail, tests included; kids school mail; real person or bill/deadline/recruiter/client/buyer; else no. Unsure means notify |
