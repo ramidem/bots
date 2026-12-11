@@ -2,7 +2,7 @@
 name: Daily brief write
 description: Write the owner's slim daily brief to bujou/DAILY.md (Header, Focus,
   Today, This week, This month, Links only) and its chat message, with Focus built from the task
-  list and the top ACTIONS Now item. The 07:45 chat message opens with a blunt
+  list's P1 and P2 items. The 07:45 chat message opens with a blunt
   yesterday report from briefs/_yesterday-template.md. Use on the Manila
   daily-brief routine (07:45, 13:45, 16:45, 19:45) or when asked to refresh the
   daily brief.
@@ -26,14 +26,13 @@ Run the `hourly-nudge` skill's "Refresh only" mode: it syncs the task list from 
 
 ### Step 3: Gather (read-only)
 - Task list (open `tasks` rows): the P1 and P2 items by `priority`. These are the only source for Focus. Never read or write `PENDING.md`; it is only a view of `tasks`. Count items whose `source` contains `JOB:` for the jobs line. `note` is the user's own text, never edit it. Ignore any row with `completed` or `dropped` set in every list and count below. Never set `completed` or `dropped`; the 07:45 refresh writes only `tasks` and `task_sync`, keeping `note`. Also count items whose `source` contains `CHECK:` (N) and list their short names. Do not read JOBBOARD, FINANCE or bot reports directly; the task list already holds what they contribute.
-- Current action: read the top `Now` item in `work/plan/ACTIONS.md` in the bujou vault. It is the only extra Focus item and comes from this file, not from the task list.
 - Calendar: read `primary` and the family calendar `LOML` with the `list` action of the n8n calendar webhook (`POST http://localhost:5678/webhook/grook-calendar`, header `x-grook-key` from `<agent-folder>/.secrets/n8n-calendar-key`, never print it; body `{"action":"list","timeMin":"<ISO>","timeMax":"<ISO>"}`, plus `calendarId` for LOML as written in `<shared>/CALENDAR-RULES.md`) for today plus 48 hours, Manila time. Use only the `list` action. Never create, update or delete; never print the key. Reason: this skill must not change the calendar.
 - If the webhook fails (403 bad key, 400 bad action, or no answer), write the Today line as calendar unavailable and message Dr Egghead one line. Do not add a task row for the owner.
 - Notion: only if tools are connected; otherwise skip.
 - Yesterday report sources (07:45 run only): the format in `briefs/_yesterday-template.md`; the last 8 files in `briefs/` by name, skipping names that start with `_`; the Focus list of the most recent brief before today; and what closed: the `## completed` section of yesterday's `briefs/D-brief.md` (daily-brief-archive moved `completed.json` there at 05:40 and emptied it), plus any rows still in `dailies/completed.json`, matched by item text. Reason: the report must count what was actually planned and what actually closed, not memory.
 
 ### Step 4: Write once
-- Build Focus: first keep every Focus line the owner ticked `[x]` today, as is, even if its task row is now closed (ticked Focus stays visible until the 05:40 archive; ticked lines do not count toward the 5). Then the open P1 and P2 items, overdue and money first, then the `Now` item from ACTIONS if it is not already covered. Cap at 5 open lines.
+- Build Focus: first keep every Focus line the owner ticked `[x]` today, as is, even if its task row is now closed (ticked Focus stays visible until the 05:40 archive; ticked lines do not count toward the 5). Then the open P1 and P2 items, overdue and money first. Cap at 5 open lines.
 - Apply the layout, write criteria and the owner notes rules below.
 - Set the Last updated line to the actual run time from `date`, in Manila time. Never hardcode a time or copy a timestamp from an earlier brief. Reason: a fixed or copied time misreports when the brief was really written.
 - Write the full content to a temp file, then rename it over `DAILY.md`. Reason: partial writes leave a broken brief mid-routine.
@@ -50,11 +49,11 @@ Run the behavior-observations-file skill to refresh `<vault>/BEHAVIOR.md`, along
 Use template `<agent-folder>/daily-brief-template.md`.
 
 1. **Header**: Date, Primary Goal (one outcome), Last updated.
-2. **Focus**: the top P1 items, then the top P2 items, from the task list, plus the `Now` item from ACTIONS, as **one** list; max **5** open one-line bullets, plus any lines the owner ticked today. Overdue and money first. A `CHECK:` item goes into Focus only when its `shipped` date is more than 3 days before today (use `TZ=Asia/Manila date`). It counts toward the max 5 and is written as `Check: <thing>`. A `CHECK:` row younger than that appears only in the Today line.
+2. **Focus**: the top P1 items, then the top P2 items, from the task list, as **one** list; max **5** open one-line bullets, plus any lines the owner ticked today. Overdue and money first. A `CHECK:` item goes into Focus only when its `shipped` date is more than 3 days before today (use `TZ=Asia/Manila date`). It counts toward the max 5 and is written as `Check: <thing>`. A `CHECK:` row younger than that appears only in the Today line.
 3. **Today**: first the `Mon–Fri, non-negotiable:` checklist, copied word for word from the template; then Done; Jobs needing you (count of open task rows whose `source` contains `JOB:`, plus the JOBBOARD link); New to check: N — <names> (omit the line when N is 0; names are the short names after `CHECK:`, comma-separated).
 4. **This week**: the checklist, Friday review and `Read it:` line, word for word from the template.
 5. **This month**: the checklist, Positioning line and Stop list, word for word from the template.
-6. **Links**: job board, `FINANCE`, the task list `dailies/data.json`, `work/plan/ACTIONS.md`.
+6. **Links**: job board, `FINANCE`, the task list `dailies/data.json`.
 
 The three checklists are fixed text: never reword, reorder, add or drop lines. When rewriting a file that already has them, keep each `[x]` the owner ticked. Never reset ticks here: daily-brief-archive resets the Today checklist and Focus each morning, This week on Monday and This month on the 1st (owner rule). Copy a checklist fresh from the template only when the file lacks that section.
 Keep `## 📅 Weekly review` exactly if present. Never edit or remove it.
@@ -62,7 +61,7 @@ Never add Blocker Board, Bots, or Parking sections.
 
 ## Write criteria
 
-**IN:** Primary Goal (one outcome, taken from the top P1 item); Focus from the task list plus the ACTIONS Now item; Today checklist, done, jobs count; This week and This month checklists; Links.
+**IN:** Primary Goal (one outcome, taken from the top P1 item); Focus from the task list (P1 and P2 only); Today checklist, done, jobs count; This week and This month checklists; Links.
 
 **OUT:** job row details (they stay on the board and in the task list); login, OTP, and security notices; application-submitted mail; bot chatter with nothing for the owner; duplicate links; full calendar dump (gather the calendar; do not print it in the chat message); nested Owner/Next/Due blocks; stale items with no next step (prune); finance line items (one Focus bullet comes from the task list if due soon); the yesterday report (chat message only).
 
@@ -110,7 +109,7 @@ Focus:
 Today: what is done, or nothing done yet. How many jobs need the owner (count of open task rows whose `source` contains `JOB:`). Notes: `No notes`, or the one-line answer if they asked a question.
 Add `New to check: N — names` when N is above 0.
 
-Chat Focus source (this message only): every P1 item, then every P2 item, from the task list, plus the ACTIONS Now item and a the owner note that needs action outside the brief. No maximum of 5. One item is one line. Zero items: write `- none`. Do not cap the message at 8 lines or 3 lines. `DAILY.md` may still store only 5 Focus bullets.
+Chat Focus source (this message only): every P1 item, then every P2 item, from the task list, plus an owner note that needs action outside the brief. No maximum of 5. One item is one line. Zero items: write `- none`. Do not cap the message at 8 lines or 3 lines. `DAILY.md` may still store only 5 Focus bullets.
 
 When to send:
 - 07:45 and 19:45 Manila: always send this message. The 07:45 message opens with the yesterday report.
