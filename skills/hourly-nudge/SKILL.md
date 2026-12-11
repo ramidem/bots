@@ -25,7 +25,7 @@ One file, one item per nudge. Files:
 
 - Empty fields are `null`. Open count = number of open rows; there is no stored count. Some older rows lack the nudge fields (priority, owner, due, why, nudged, weight, source, note); treat missing as `null` and add them when you first tier the row.
 - id: the item's dedupe id; for bot and fallback rows the first source key (`BOTFILE:<id>`, `JOB:<company>`, ...). Tombstones use it. A row may carry `keys`, older ids merged into it; match tombstones and sources against those too.
-- Done = `completed` set to a Manila date; drop = `dropped` set to a Manila date. The user marks done by setting `completed` (or through task-message-tick); you set it on "done X" in chat.
+- Done = `completed` set to a Manila date; drop = `dropped` set to a Manila date. The user marks done by setting `completed`, ticking `[x]` in `DAILY.md` (step 1a), or through task-message-tick; you set it on "done X" in chat.
 - New rows you add: `section: "backlog"`, `hiring: null`, `created` today (Manila), `completed`/`dropped`/`migrated: null`, `moved: 0`, `note: null`, plus the nudge fields.
 - note: typed by the user. Never overwrite, shorten or clear it; carry it with its item. A bot-sync update changes only title, due, why and source.
 - Write rule: change only the `tasks` and `task_sync` keys, never `days`, `weeks`, `months`, `grook`, `plan`, `targets` or `kpi`, and never add a `pending` key. Re-load the whole file right before writing and keep any rows other bots or the user added or changed since your read, dump to a temp file in `dailies/`, rename it over `data.json`, then load it back and confirm it is valid JSON, has no `pending` key, and the other keys are unchanged.
@@ -48,6 +48,7 @@ Sort each tier by due date (overdue first), then by oldest `created`. Re-tier ev
 ## Run steps
 
 1. Read `tasks` and `task_sync` from data.json and `pending-cleared.json`. Note `task_sync.last_sync`.
+1a. Ticks in DAILY.md (user rule): a `[x]` the user ticked in `DAILY.md` means done. Every run, match each ticked line to an open row by words in the title. One match: set its `completed` to today and do step 1b for it. Two or more matches: change nothing and ask the user one short question naming the candidates; never guess. No match (a fixed checklist line or an already-closed item): skip it.
 1b. Done rows (every run, before the bot sync). For each row with `completed` set that is still in `tasks`, do the "done X" steps 1, 4, 5 and 5b from the chat section below for that row (tombstone, clear DAILY.md, job board, finance file or agency task; skip DAILY.md lines already ticked). Then archive it (Completed archive below). A tombstoned item is not re-added later. In refresh-only mode do the same.
 2. Dedupe bot rows (every run, no messages to bots). An open fallback row whose source matches a `BOTFILE:` row's source is dropped (`dropped` set) in favour of the bot row (carry its `note` and `nudged` over). Two open rows with the same id: keep the first, carry the other's `note`, set `dropped` on the other.
 3. Tombstoned rows: set `dropped` on any open row whose id is in `pending-cleared.json` (a bot may have re-added it by mistake). A bot that resolves its item closes its own row; nothing to sync.
@@ -62,7 +63,7 @@ Sort each tier by due date (overdue first), then by oldest `created`. Re-tier ev
 
 ## Refresh only (no message)
 
-Another routine can ask for a quick refresh before it reads the task list. Do steps 1 to 7 with the fallback sync forced on, then step 10's write and read-back. Do not pick and do not send anything; leave every `nudged` value as it is.
+Another routine can ask for a quick refresh before it reads the task list. Do steps 1 to 7 with the fallback sync forced on, then step 10's write and read-back. Do not pick and do not send anything (leave ambiguous step 1a ticks for the next hourly run); leave every `nudged` value as it is.
 
 ## When the user talks to you in chat
 
