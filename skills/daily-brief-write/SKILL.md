@@ -1,7 +1,7 @@
 ---
 name: Daily brief write
 description: Write the owner's slim daily brief to bujou/DAILY.md (Header, Focus,
-  Today, Metrics, Links only) and its chat message, with Focus built from the task
+  Today, This week, This month, Links only) and its chat message, with Focus built from the task
   list and the top ACTIONS Now item. The 07:45 chat message opens with a blunt
   yesterday report from briefs/_yesterday-template.md. Use on the Manila
   daily-brief routine (07:45, 13:45, 16:45, 19:45) or when asked to refresh the
@@ -30,11 +30,6 @@ Run the `hourly-nudge` skill's "Refresh only" mode: it syncs the task list from 
 - Calendar: read `primary` and the family calendar `LOML` with the `list` action of the n8n calendar webhook (`POST http://localhost:5678/webhook/grook-calendar`, header `x-grook-key` from `<agent-folder>/.secrets/n8n-calendar-key`, never print it; body `{"action":"list","timeMin":"<ISO>","timeMax":"<ISO>"}`, plus `calendarId` for LOML as written in `<shared>/CALENDAR-RULES.md`) for today plus 48 hours, Manila time. Use only the `list` action. Never create, update or delete; never print the key. Reason: this skill must not change the calendar.
 - If the webhook fails (403 bad key, 400 bad action, or no answer), write the Today line as calendar unavailable and message Dr Egghead one line. Do not add a task row for the owner.
 - Notion: only if tools are connected; otherwise skip.
-- Metrics (every run, read-only; never write `data.json` for this): from `dailies/data.json` read `targets`, `days`, `weeks`, `months`. Get today, the ISO week (`TZ=Asia/Manila date +%G-W%V`) and the month (`TZ=Asia/Manila date +%Y-%m`).
-  - Today: each `targets.daily` key as `done/target` from `days[today]`. No row for today: write `not logged yet`.
-  - Week: each `targets.weekly` key as `done/target`, where done = the key summed over `days` rows in that ISO week plus `weeks[week][key]` if present.
-  - Month: each `targets.monthly` key the same way, over `days` rows in that month plus `months[month][key]`; then `resume_updated` and `linkedin_reviewed` from `months[month]` as yes/no.
-  - Never invent a count. A key with no row or field anywhere is `not logged`, never `0`.
 - Yesterday report sources (07:45 run only): the format in `briefs/_yesterday-template.md`; the last 8 files in `briefs/` by name, skipping names that start with `_`; the Focus list of the most recent brief before today; and what closed: the `## completed` section of yesterday's `briefs/D-brief.md` (daily-brief-archive moved `completed.json` there at 05:40 and emptied it), plus any rows still in `dailies/completed.json`, matched by item text. Reason: the report must count what was actually planned and what actually closed, not memory.
 
 ### Step 4: Write once
@@ -56,16 +51,18 @@ Use template `<agent-folder>/daily-brief-template.md`.
 
 1. **Header**: Date, Primary Goal (one outcome), Last updated.
 2. **Focus**: the top P1 items, then the top P2 items, from the task list, plus the `Now` item from ACTIONS, as **one** list; max **5** one-line bullets. Overdue and money first. A `CHECK:` item goes into Focus only when its `shipped` date is more than 3 days before today (use `TZ=Asia/Manila date`). It counts toward the max 5 and is written as `Check: <thing>`. A `CHECK:` row younger than that appears only in the Today line.
-3. **Today**: Done; Jobs needing you (count of open task rows whose `source` contains `JOB:`, plus the JOBBOARD link); New to check: N — <names> (omit the line when N is 0; names are the short names after `CHECK:`, comma-separated).
-4. **Metrics**: three lines, `Today:`, `Week (<ISO week>):`, `Month (<YYYY-MM>):`, built in Step 3, as `key done/target` pairs separated by ` · `. The Month line ends with `resume_updated: yes/no · linkedin_reviewed: yes/no`.
-5. **Links**: job board, `FINANCE`, the task list `dailies/data.json`, `work/plan/ACTIONS.md`.
+3. **Today**: first the `Mon–Fri, non-negotiable:` checklist, copied word for word from the template; then Done; Jobs needing you (count of open task rows whose `source` contains `JOB:`, plus the JOBBOARD link); New to check: N — <names> (omit the line when N is 0; names are the short names after `CHECK:`, comma-separated).
+4. **This week**: the checklist, Friday review and `Read it:` line, word for word from the template.
+5. **This month**: the checklist, Positioning line and Stop list, word for word from the template.
+6. **Links**: job board, `FINANCE`, the task list `dailies/data.json`, `work/plan/ACTIONS.md`.
 
+The three checklists are fixed text: never reword, reorder, add or drop lines. When rewriting a file that already has them, keep each `[x]` the owner ticked.
 Keep `## 📅 Weekly review` exactly if present. Never edit or remove it.
 Never add Blocker Board, Bots, or Parking sections.
 
 ## Write criteria
 
-**IN:** Primary Goal (one outcome, taken from the top P1 item); Focus from the task list plus the ACTIONS Now item; Today done, jobs count; Metrics from `dailies/data.json`; Links.
+**IN:** Primary Goal (one outcome, taken from the top P1 item); Focus from the task list plus the ACTIONS Now item; Today checklist, done, jobs count; This week and This month checklists; Links.
 
 **OUT:** job row details (they stay on the board and in the task list); login, OTP, and security notices; application-submitted mail; bot chatter with nothing for the owner; duplicate links; full calendar dump (gather the calendar; do not print it in the chat message); nested Owner/Next/Due blocks; stale items with no next step (prune); finance line items (one Focus bullet comes from the task list if due soon); the yesterday report (chat message only).
 
