@@ -9,7 +9,9 @@ Outcome: yesterday's day is kept as `briefs/D-brief.md` (D = the date in the old
 
 Vault: `<vault>`. Template: `<agent-folder>/daily-brief-template.md`.
 
-DAILY.md sections: Header (Date, Primary Goal, Last updated), Focus, Today (Done, Jobs needing you), Links, and an optional `## 📅 Weekly review`.
+DAILY.md sections: Header (Date, Primary Goal, Last updated), Focus, Today (checklist, Done, Jobs needing you), This week, This month, Links, and an optional `## 📅 Weekly review`.
+
+Tick resets (owner rule): Focus and the Today checklist reset every morning; This week resets on Monday; This month resets on the 1st. Between resets, `[x]` ticks the owner set carry over unchanged.
 
 ## Steps
 
@@ -49,14 +51,17 @@ DAILY.md sections: Header (Date, Primary Goal, Last updated), Focus, Today (Done
    The `## completed` section lists every completed.json row from step 5, one line each, title from `row.title` (or the id when there is none). With no rows, write `none` under the heading. The `updates` and `went well` bullets use these rows as the finished work.
 
    Keep it short, one fact per bullet. No contact details, no emails, no phone numbers, no family names beyond what calendar titles show. Job items stay as one link to `work/jobs/JOBBOARD.md`; never copy job details.
-7. Write a new `DAILY.md` for today from the template (Header, Focus, Today, Links only):
+7. Write a new `DAILY.md` for today from the template (Header, Focus, Today, This week, This month, Links only):
    - Header: today's date, a placeholder Primary Goal, Last updated with the current time.
    - Focus: unchecked items carry over as ♺ Rollover (max 5). Done items are dropped. The 07:45 brief run rebuilds Focus from the task list (open `tasks` rows).
-   - Today: Done "none yet", Jobs needing you left for the brief run to fill.
+   - Today: the `Mon–Fri, non-negotiable:` checklist fresh from the template (all `[ ]`), Done "none yet", Jobs needing you left for the brief run to fill.
+   - This week: if today is in a later Mon–Sun week than D (a Monday run), copy it fresh from the template. Otherwise copy the old file's This week section as is, keeping every `[x]`.
+   - This month: if today's month differs from D's (a run on the 1st), copy it fresh from the template. Otherwise copy the old file's This month section as is, keeping every `[x]`.
+   - If the old file has no This week or This month section, copy it fresh from the template.
    - Links unchanged.
    - Keep a `## 📅 Weekly review` section only if the old file had one; do not edit it.
    Write to a temp file, then rename.
-8. Verify: read back the first line of `briefs/D-brief.md` and the `**Date:**` line of `DAILY.md`.
+8. Verify: read back the first line of `briefs/D-brief.md` and the `**Date:**` line of `DAILY.md`, and that `DAILY.md` has the `## This week` and `## This month` headings.
 9. Empty `dailies/completed.json`, only after step 8 passed and every row from step 5 is in the brief's `## completed` section: keep `_about` and any row with `completed` after D, drop the rest from `items`. Temp file in `dailies/`, rename, read back as valid JSON. Each day starts with an empty file.
 
 ## Rules

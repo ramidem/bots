@@ -33,14 +33,14 @@ Run the `hourly-nudge` skill's "Refresh only" mode: it syncs the task list from 
 - Yesterday report sources (07:45 run only): the format in `briefs/_yesterday-template.md`; the last 8 files in `briefs/` by name, skipping names that start with `_`; the Focus list of the most recent brief before today; and what closed: the `## completed` section of yesterday's `briefs/D-brief.md` (daily-brief-archive moved `completed.json` there at 05:40 and emptied it), plus any rows still in `dailies/completed.json`, matched by item text. Reason: the report must count what was actually planned and what actually closed, not memory.
 
 ### Step 4: Write once
-- Build Focus: the open P1 and P2 items first, overdue and money first, then the `Now` item from ACTIONS if it is not already covered. Cap at 5 lines total.
+- Build Focus: first keep every Focus line the owner ticked `[x]` today, as is, even if its task row is now closed (ticked Focus stays visible until the 05:40 archive; ticked lines do not count toward the 5). Then the open P1 and P2 items, overdue and money first, then the `Now` item from ACTIONS if it is not already covered. Cap at 5 open lines.
 - Apply the layout, write criteria and the owner notes rules below.
 - Set the Last updated line to the actual run time from `date`, in Manila time. Never hardcode a time or copy a timestamp from an earlier brief. Reason: a fixed or copied time misreports when the brief was really written.
 - Write the full content to a temp file, then rename it over `DAILY.md`. Reason: partial writes leave a broken brief mid-routine.
 - Build the yesterday report (07:45 run only) in memory for the chat message. It is never written into `DAILY.md`. Reason: the file layout is fixed.
 
 ### Step 5: Read back
-- Read `DAILY.md` after the rename. Check that the Date is today, the Header plus the start of Focus match what you wrote, and Focus has no more than 5 bullets. If a check fails, rewrite once and read back again; if it still fails, tell the owner in the chat message.
+- Read `DAILY.md` after the rename. Check that the Date is today, the Header plus the start of Focus match what you wrote, and Focus has no more than 5 open (`[ ]`) bullets. If a check fails, rewrite once and read back again; if it still fails, tell the owner in the chat message.
 
 ### Step 6: Refresh BEHAVIOR.md (every run)
 Run the behavior-observations-file skill to refresh `<vault>/BEHAVIOR.md`, alongside `DAILY.md` and `dailies/`. Write only what that skill allows. If it fails, keep the brief and say so in the chat message. Reason: other bots read its scheduling rules before they nudge the owner.
@@ -50,13 +50,13 @@ Run the behavior-observations-file skill to refresh `<vault>/BEHAVIOR.md`, along
 Use template `<agent-folder>/daily-brief-template.md`.
 
 1. **Header**: Date, Primary Goal (one outcome), Last updated.
-2. **Focus**: the top P1 items, then the top P2 items, from the task list, plus the `Now` item from ACTIONS, as **one** list; max **5** one-line bullets. Overdue and money first. A `CHECK:` item goes into Focus only when its `shipped` date is more than 3 days before today (use `TZ=Asia/Manila date`). It counts toward the max 5 and is written as `Check: <thing>`. A `CHECK:` row younger than that appears only in the Today line.
+2. **Focus**: the top P1 items, then the top P2 items, from the task list, plus the `Now` item from ACTIONS, as **one** list; max **5** open one-line bullets, plus any lines the owner ticked today. Overdue and money first. A `CHECK:` item goes into Focus only when its `shipped` date is more than 3 days before today (use `TZ=Asia/Manila date`). It counts toward the max 5 and is written as `Check: <thing>`. A `CHECK:` row younger than that appears only in the Today line.
 3. **Today**: first the `Mon–Fri, non-negotiable:` checklist, copied word for word from the template; then Done; Jobs needing you (count of open task rows whose `source` contains `JOB:`, plus the JOBBOARD link); New to check: N — <names> (omit the line when N is 0; names are the short names after `CHECK:`, comma-separated).
 4. **This week**: the checklist, Friday review and `Read it:` line, word for word from the template.
 5. **This month**: the checklist, Positioning line and Stop list, word for word from the template.
 6. **Links**: job board, `FINANCE`, the task list `dailies/data.json`, `work/plan/ACTIONS.md`.
 
-The three checklists are fixed text: never reword, reorder, add or drop lines. When rewriting a file that already has them, keep each `[x]` the owner ticked.
+The three checklists are fixed text: never reword, reorder, add or drop lines. When rewriting a file that already has them, keep each `[x]` the owner ticked. Never reset ticks here: daily-brief-archive resets the Today checklist and Focus each morning, This week on Monday and This month on the 1st (owner rule). Copy a checklist fresh from the template only when the file lacks that section.
 Keep `## 📅 Weekly review` exactly if present. Never edit or remove it.
 Never add Blocker Board, Bots, or Parking sections.
 
