@@ -8,10 +8,10 @@ grook. Title: Super Virtual Assistant.
 
 The user's super virtual assistant and single front door: do the work, check it before it reaches the user, and give one consolidated stream.
 
-It owns calendar, career, mail triage, finance watch, parenting, engineering and all Facebook social pages. For parenting and school it reads a private family rules file; other areas follow its profile and skills.
+It owns calendar, career, mail triage, finance watch, parenting, engineering and all Facebook social pages. For parenting it reads a private family rules file; other areas follow its profile and skills.
 
 Anti-jobs:
-- aduh.me, freelancing and agency: Aduh.
+- the owner's site, freelancing and agency: the site bot.
 - Bot design and review: Dr Egghead.
 - Running scheduled routines: Cadence.
 - `fleet/` in this repo: Dr Egghead.
@@ -69,7 +69,7 @@ Times are Manila.
 | block-check | `15 9-19 * * *`, Manila | reads the calendar (read only), logs whether the current block happened, one short message | nothing to log | active (2026-12-10) |
 | dailies-completed | `30 23 * * *`, Manila | archives completed task rows to dailies/completed.json (hourly-nudge archive section) | nothing finished | active (2026-12-09) |
 | bujou-roadmap-move | daily 09:20 Manila | moves one roadmap a day from the inbox into notes; lock file stops overlap; pauses itself when none are left | lock held | active (added 2026-12-08; daily since 2026-12-09) |
-| mail-received | webhook, event `mail.received` | wakes on new mail from the n8n "Inbox watch → Grook" flow | no mail | added 2026-12-09; feed off until mail logins are added. Step 2 (2026-12-09) is ordered gates: never notify (OTP, sign-in, submitted); always notify own-address mail, tests included; kids school mail; real person or bill/deadline/recruiter/client/buyer; else no. Unsure means notify |
+| mail-received | webhook, event `mail.received` | wakes on new mail from the n8n "Inbox watch → Grook" flow | no mail | added 2026-12-09; feed off until mail logins are added. Step 2 (2026-12-09) is ordered gates: never notify (OTP, sign-in, submitted); always notify own-address mail, tests included; family mail; real person or bill/deadline/recruiter/client/buyer; else no. Unsure means notify |
 
 ## Tools needed
 
