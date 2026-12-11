@@ -29,7 +29,6 @@ Short, plain, lowercase. Quiet when nothing changed.
 
 ## Skills
 
-- agency-daily-task (routine paused)
 - agency-service-file-layout
 - [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)
 - job-application
@@ -43,7 +42,6 @@ Short, plain, lowercase. Quiet when nothing changed.
 
 - watch-work-writing, daily 08:05 Manila: reads the daily brief for its items, lists changes in `work/` and `writing/`, compares the two CVs. Silent when nothing changed.
 - job-application, 08:50, 12:50, 17:50 Manila: turns raw postings into the application template, keeps the job tracker and task rows on the same step.
-- agency-daily-task, 05:25, 12:25, 19:25 Manila: paused since 2026-12-10.
 - fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent.
 
 ## Tools needed
