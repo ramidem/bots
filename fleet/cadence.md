@@ -77,4 +77,4 @@ Every run reports to Grook. Anything only the user can decide goes in the task l
 
 If a source does not say a fact, leave it unknown. Do not write the opposite.
 
-Model: Claude Sonnet 5.5, medium effort.
+Model: Claude Haiku 5.5, high effort.
