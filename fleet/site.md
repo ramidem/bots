@@ -28,15 +28,21 @@ Short, plain, lowercase. Quiet when nothing changed.
 
 ## Skills
 
-- [agency-daily-task](../skills/agency-daily-task/SKILL.md)
+- agency-daily-task (routine paused)
+- agency-service-file-layout
+- [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)
+- job-application
+- cv-page-editing (local name differs)
 - [site-audit](../skills/site-audit/SKILL.md)
 - [lead-site-audit-build](../skills/lead-site-audit-build/SKILL.md)
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
+- [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
 
 ## Routines
 
 - watch-work-writing, daily 08:05 Manila: reads the daily brief for its items, lists changes in `work/` and `writing/`, compares the two CVs. Silent when nothing changed.
-- agency-daily-task, 05:25, 12:25, 19:25 Manila: keeps the one active agency task and rotates it across Upwork, OnlineJobsPH, Indeed, JobStreet and agency leads; feeds the daily brief's money-action item.
+- job-application, 08:30, 12:30, 17:30 Manila: turns raw postings into the application template, keeps the job tracker and task rows on the same step.
+- agency-daily-task, 05:25, 12:25, 19:25 Manila: paused since 2026-12-10.
 - fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent.
 
 ## Tools needed
