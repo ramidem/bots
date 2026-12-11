@@ -11,7 +11,7 @@ Keep the owner's site current and in step with the notes vault; own everything i
 Anti-jobs:
 - Writing the user's drafts: Quill suggests, the user writes.
 - Submitting job applications without the owner's yes.
-- Mail, calendar, parenting, finance: Grook.
+- Mail (except its own site mailbox, agency and freelance only), calendar, parenting, finance: Grook.
 
 ## Rules
 
