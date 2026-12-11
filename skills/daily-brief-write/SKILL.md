@@ -57,7 +57,7 @@ Use template `<agent-folder>/daily-brief-template.md`.
 1. **Header**: Date, Primary Goal (one outcome), Last updated.
 2. **Focus**: the top P1 items, then the top P2 items, from the task list, plus the `Now` item from ACTIONS, as **one** list; max **5** one-line bullets. Overdue and money first. A `CHECK:` item goes into Focus only when its `shipped` date is more than 3 days before today (use `TZ=Asia/Manila date`). It counts toward the max 5 and is written as `Check: <thing>`. A `CHECK:` row younger than that appears only in the Today line.
 3. **Today**: Done; Jobs needing you (count of open task rows whose `source` contains `JOB:`, plus the JOBBOARD link); New to check: N — <names> (omit the line when N is 0; names are the short names after `CHECK:`, comma-separated).
-4. **Metrics**: three lines, `Today:`, `Week (<ISO week>):`, `Month (<YYYY-MM>):`, built in Step 3, as `key done/target` pairs separated by ` · `. The Month line ends with `resume updated: yes/no · LinkedIn reviewed: yes/no`.
+4. **Metrics**: three lines, `Today:`, `Week (<ISO week>):`, `Month (<YYYY-MM>):`, built in Step 3, as `key done/target` pairs separated by ` · `. The Month line ends with `resume_updated: yes/no · linkedin_reviewed: yes/no`.
 5. **Links**: job board, `FINANCE`, the task list `dailies/data.json`, `work/plan/ACTIONS.md`.
 
 Keep `## 📅 Weekly review` exactly if present. Never edit or remove it.
