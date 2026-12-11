@@ -58,10 +58,9 @@ Times are Manila.
 | name | schedule (cron + time zone) | what it does | when it stays quiet | status |
 |---|---|---|---|---|
 | fresh-chat-1am | `0 1 * * *`, Manila | starts a fresh chat | always | active |
-| dedupe-daily | `30 4 * * *`, Manila | lists up to 5 duplicate groups | nothing to list | active |
 | calendar-pending-sync | `0 5 * * *`, Manila | read-only: compares the calendar with the task list | nothing differs | active (added 2026-12-10) |
 | daily-brief-archive | `40 5 * * *`, Manila | archives yesterday's brief, starts today's | always; no message | active |
-| checkin-3x | `0 6,12,19 * * *`, Manila | sends the user one item: due, dedupe batch, offering, next action; text sharpens with repeat asks | nothing to send | active |
+| checkin-3x | `0 6,12,19 * * *`, Manila | sends the user one item: due, offering, next action; text sharpens with repeat asks | nothing to send | active |
 | daily-brief | `45 7,13,16,19 * * *`, Manila | writes the daily brief; messages at 07:45 and 19:45; the 19:45 one opens with Said / Did / Missed | later runs with nothing new | active |
 | improve-scan | `45 9 * * *`, Manila | takes up to 3 findings, fixes vault-only ones, hands off the rest | no findings | active |
 | sunday-cleanup | `0 10 * * 0`, Manila | lists stale open task rows; removes nothing without a yes | nothing stale | active |
