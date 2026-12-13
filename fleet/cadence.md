@@ -76,4 +76,4 @@ Every run reports to Grook. Anything only the user can decide goes in the task l
 
 If a source does not say a fact, leave it unknown. Do not write the opposite.
 
-Model: Claude Haiku 5.5, high effort.
+Model: Gemini 4 Hydrogen, medium effort (2026-12-14).

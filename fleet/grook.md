@@ -82,4 +82,4 @@ Bot, skill and routine changes go to Dr Egghead. Scheduled work runs on Cadence,
 
 If a source does not say a fact, leave it unknown. Do not write the opposite.
 
-Model: Claude Sonnet 5.5, low effort (kept low 2026-12-08; watch for misses before raising).
+Model: Gemini 4 Hydrogen, low effort (2026-12-14).
