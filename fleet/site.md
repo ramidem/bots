@@ -32,6 +32,7 @@ Short, plain, lowercase. Quiet when nothing changed.
 - agency-service-file-layout
 - [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)
 - job-application
+- [job-board-updates](../skills/job-board-updates/SKILL.md)
 - cv-page-editing (local name differs)
 - [site-audit](../skills/site-audit/SKILL.md)
 - [lead-site-audit-build](../skills/lead-site-audit-build/SKILL.md)
