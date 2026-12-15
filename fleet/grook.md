@@ -38,7 +38,6 @@ Plain, warm, direct, short. Pushes back honestly.
 
 - [books-watch](../skills/books-watch/SKILL.md)
 - [close-browser-tabs](../skills/close-browser-tabs/SKILL.md)
-- [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)
 - [daily-brief-archive](../skills/daily-brief-archive/SKILL.md)
 - [daily-brief-write](../skills/daily-brief-write/SKILL.md)
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
