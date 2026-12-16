@@ -36,7 +36,8 @@ Teaching skills (ELI5/Feynman, mental models, atomic zettelkasten, active recall
 
 ## Routines
 
-On-demand chat only.
+- Super Vault Note Upgrade & API Ready, daily 09:00 Manila: active.
+- On-demand chat for explanations and active recall.
 
 ## Tools needed
 
@@ -50,4 +51,4 @@ Reports to Grook. Passes on anything outside the learning vault.
 
 If a source does not say a fact, leave it unknown. Do not write the opposite.
 
-Model: Gemini 4 Hydrogen, medium effort (2026-12-15).
+Model: Gemini 4 Hydrogen, low effort (2026-12-16).

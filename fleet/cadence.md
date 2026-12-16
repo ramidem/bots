@@ -44,25 +44,23 @@ Times are Manila. Most routines came from the bots retired on 2026-12-08; all lo
 | name | schedule (cron + time zone) | what it does | when it stays quiet | status |
 |---|---|---|---|---|
 | fresh-chat-1am | `0 1 * * *`, Manila | starts a fresh chat | always | active |
-| bujou-change-watch | `50 2,5,8,11,14,17,20,23 * * *`, Manila | watches the notes vault for changes | nothing changed | active |
-| family-schedule-check-morning | `25 5 * * *`, Manila | checks the family schedule | nothing changed | active |
-| notes-evidence | `15 6 * * *`, Manila | notes evidence | nothing changed | active |
+| bujou-change-watch | `0 9 * * *`, Manila | watches the notes vault for changes | nothing changed | paused |
+| family-schedule-check-morning | `25 5 * * *`, Manila | checks the family schedule | nothing changed | paused |
+| notes-evidence | `15 6 * * *`, Manila | notes evidence | nothing changed | paused |
 | weekday-family-digest | `45 6 * * 1-5`, Manila | family digest | nothing changed | active |
-| dsa-daily-release | `0 7 * * *`, Manila | daily DSA release | nothing changed | active |
-| srs-sync-daily | `30 7 * * *`, Manila | flashcard sync | nothing changed | paused (2026-12-10) |
-| job-mail-check-morning | `40 8 * * 1-5`, Manila | job mail check | nothing changed | active |
-| monthly-family-development-note | `0 9 1 * *`, Manila | monthly development note | nothing changed | active |
-| family-mail-local-cleanup | `30 13 * * 0`, Manila | cleans local family mail | nothing changed | active |
-| weekly-metrics-refresh | `0 16 * * 0`, Manila | job board metrics | nothing changed | active |
-| weekly-finance-digest | `20 16 * * 0`, Manila | finance watch | nothing changed | active |
-| friday-family-check-in | `20 18 * * 5`, Manila | family check-in | nothing changed | active |
-| sunday-week-ahead-family-email | `0 19 * * 0`, Manila | week-ahead family email draft; a moved date goes on the calendar at once, plus a check-calendar task row | nothing changed | active |
+| dsa-daily-release | `0 7 * * *`, Manila | daily DSA release | nothing changed | paused |
+| srs-sync-daily | `30 7 * * *`, Manila | flashcard sync | nothing changed | paused |
+| job-mail-check-morning | `40 8 * * 1-5`, Manila | job mail check | nothing changed | paused |
+| monthly-family-development-note | `0 9 1 * *`, Manila | monthly development note | nothing changed | paused |
+| family-mail-local-cleanup | `30 13 * * 0`, Manila | cleans local family mail | nothing changed | paused |
+| weekly-metrics-refresh | `0 16 * * 0`, Manila | job board metrics | nothing changed | paused |
+| weekly-finance-digest | `20 16 * * 0`, Manila | finance watch | nothing changed | paused |
+| friday-family-check-in | `20 18 * * 5`, Manila | family check-in | nothing changed | paused |
+| sunday-week-ahead-family-email | `0 19 * * 0`, Manila | week-ahead family email draft; a moved date goes on the calendar at once, plus a check-calendar task row | nothing changed | paused |
 | nightly-next-day-family-email | `20 20 * * 0-4`, Manila | next-day family email draft; a moved date goes on the calendar at once, plus a check-calendar task row | nothing changed | active |
-| family-schedule-check-evening | `0 21 * * *`, Manila | checks the family schedule | nothing changed | active |
-| screens-off-nudge | `45 22 * * *`, Manila | screens-off nudge | never | active |
-| Mulat nightly [mulat sm] | `55 23 * * *`, Manila | reviews and schedules tomorrow's posts, until 2027-01-01 | nothing changed | paused 2026-12-09 (owner) |
-| upwork-week-nudge | `0 8 * * *`, Manila | freelance platform nudge | | paused |
-| mail-prune-daily | `10 4 * * *`, Manila | `mail-prune`: deletes vault mail copies 3+ days old, no approval | nothing deleted | paused 2026-12-10 (mail no longer saved to the vault) |
+| family-schedule-check-evening | `0 21 * * *`, Manila | checks the family schedule | nothing changed | paused |
+| screens-off-nudge | `45 22 * * *`, Manila | screens-off nudge | never | paused |
+| mail-prune-daily | `10 4 * * *`, Manila | `mail-prune`: deletes vault mail copies 3+ days old, no approval | nothing deleted | paused |
 
 ## Tools needed
 

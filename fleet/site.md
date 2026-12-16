@@ -30,9 +30,12 @@ Short, plain, lowercase. Quiet when nothing changed.
 ## Skills
 
 - agency-service-file-layout
+- clippings-job-migration
 - [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)
 - job-application
 - [job-board-updates](../skills/job-board-updates/SKILL.md)
+- job-form-answer-drafting
+- recruiter-message-drafting
 - cv-page-editing (local name differs)
 - [site-audit](../skills/site-audit/SKILL.md)
 - [lead-site-audit-build](../skills/lead-site-audit-build/SKILL.md)
@@ -41,9 +44,10 @@ Short, plain, lowercase. Quiet when nothing changed.
 
 ## Routines
 
-- watch-work-writing, daily 08:05 Manila: reads the daily brief for its items, lists changes in `work/` and `writing/`, compares the two CVs. Silent when nothing changed.
-- job-application, 08:50, 12:50, 17:50 Manila: turns raw postings into the application template, keeps the job tracker and task rows on the same step.
-- fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent.
+- watch-work-writing, daily 08:05 Manila: reads the daily brief for its items, lists changes in `work/` and `writing/`, compares the two CVs. Paused.
+- job-application, 08:50, 12:50, 17:50 Manila: turns raw postings into the application template, keeps the job tracker and task rows on the same step. Active.
+- Weekly applied jobs cleanup, weekly Sun 09:00 Manila: cleans up applied jobs. Active.
+- fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent. Active.
 
 ## Tools needed
 
@@ -57,4 +61,4 @@ Reports to Grook.
 
 If a source does not say a fact, leave it unknown. Do not write the opposite.
 
-Model: Gemini 4 Hydrogen, low effort (2026-12-14).
+Model: Gemini 4 Hydrogen, medium effort (2026-12-16).

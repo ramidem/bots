@@ -47,11 +47,11 @@ Times are Manila.
 | name | schedule (cron + time zone) | what it does | when it stays quiet | status |
 |---|---|---|---|---|
 | fresh-chat-1am | `0 1 * * *`, Manila | starts a fresh chat | always | active |
-| routine-healthcheck | `5 9 * * 1`, Manila | token and waste audit of every routine | nothing to propose | active |
-| bot-review | `45 10 * * *`, Manila | reviews the next bot in the cycle; changes nothing until picked | never | active |
-| skill-health | every 3 days at 11:30, Manila | flags skills to delete, merge, reuse or revise; deep-reads 3 library skills (took over skill-review, 2026-12-10) | nothing found | active |
-| usage-marketplace-watch | `0 13 * * 1`, Manila | updates [usage](../docs/usage.md) from the marketplaces | nothing new | active |
-| cleanup-every-2-days | every 2 days at 15:00, Manila | old shared details and transfer files, spent one-time routines | nothing to do | active |
+| routine-healthcheck | `5 9 * * 1`, Manila | token and waste audit of every routine | nothing to propose | paused |
+| bot-review | `45 10 * * *`, Manila | reviews the next bot in the cycle; changes nothing until picked | never | paused |
+| skill-health | every 3 days at 11:30, Manila | flags skills to delete, merge, reuse or revise; deep-reads 3 library skills (took over skill-review, 2026-12-10) | nothing found | paused |
+| usage-marketplace-watch | `0 13 * * 1`, Manila | updates [usage](../docs/usage.md) from the marketplaces | nothing new | paused |
+| cleanup-every-2-days | every 2 days at 15:00, Manila | old shared details and transfer files, spent one-time routines | nothing to do | paused |
 
 ## Tools needed
 
