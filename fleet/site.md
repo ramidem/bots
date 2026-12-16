@@ -39,6 +39,7 @@ Short, plain, lowercase. Quiet when nothing changed.
 - cv-page-editing (local name differs)
 - [site-audit](../skills/site-audit/SKILL.md)
 - [lead-site-audit-build](../skills/lead-site-audit-build/SKILL.md)
+- modern-web-guidance
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
 
