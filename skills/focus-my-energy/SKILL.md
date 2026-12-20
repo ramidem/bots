@@ -9,11 +9,13 @@ description: Match today's work to the owner's energy and pick one "do now" item
 
 # focus-my-energy
 
+> Tasks and the day's plan live in the Super Task app (API http://localhost:8787, docs ~/Code/ramidem/super-task/README.md). Never read or edit vault dailies/ files, DAILY.md or TASKS.md. Add with POST /api/tasks (a known id changes nothing), change with PATCH /api/tasks/{id}, close with POST /api/tasks/{id}/done or /drop. Done and dropped tasks stay in the app: no archive or tombstone file.
+
 Give a recommendation right away. Never open with a questionnaire or "how are you feeling?" when there are tasks to show.
 
 ## Steps
 
-1. **Gather today.** Read the open rows of the task list (`tasks` in `dailies/data.json` in the notes vault, where `completed` and `dropped` are null) and the Today section of `DAILY.md`. List today's calendar with the calendar skill (list only). Use a calendar window that covers the due dates of the open items, not only today.
+1. **Gather today.** Read open tasks from `GET http://localhost:8787/api/tasks?state=open` and today's brief from `GET http://localhost:8787/api/brief`. List today's calendar with the calendar skill (list only). Use a calendar window that covers the due dates of the open items, not only today.
 2. **Check for moves before listing an item as due.** For each open item with a date, search the calendar and recent mail for a reschedule, move or cancellation of it.
    - A moved event or a reschedule email means the item is not today's work, even if the task list still shows the old date. The newer source wins.
    - Take the new date from the calendar or mail, never from memory.

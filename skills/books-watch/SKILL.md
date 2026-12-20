@@ -1,19 +1,25 @@
 ---
 name: books-watch
-description: "Keep the owner's money tracker bujou/FINANCE.md current from money mail and the owner's word. A running tracker, not a log: edit cells in place, no dated log lines, no new sections, unknown stays '?'. Text only, never PDF parse, bank login or OTP links. Not an expense ledger."
+description: "Keep the owner's money tracker bujou/FINANCE.md current from money mail
+  and the owner's word, updating in place immediately when real money mail arrives. A
+  running tracker, not a log: edit cells in place, no dated log lines, no new
+  sections, unknown stays '?'. Text only, never PDF parse, bank login or OTP
+  links. Not an expense ledger."
 example-prompt: Scan money mail since the last scan and update FINANCE.md in place.
 ---
 
 # Finance tracker (books-watch)
 
-`FINANCE.md` is a running tracker of where the owner's money stands. Update numbers in place; Obsidian history keeps the past. Owner bot: **Grook**; Cadence runs the weekly digest.
+> Tasks and the day's plan live in the Super Task app (API http://localhost:8787, docs ~/Code/ramidem/super-task/README.md). Never read or edit vault dailies/ files, DAILY.md or TASKS.md. Add with POST /api/tasks (a known id changes nothing), change with PATCH /api/tasks/{id}, close with POST /api/tasks/{id}/done or /drop. Done and dropped tasks stay in the app: no archive or tombstone file.
+
+`FINANCE.md` is a running tracker of where the owner's money stands. Update numbers in place; Obsidian history keeps the past. Owner bot: **Grook**; `mail-received` triggers this skill immediately on real money mail, and Cadence runs the weekly digest.
 
 ## Path
 
 | What | Where |
 |---|---|
 | FINANCE (only copy) | `<vault>/FINANCE.md` (vault root) |
-| Money mail | `MAIL:me/…` rows in the task list (open `tasks` rows in bujou `dailies/data.json`); mail is no longer saved to the vault |
+| Money mail | `MAIL:me/…` rows in the Super Task app (`GET http://localhost:8787/api/tasks?state=open`); mail is no longer saved to the vault |
 
 The old `finance/` folder is gone. Its log is archived at `archive/finance/FINANCE-2026-12-10-before-rework.md`; never write there.
 
@@ -31,14 +37,14 @@ The old `finance/` folder is gone. Its log is archived at `archive/finance/FINAN
 
 ## Steps (scan / update)
 
-1. Read the open `MAIL:me/…` task rows for bank and bill items added since the header's **As of** date (or the window Grook named), plus anything the owner said.
+1. Run immediately when real money mail arrives via `mail-received` (statements, payment due, credit-limit advisories, bills, disbursements) rather than waiting for the weekly digest, or when the owner/Cadence triggers a scan. Read the incoming mail or open `MAIL:me/…` task rows for bank and bill items added since the header's **As of** date (or the window Grook named), plus anything the owner said.
 2. Keep only hits that change a cell: a balance, limit, min due, due date, status, or a new open decision.
 3. Update the matching row's cells in §2 or §3. Add a row only for a new account or creditor. Last-4 only, never full numbers.
 4. A new or moved due date: update the §4 gantt line. A new *8735 available-credit reading: add the point to §7.
 5. Recompute §1 cells only when every input is known; otherwise leave `?`. Update **Accounts past due** with what it counts.
-6. A paid or decided item: update its §3 status or remove it from §9. Close the matching task row (set `completed`, waiting-on-owner).
+6. A paid or decided item: update its §3 status or remove it from §9. Close the matching task row (set `completed`, waiting-on-med).
 7. On the 1st of a month, fill the §8 row for the month that ended, with `?` where unknown.
-8. Set **As of** in the header to today (Manila).
+8. Set **As of** in the header to today (local).
 
 ## Never
 

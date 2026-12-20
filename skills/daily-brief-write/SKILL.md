@@ -1,80 +1,55 @@
 ---
 name: Daily brief write
-description: Write the owner's slim daily brief to bujou/DAILY.md (Header, Focus,
-  Today, This week, This month, Links only) and its chat message, with Focus built from the task
-  list's P0, P1 and P2 items. The 07:45 chat message opens with a blunt
-  yesterday report from briefs/_yesterday-template.md. Use on the Manila
-  daily-brief routine (07:45, 13:45, 16:45, 19:45) or when asked to refresh the
-  daily brief.
+description: Write the owner's slim daily brief to the Super Task app (PUT /api/brief) and its chat message, with Focus built from the task list's P0, P1 and P2 items. The 07:45 chat message opens with a blunt yesterday report from briefs/_yesterday-template.md. Use on the local daily-brief routine (07:45, 13:45, 16:45, 19:45) or when asked to refresh the daily brief.
 ---
 
 # Daily brief write
 
-Write the owner's Obsidian vault brief at `<vault>/DAILY.md`. The task list is the open rows of `tasks` (`completed` and `dropped` both null) in `<vault>/dailies/data.json`; the old `pending` key was merged into it on 2026-12-10 and must never be recreated. Read-only except `DAILY.md`, `BEHAVIOR.md` (Step 6, through the behavior-observations-file skill), and the `tasks`/`task_sync` keys and `pending-cleared.json` when the 07:45 refresh runs (`pending-cleared.json` stays in Grook's own workspace). Archiving is a separate skill: never archive here.
+> Tasks and the day's plan live in the Super Task app (API http://localhost:8787, docs ~/Code/ramidem/super-task/README.md). Never read or edit vault dailies/ files, DAILY.md or TASKS.md. Add with POST /api/tasks (a known id changes nothing), change with PATCH /api/tasks/{id}, close with POST /api/tasks/{id}/done or /drop. Done and dropped tasks stay in the app: no archive or tombstone file.
 
-Schedule (Manila): archive 05:40; brief 07:45, 13:45, 16:45, 19:45; check-ins 06:00, 12:00, 19:00. The archive runs first, so the 07:45 run starts from a fresh file.
+Write the owner's daily brief to the Super Task app (`PUT http://localhost:8787/api/brief`; never send `checklists`). Read-only elsewhere except `BEHAVIOR.md` (Step 6, through the behavior-observations-file skill). Archiving is a separate skill: never archive here.
+
+Schedule (local): archive 05:40; brief 07:45, 13:45, 16:45, 19:45; check-ins 06:00, 12:00, 19:00.
 
 ## Procedure
 
 ### Step 1: Date gate (run `date` first)
-- Get today's date from `date` before writing anything.
-- If the file's Date is before today, send the message `daily brief not archived yet; run daily-brief-archive` and stop. Reason: writing onto yesterday's file corrupts the archive trail.
-- If the file is missing, create it from the template.
+- Get today's local date (`TZ=Asia/local date +%F`) and read `GET http://localhost:8787/api/brief` before writing anything.
+- If the brief's `date` is before today, send the message `daily brief not archived yet; run daily-brief-archive` and stop.
 
 ### Step 2: Refresh (07:45 run only)
-Run the `hourly-nudge` skill's "Refresh only" mode: it syncs the task list from its sources with no message to the owner. The hourly nudge is paused, so without this the morning brief would read a stale list. Other runs skip this step.
+Run the `hourly-nudge` skill's "Refresh only" mode: it syncs the task list with no message to the owner. Other runs skip this step.
 
 ### Step 3: Gather (read-only)
-- Task list (open `tasks` rows): the P0, P1 and P2 items by `priority` (P0 above P1). These are the only source for Focus. Never read or write `PENDING.md`; it is only a view of `tasks`. Count items whose `id` starts with `JOB:` for the jobs line. `note` is the user's own text, never edit it. Ignore any row with `completed` or `dropped` set in every list and count below. Never set `completed` or `dropped`; the 07:45 refresh writes only `tasks` and `task_sync`, keeping `note`. Also count items whose `source` contains `CHECK:` (N) and list their short names. Do not read JOBBOARD, FINANCE or bot reports directly; the task list already holds what they contribute.
-- Calendar: read `primary` and the family calendar `LOML` with the `list` action of the n8n calendar webhook (`POST http://localhost:5678/webhook/grook-calendar`, header `x-grook-key` from `<agent-folder>/.secrets/n8n-calendar-key`, never print it; body `{"action":"list","timeMin":"<ISO>","timeMax":"<ISO>"}`, plus `calendarId` for LOML as written in `<shared>/CALENDAR-RULES.md`) for today plus 48 hours, Manila time. Use only the `list` action. Never create, update or delete; never print the key. Reason: this skill must not change the calendar.
+- Task list: `GET http://localhost:8787/api/tasks?state=open` — the P0, P1 and P2 items by `priority` (P0 above P1). These are the only source for Focus. Count items whose `id` starts with `JOB:` for the jobs line. `note` is the user's own text, never edit it. Also count items whose `source` contains `CHECK:` (N) and list their short names. Do not read JOBBOARD, FINANCE or bot reports directly; the task list already holds what they contribute.
+- Calendar: read `primary` and the kids' calendar `LOML` with the `list` action of the n8n calendar webhook (`POST http://localhost:5678/webhook/grook-calendar`, header `x-grook-key` from `<grook-calendar-key>`, never print it; body `{"action":"list","timeMin":"<ISO>","timeMax":"<ISO>"}`, plus `calendarId` for LOML as written in `<shared>/CALENDAR-RULES.md`) for today plus 48 hours, local time. Use only the `list` action. Never create, update or delete; never print the key. Reason: this skill must not change the calendar.
 - If the webhook fails (403 bad key, 400 bad action, or no answer), write the Today line as calendar unavailable and message Dr Egghead one line. Do not add a task row for the owner.
 - Notion: only if tools are connected; otherwise skip.
-- Yesterday report sources (07:45 run only): the format in `briefs/_yesterday-template.md`; the last 8 files in `briefs/` by name, skipping names that start with `_`; the Focus list of the most recent brief before today; and what closed: the `## completed` section of yesterday's `briefs/D-brief.md` (daily-brief-archive moved `completed.json` there at 05:40 and emptied it), plus any rows still in `dailies/completed.json`, matched by item text. Reason: the report must count what was actually planned and what actually closed, not memory.
+- Yesterday report sources (07:45 run only): the format in `briefs/_yesterday-template.md`; the last 8 files in `briefs/` by name, skipping names that start with `_`; yesterday's brief (`GET /api/brief?on=<yesterday>`); and what closed (`GET /api/tasks?state=done` + `## completed` of yesterday's `briefs/D-brief.md`). Reason: the report must count what was actually planned and what actually closed, not memory.
 
-### Step 4: Write once
-- Build Focus: first keep every Focus line the owner ticked `[x]` today, as is, even if its task row is now closed (ticked Focus stays visible until the 05:40 archive; ticked lines do not count toward the 5). Then the open P0, P1 and P2 items (P0 first, then P1, then P2; overdue and money first within each tier). Cap at 5 open lines.
-- Apply the layout, write criteria and the owner notes rules below.
-- Set the Last updated line to the actual run time from `date`, in Manila time. Never hardcode a time or copy a timestamp from an earlier brief. Reason: a fixed or copied time misreports when the brief was really written.
-- Write the full content to a temp file, then rename it over `DAILY.md`. Reason: partial writes leave a broken brief mid-routine.
-- Build the yesterday report (07:45 run only) in memory for the chat message. It is never written into `DAILY.md`. Reason: the file layout is fixed.
+### Step 4: Write once (`PUT /api/brief`)
+- Build `focus`: array of up to **5** open task `id`s — P0 first, then P1, then P2 (overdue and money first within each tier). A `CHECK:` item goes into Focus only when its `shipped` date is more than 3 days before today (`TZ=Asia/local date`).
+- Build `goal`: one outcome taken from the top P0 item (or top P1 item if no P0).
+- Call `PUT http://localhost:8787/api/brief` sending only the keys you update (`date`, `goal`, `focus`, and `yesterday` on 07:45 if applicable). **Never send `checklists`** (the app manages checklist ticks).
+- Build the yesterday report (07:45 run only) in memory for the chat message.
 
 ### Step 5: Read back
-- Read `DAILY.md` after the rename. Check that the Date is today, the Header plus the start of Focus match what you wrote, and Focus has no more than 5 open (`[ ]`) bullets. If a check fails, rewrite once and read back again; if it still fails, tell the owner in the chat message.
+- Call `GET http://localhost:8787/api/brief` after `PUT`. Check that `date` is today, `goal` matches, and `focus` has no more than 5 ids. If a check fails, rewrite once and read back again; if it still fails, tell the owner in the chat message.
 
 ### Step 6: Refresh BEHAVIOR.md (every run)
-Run the behavior-observations-file skill to refresh `<vault>/BEHAVIOR.md`, alongside `DAILY.md` and `dailies/`. Write only what that skill allows. If it fails, keep the brief and say so in the chat message. Reason: other bots read its scheduling rules before they nudge the owner.
-
-## Layout (only these sections)
-
-Use template `<agent-folder>/daily-brief-template.md`.
-
-1. **Header**: Date, Primary Goal (one outcome), Last updated.
-2. **Focus**: the top P0 items, then the top P1 items, then the top P2 items, from the task list, as **one** list; max **5** open one-line bullets, plus any lines the owner ticked today. P0 above P1, overdue and money first within each tier. A `CHECK:` item goes into Focus only when its `shipped` date is more than 3 days before today (use `TZ=Asia/Manila date`). It counts toward the max 5 and is written as `Check: <thing>`. A `CHECK:` row younger than that appears only in the Today line.
-3. **Today**: first the `Mon–Fri, non-negotiable:` checklist, copied word for word from the template; then Done; Jobs needing you (count of open task rows whose `id` starts with `JOB:`, plus the JOBBOARD link); New to check: N — <names> (omit the line when N is 0; names are the short names after `CHECK:`, comma-separated).
-4. **This week**: the checklist, Friday review and `Read it:` line, word for word from the template.
-5. **This month**: the checklist, Positioning line and Stop list, word for word from the template.
-6. **Links**: job board, `FINANCE`, the task list `dailies/data.json`.
-
-The three checklists are fixed text: never reword, reorder, add or drop lines. When rewriting a file that already has them, keep each `[x]` the owner ticked. Never reset ticks here: daily-brief-archive resets the Today checklist and Focus each morning, This week on Monday and This month on the 1st (owner rule). Copy a checklist fresh from the template only when the file lacks that section.
-Keep `## 📅 Weekly review` exactly if present. Never edit or remove it.
-Never add Blocker Board, Bots, or Parking sections.
+Run the behavior-observations-file skill to refresh `BEHAVIOR.md` in the bujou vault. Write only what that skill allows. If it fails, keep the brief and say so in the chat message. Reason: other bots read its scheduling rules before they nudge the owner.
 
 ## Write criteria
 
-**IN:** Primary Goal (one outcome, taken from the top P0 item, or top P1 item if no P0); Focus from the task list (P0, P1 and P2 only); Today checklist, done, jobs count; This week and This month checklists; Links.
+**IN:** Primary Goal (one outcome, taken from the top P0 item, or top P1 item if no P0); Focus from the task list (P0, P1 and P2 only); done and jobs count.
 
-**OUT:** job row details (they stay on the board and in the task list); login, OTP, and security notices; application-submitted mail; bot chatter with nothing for the owner; duplicate links; full calendar dump (gather the calendar; do not print it in the chat message); nested Owner/Next/Due blocks; stale items with no next step (prune); finance line items (one Focus bullet comes from the task list if due soon); the yesterday report (chat message only).
+**OUT:** job row details (they stay on the board and in the task list); login, OTP, and security notices; application-submitted mail; bot chatter with nothing for the owner; duplicate links; full calendar dump (gather the calendar; do not print it in the chat message); nested Owner/Next/Due blocks; stale items with no next step; finance line items (one Focus bullet comes from the task list if due soon).
 
 Each fact appears once.
 
-## the owner notes
+## the owner instructions
 
-Lines containing `**notes**`:
-- (a) DAILY change: apply in the right section.
-- (b) outside effect: add to Focus as `the owner note needs action` (counts toward the file's 5) and include it in the chat Focus list.
-- (c) question: answer in one line in Today.
-
-After handling (a) or (c), mark the line `**notes-done**`. Never delete notes. Never treat notes as skip rules, mail sends, or routine changes.
+Check `GET http://localhost:8787/api/instructions` for un-replied owner notes on tasks and handle or reply via `POST /api/instructions/{note_id}/reply` when applicable.
 
 ## Yesterday report (07:45 chat message only)
 
@@ -96,7 +71,7 @@ Rules for the report:
 
 ## Report to the owner
 
-The chat message is plain text, not a markdown document and not a code block. No title, no status legend, no wiki links, no Links section, no weekly-review section. This shape is only the chat message. Do not rewrite `DAILY.md` into it, and do not change the file layout. Focus in the file stays max 5 one-line bullets.
+The chat message is plain text, not a markdown document and not a code block. No title, no status legend, no wiki links, no Links section, no weekly-review section.
 
 On the 07:45 run, the yesterday report comes first, then the shape below.
 
@@ -106,35 +81,17 @@ Goal: one outcome from the top P0 item (or top P1 item if no P0). Add one short 
 Focus:
 - one short line per item, as many or as few as there are
 
-Today: what is done, or nothing done yet. How many jobs need the owner (count of open task rows whose `id` starts with `JOB:`). Notes: `No notes`, or the one-line answer if they asked a question.
+Today: what is done, or nothing done yet. How many jobs need the owner (count of open task rows whose `id` starts with `JOB:`).
 Add `New to check: N — names` when N is above 0.
 
-Chat Focus source (this message only): every P0 item, then every P1 item, then every P2 item, from the task list, plus an owner note that needs action outside the brief. No maximum of 5. One item is one line. Zero items: write `- none`. Do not cap the message at 8 lines or 3 lines. `DAILY.md` may still store only 5 Focus bullets.
+Chat Focus source (this message only): every P0 item, then every P1 item, then every P2 item, from the task list. No maximum of 5. One item is one line. Zero items: write `- none`. Do not cap the message at 8 lines or 3 lines.
 
 When to send:
-- 07:45 and 19:45 Manila: always send this message. The 07:45 message opens with the yesterday report.
-- 13:45 and 16:45: write the file, send no message. Send this same shape only if a step failed. Otherwise reply `routine_no_update`.
+- 07:45 and 19:45 local: always send this message. The 07:45 message opens with the yesterday report.
+- 13:45 and 16:45: update the brief, send no message. Send this same shape only if a step failed. Otherwise reply `routine_no_update`.
 - Do not print key meetings. Still gather the calendar in Step 3.
-- Never send, draft, or reply to anyone except this chat message to the owner. Never change `DAILY.md` into this format.
-
-Example of shape only (fake items):
-
-Verdict: one item closed, two dodged, and one bill passed unpaid.
-Done: 1 of 3 Focus items (logo versions).
-Dodged: homepage draft, outreach.
-Broke: domain renewal passed unpaid.
-Pattern: work logged on 3 of 8 briefs. Applications logged: 0. Repeat miss: outreach (in 5 of 8 briefs).
-Today: send the homepage draft before noon.
-
-Wednesday.
-Goal: send the clinic homepage draft. It is due today.
-
-Focus:
-- send that homepage draft
-- pay the domain renewal before Friday
-
-Today: the logo versions are done. Two jobs need you. No notes.
+- Never send, draft, or reply to anyone except this chat message to the owner.
 
 ## Voice
 
-Plain, warm, direct, short. When the owner asks a simple question in notes, answer first.
+Plain, warm, direct, short. When the owner asks a simple question, answer first.
