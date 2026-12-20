@@ -61,14 +61,16 @@ Times are Manila.
 | calendar-pending-sync | `0 5 * * *`, Manila | read-only: compares the calendar with the task list | nothing differs | paused |
 | daily-brief-archive | `40 5 * * *`, Manila | archives yesterday's brief, starts today's | always; no message | active |
 | checkin-3x | `0 6,12,19 * * *`, Manila | sends the user one overdue or due-today task; text sharpens with repeat asks | nothing to send | paused |
-| daily-brief | `45 7,13,16,19 * * *`, Manila | writes the daily brief with a do-now energy pick and a one-line panel on a stuck decision; messages at 07:45 and 19:45; the 19:45 one opens with Said / Did / Missed | later runs with nothing new | active |
+| daily-brief | `45 7,13,16,19 * * *`, Manila | writes the daily brief with a do-now energy pick and a one-line panel on a stuck decision; app only, no chat messages (2026-12-20) | always, unless the run fails | active |
 | improve-scan | `45 9 * * *`, Manila | takes up to 3 findings, fixes vault-only ones, hands off the rest | no findings | paused |
 | sunday-cleanup | `0 10 * * 0`, Manila | lists stale open task rows; removes nothing without a yes | nothing stale | paused |
-| hourly-nudge | `30 8-18 * * *`, Manila | one open task per run; each item waits its weight (1-3 h) between nudges, picked to fit the time of day, text sharpens with repeat asks | empty or cooling down | active (hourly 2026-12-10) |
+| hourly-nudge | `30 8-18 * * *`, Manila | one open task per run; each item waits its weight (1-3 h) between nudges, picked to fit the time of day, text sharpens with repeat asks | empty or cooling down | paused (2026-12-20) |
 | block-check | `15 9-19 * * *`, Manila | reads the calendar (read only), logs whether the current block happened, one short message | nothing to log | paused |
 | dailies-completed | `30 23 * * *`, Manila | archives completed task rows to dailies/completed.json (hourly-nudge archive section) | nothing finished | paused |
 | bujou-roadmap-move | daily 09:20 Manila | moves one roadmap a day from the inbox into notes; lock file stops overlap; pauses itself when none are left | lock held | paused |
 | mail-received | webhook, event `mail.received` | wakes on new mail from the n8n "Inbox watch → Grook" flow | no mail | added 2026-12-09; feed off until mail logins are added. Step 2 (2026-12-09) is ordered gates: never notify (OTP, sign-in, submitted); always notify own-address mail, tests included; family mail; real person or bill/deadline/recruiter/client/buyer; else no. Unsure means notify |
+| JobStreet Saved Job Webhook | webhook | scores a saved job and adds a task if worth applying; never applies | always reports a short fit line | active |
+| super-task-notes | webhook from the task app | acts on notes the owner leaves on a task; same approval rules | nothing pending | paused |
 
 ## Tools needed
 
