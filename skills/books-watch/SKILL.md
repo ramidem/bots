@@ -11,6 +11,8 @@ example-prompt: Scan money mail since the last scan and update FINANCE.md in pla
 # Finance tracker (books-watch)
 
 > Tasks and the day's plan live in the Super Task app (API http://localhost:8787, docs ~/Code/ramidem/super-task/README.md). Never read or edit vault dailies/ files, DAILY.md or TASKS.md. Add with POST /api/tasks (a known id changes nothing), change with PATCH /api/tasks/{id}, close with POST /api/tasks/{id}/done or /drop. Done and dropped tasks stay in the app: no archive or tombstone file.
+>
+> Only the lead bot uses Super Task: it uses the API below, and every other bot sends it the message in waiting-on-owner instead of calling the API or reading its data.
 
 `FINANCE.md` is a running tracker of where the owner's money stands. Update numbers in place; Obsidian history keeps the past. Owner bot: **Grook**; `mail-received` triggers this skill immediately on real money mail, and Cadence runs the weekly digest.
 

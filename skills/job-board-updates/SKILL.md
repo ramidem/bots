@@ -9,6 +9,8 @@ description: "Update the owner's jobs board (work/jobs/JOBBOARD.md) from job mai
 # Job board updates
 
 > Tasks and the day's plan live in the Super Task app (API http://localhost:8787, docs ~/Code/ramidem/super-task/README.md). Never read or edit vault dailies/ files, DAILY.md or TASKS.md. Add with POST /api/tasks (a known id changes nothing), change with PATCH /api/tasks/{id}, close with POST /api/tasks/{id}/done or /drop. Done and dropped tasks stay in the app: no archive or tombstone file.
+>
+> Only the lead bot uses Super Task: it uses the API below, and every other bot sends it the message in waiting-on-owner instead of calling the API or reading its data.
 
 ## When
 Weekday job-mail checks, outreach handoffs, skips the owner announces, board cleanups, when `mail-received` receives a job application confirmation email, or when Aduh updates `TRACKER.md` (application, rejection, closure, or other count-moving status change). Target only `work/jobs/JOBBOARD.md` in the bujou vault. Never use Notion, Job Hunt / `jobhunt_` tools, or create `DASHBOARD.md`.
