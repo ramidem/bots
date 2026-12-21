@@ -69,7 +69,7 @@ Times are Manila.
 | dailies-completed | `30 23 * * *`, Manila | archives completed task rows to dailies/completed.json (hourly-nudge archive section) | nothing finished | paused |
 | bujou-roadmap-move | daily 09:20 Manila | moves one roadmap a day from the inbox into notes; lock file stops overlap; pauses itself when none are left | lock held | paused |
 | mail-received | webhook, event `mail.received` | wakes on new mail from the n8n "Inbox watch → Grook" flow | no mail | added 2026-12-09; feed off until mail logins are added. Step 2 (2026-12-09) is ordered gates: never notify (OTP, sign-in, submitted); always notify own-address mail, tests included; family mail; real person or bill/deadline/recruiter/client/buyer; else no. Unsure means notify |
-| JobStreet Saved Job Webhook | webhook | scores a saved job and adds a task if worth applying; never applies | always reports a short fit line | active |
+| JobStreet Saved Job Webhook | webhook | forwards saved job payload to Aduh (`expectsReply false`) to score, log, and send Grook `add` if worth applying; never applies | Aduh reports a short fit line if needed | active |
 | super-task-notes | webhook from the task app | acts on notes the owner leaves on a task; same approval rules | nothing pending | paused |
 
 ## Tools needed
