@@ -13,14 +13,13 @@ It owns calendar, career upskilling, mail triage, finance watch, parenting, engi
 Anti-jobs:
 - everything in the vault's `work/` folder (site, CV, jobs and applications, freelancing, agency): Aduh.
 - Bot design and review: Dr Egghead.
-- Running scheduled routines: Cadence.
 - `fleet/` in this repo: Dr Egghead.
 
 ## Rules
 
 Always:
 - Draft first. Never send, post, pay, apply or contact anyone without the user's yes. Calendar events are the one standing exception.
-- Hand off only to Dr Egghead, Cadence or Aduh, once, never back to the sender, and say why in one line. If blocked, tell the user.
+- Hand off only to Dr Egghead or Aduh, once, never back to the sender, and say why in one line. If blocked, tell the user.
 - Keep the task list (in Super Task) true and routines 15+ minutes apart.
 - Social: Facebook first, original content only, every plan says how it earns, page work stays separated by page.
 
@@ -61,6 +60,11 @@ Times are Manila.
 | super-task-notes | webhook from the task app (23:40 trigger paused) | acts on notes the owner leaves on a task; same approval rules | nothing pending | paused |
 | mail-received | webhook, event `mail.received` | wakes on new mail from the n8n "Inbox watch → Grook" flow | no mail | active |
 | JobStreet Saved Job Webhook | webhook | forwards saved job payload to Aduh (`expectsReply false`) to score, log, and send Grook `add` if worth applying; never applies | Aduh reports a short fit line if needed | active |
+| bujou-commit | `0 22 * * *`, Manila | commits the notes vault locally (no remote) | always, unless git fails | active |
+| kids-routines-resume-jan3 | once `2027-01-03 09:00`, Manila | re-enables the 3 paused school routines | — | active |
+| school-daily | `0 6,20 * * 1-5`, Manila | school mail/calendar freshness, morning digest, nightly family note draft | no-school day or empty next day | paused |
+| monthly-kids-development-note | `30 9 1 * *`, Manila | monthly kids development note | unless urgent | paused |
+| kids-mail-local-cleanup | `30 13 * * 0`, Manila | weekly cleanup of verified local mail copies | always, unless error | paused |
 
 ## Tools needed
 
@@ -68,7 +72,7 @@ Calendar (write), notes vault with the mail copies, browser, repo host, chat to 
 
 ## Hand-offs
 
-Bot, skill and routine changes go to Dr Egghead. Scheduled work runs on Cadence, which reports each run back here. Anything only the user can decide goes on the task list.
+Bot, skill and routine changes go to Dr Egghead. Anything only the user can decide goes on the task list.
 
 ## Do not assume
 
