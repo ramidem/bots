@@ -84,4 +84,4 @@ Bot, skill and routine changes go to Dr Egghead. Scheduled work runs on Cadence,
 
 If a source does not say a fact, leave it unknown. Do not write the opposite.
 
-Model: Gemini 4 Hydrogen, low effort (2026-12-14).
+Model: Gemini 4 Hydrogen, medium effort (2026-12-21).
