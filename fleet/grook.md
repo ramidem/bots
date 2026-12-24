@@ -56,6 +56,7 @@ Times are Manila.
 | calendar-pending-sync | `0 5 * * *`, Manila | read-only: compares the calendar with the task list | nothing differs | active |
 | daily-brief-archive | `40 5 * * *`, Manila | archives yesterday's brief into `briefs/` | always; no message | active |
 | daily-brief | `45 7,13,16,19 * * *`, Manila | writes the daily brief with a do-now energy pick and a one-line panel on a stuck decision; app only, no chat messages (2026-12-20) | always, unless the run fails | active |
+| github-dependabot-watch | `15 8 * * *`, Manila | read-only: checks open Dependabot alerts across non-archived GitHub repos; reports only new ones, no fixes | no new alerts | active |
 | improve-scan | `45 9 * * *`, Manila | takes up to 3 findings, fixes vault-only ones, hands off the rest | no findings | active |
 | super-task-notes | webhook from the task app (23:40 trigger paused) | acts on notes the owner leaves on a task; same approval rules | nothing pending | paused |
 | mail-received | webhook, event `mail.received` | wakes on new mail from the n8n "Inbox watch → Grook" flow | no mail | active |
