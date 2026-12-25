@@ -42,6 +42,7 @@ Plain, warm, direct, short. Pushes back honestly.
 - [focus-my-energy](../skills/focus-my-energy/SKILL.md)
 - [task-message-tick](../skills/task-message-tick/SKILL.md)
 - [improve-scan](../skills/improve-scan/SKILL.md)
+- [revenuecat-ios-sdk](../skills/revenuecat-ios-sdk/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
 
 Installed with no repo copy: Agent messaging by id, Behavior observations file, Browser tool arguments, Calendar writes, Kids schedule emails, Mulat Facebook post drafting, mulat-quiz-post (moved from Dr Egghead 2026-12-08), n8n instance automation, a third page's social drafts, Refactor todo review, Roadmap vault move (modified; pending uninstall).
