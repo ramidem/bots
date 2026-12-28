@@ -4,8 +4,8 @@ How the owner uses the bots, and what to improve, remove or add. Any bot can edi
 
 This repo is public: write patterns, not personal data. No names, paths, ids, accounts or message contents.
 
-- Last updated: 2026-12-08
-- Next marketplace check: Mon 2026-12-14
+- Last updated: 2026-12-28
+- Next marketplace check: Mon 2027-01-11
 
 Related skills: [improve-scan](../skills/improve-scan/SKILL.md) (Grook's daily findings feed this file), [waiting-on-owner](../skills/waiting-on-owner/SKILL.md) (items only the owner can decide), [subtract-before-you-add](../skills/subtract-before-you-add/SKILL.md) (remove before adding). Bot records: [fleet/](../fleet/). Bot template: [templates/bot.md](../templates/bot.md).
 
@@ -42,6 +42,12 @@ Weekly. Sources: [Grok marketplace](https://grok.com/marketplace), [OpenBot mark
 
 | date | source | item | fits which bot | add / replace / skip |
 |---|---|---|---|---|
+| 2026-12-28 | openbot.run/marketplace/skills | Voice Edit | Quill | add |
+| 2026-12-28 | openbot.run/marketplace/skills | Change Review | Grook | add |
+| 2026-12-28 | openbot.run/marketplace/skills | Interface Critique | site bot | skip |
+| 2026-12-28 | openbot.run/marketplace/skills | Recurring Charges | Grook | skip |
+| 2026-12-28 | openbot.run/marketplace | Copy Editor | Quill | skip |
+| 2026-12-28 | grok.com/marketplace | Copy Humanizer | Quill | skip |
 
 ## Decided
 
