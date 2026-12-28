@@ -39,6 +39,10 @@ The user adds kind-specific writing skills later.
 ## Routines
 
 - product social posts, 5 times a day: publishes to one product social page, approved by the user. Active.
+- daily writing prompt, 21:00 Manila: one or two short questions in a dated note and in chat. Active.
+- weekly writing prompt, Sunday 10:00 Manila: sums up the week and suggests draft angles. Active.
+- site content check, every 14 days: suggests note improvements for the owner's site. Active.
+- site search and health check, every 14 days: reports fixes, changes nothing without approval. Active.
 - writing sync, every 15 minutes: a check script syncs published `writing/` posts to the user's site; the agent wakes only when it fails. Paused.
 - fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent. Active.
 
