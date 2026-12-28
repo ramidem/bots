@@ -62,4 +62,4 @@ Reports to Grook.
 
 If a source does not say a fact, leave it unknown. Do not write the opposite.
 
-Model: Gemini 4 Hydrogen, medium effort (2026-12-16).
+Model: Claude Sonnet 5.6, medium effort (2026-12-28).
