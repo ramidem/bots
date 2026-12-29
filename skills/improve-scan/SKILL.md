@@ -18,7 +18,7 @@ Act as the owner's proactive VA: find things to improve, fix, add, remove or cal
 - the owner's goals: `GET http://localhost:8787/api/metrics` (targets) and `GET http://localhost:8787/api/brief` (positioning).
 - The log `improve-log.md` in Grook's own workspace (`<grook-workspace>/`): the last 14 days of blocks. Create it with a `## log` heading if missing. It is not a vault file.
 - the open tasks from `GET http://localhost:8787/api/tasks?state=open` and `GET http://localhost:8787/api/brief`.
-- `work/jobs/JOBBOARD.md` and the `work/agency/` files, for the job and freelance goals (Upwork, LinkedIn).
+- `jobhunt/JOBBOARD.md` and the `work/agency/` files, for the job and freelance goals (Upwork, LinkedIn).
 
 ## Step 2: Look for
 

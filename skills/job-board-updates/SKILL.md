@@ -1,6 +1,6 @@
 ---
 name: Job board updates
-description: "Update the owner's jobs board (work/jobs/JOBBOARD.md) from job mail rows in the task list:
+description: "Update the owner's jobs board (jobhunt/JOBBOARD.md) from job mail rows in the task list:
   Active next steps, running Metrics including its pie chart, skipped jobs, and
   matching task rows. Use after job-mail checks, when the owner skips a job, or
   for board cleanups; never recreate removed sections."
@@ -13,12 +13,12 @@ description: "Update the owner's jobs board (work/jobs/JOBBOARD.md) from job mai
 > Only the lead bot uses Super Task: it uses the API below, and every other bot sends it the message in waiting-on-owner instead of calling the API or reading its data.
 
 ## When
-Weekday job-mail checks, outreach handoffs, skips the owner announces, board cleanups, when `mail-received` receives a job application confirmation email, or when Aduh updates `TRACKER.md` (application, rejection, closure, or other count-moving status change). Target only `work/jobs/JOBBOARD.md` in the bujou vault. Never use Notion, Job Hunt / `jobhunt_` tools, or create `DASHBOARD.md`.
+Weekday job-mail checks, outreach handoffs, skips the owner announces, board cleanups, when `mail-received` receives a job application confirmation email, or when Aduh updates `TRACKER.md` (application, rejection, closure, or other count-moving status change). Target only `jobhunt/JOBBOARD.md` in the bujou vault. Never use Notion, Job Hunt / `jobhunt_` tools, or create `DASHBOARD.md`.
 
 ## Procedure
 
 1. **Read the board first**
-   Open `work/jobs/JOBBOARD.md`. Note the current Active items, the Metrics block (including the pie chart), and Metrics history.
+   Open `jobhunt/JOBBOARD.md`. Note the current Active items, the Metrics block (including the pie chart), and Metrics history.
    - Rule: Never recreate `## Change log`, `## Not checked`, or `## Logs`. the owner removed them, and recreating them fights his layout.
 
 2. **Back up before structural edits**
