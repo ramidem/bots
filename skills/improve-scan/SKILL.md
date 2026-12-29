@@ -39,7 +39,7 @@ Skip a finding when either holds:
 Highest value for the goals first. Triage each:
 
 - **[done]** a mundane, reversible step inside the vault that you do yourself. Only edit files you own: `improve-log.md` and your own `IMPROVE:` tasks via the Super Task API. Never edit another bot's file or items. Never delete, merge or move notes.
-- **[handed]** send one self-contained message with `openbot.send_message` to the owner bot: Grook owns jobs, freelance, money, mail, code, parenting and calendar (do it yourself when you are Grook), Cadence runs routines, Dr Egghead owns bots, skills and routines. Use `expectsReply` false unless you need the result.
+- **[handed]** send one self-contained message with `openbot.send_message` to the owner bot: Grook owns jobs, freelance, money, mail, code, parenting and calendar (do it yourself when you are Grook), Dr Egghead owns bots, skills and routines. Use `expectsReply` false unless you need the result.
 - **[egghead]** a bot, skill or routine change goes to Dr Egghead in one self-contained message with the exact wording. Dr Egghead reports to the owner and changes nothing until the owner picks.
 - **[med]** needs a human (a person, send, post, spend, delete, sign-in, anything hard to undo). Add one task via `POST http://localhost:8787/api/tasks` with `id` and `source` set to `IMPROVE:<short id>`, `title`, `priority` from the hourly-nudge tiers, `owner` (the owner or the bot), `due`, `why`, `weight: 1`. (A known id changes nothing.)
 
