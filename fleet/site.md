@@ -45,10 +45,9 @@ Short, plain, lowercase. Quiet when nothing changed.
 
 ## Routines
 
-- watch-work-writing, daily 08:05 Manila: reads the daily brief for its items, lists changes in `work/` and `writing/`, compares the two CVs. Paused.
-- job-application, 08:50, 12:50, 17:50 Manila: turns raw postings into the application template, keeps the job tracker and task rows on the same step. Active.
-- Weekly applied jobs cleanup, weekly Sun 09:00 Manila: cleans up applied jobs. Active.
-- fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent. Active.
+- job-application, 08:50, 12:50, 17:50 Manila: turns raw postings into the application template, keeps the job tracker and task rows on the same step. Paused.
+- Weekly applied jobs cleanup, weekly Sun 09:00 Manila: cleans up applied jobs. Paused.
+- fresh-chat-1am, daily 01:00 Manila: saves what a later chat needs, then starts a fresh chat. Silent. Paused.
 
 ## Tools needed
 
