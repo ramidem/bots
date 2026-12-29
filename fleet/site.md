@@ -30,7 +30,6 @@ Short, plain, lowercase. Quiet when nothing changed.
 ## Skills
 
 - agency-service-file-layout
-- clippings-job-migration
 - [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)
 - job-application
 - [job-board-updates](../skills/job-board-updates/SKILL.md)
