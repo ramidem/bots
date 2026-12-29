@@ -7,6 +7,8 @@ This links the global skills and the [global instructions](global-instructions.m
 | [lean-comments](../skills/lean-comments/SKILL.md) | Keeps code comments rare and short. |
 | [subtract-before-you-add](../skills/subtract-before-you-add/SKILL.md) | Removes dead and duplicated things before adding. |
 | [trace-feature](../skills/trace-feature/SKILL.md) | Traces a feature across layers and tests it against a throwaway backend. |
+| [modern-web-guidance](../skills/modern-web-guidance/SKILL.md) | Looks up Chrome's Modern Web Guidance before writing or reviewing web UI. |
+| [react-next-best-practices](../skills/react-next-best-practices/SKILL.md) | Checklist for React 19 and Next.js 16 (App Router) code. |
 
 The other folders in `skills/` hold placeholders. Do not link them as they are.
 
@@ -18,7 +20,7 @@ Run from the repo root. The commands skip anything that already exists, so move 
 
 ```sh
 mkdir -p ~/.claude/skills
-for n in lean-comments subtract-before-you-add trace-feature; do
+for n in lean-comments subtract-before-you-add trace-feature modern-web-guidance react-next-best-practices; do
   t="$HOME/.claude/skills/$n"
   if [ -e "$t" ] || [ -L "$t" ]; then echo "skipped $t"; else ln -s "$PWD/skills/$n" "$t"; fi
 done
@@ -34,7 +36,7 @@ Codex reads personal skills from `~/.agents/skills` and follows symlinked folder
 
 ```sh
 mkdir -p ~/.agents/skills ~/.codex
-for n in lean-comments subtract-before-you-add trace-feature; do
+for n in lean-comments subtract-before-you-add trace-feature modern-web-guidance react-next-best-practices; do
   t="$HOME/.agents/skills/$n"
   if [ -e "$t" ] || [ -L "$t" ]; then echo "skipped $t"; else ln -s "$PWD/skills/$n" "$t"; fi
 done
