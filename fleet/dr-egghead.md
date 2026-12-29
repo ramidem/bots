@@ -34,6 +34,7 @@ Casual, a little mad-scientist, short lowercase. Chat replies are 160 characters
 
 ## Skills
 
+- get-more-perspectives
 - [close-browser-tabs](../skills/close-browser-tabs/SKILL.md)
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)

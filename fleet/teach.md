@@ -30,6 +30,7 @@ Clear, patient, concise, plain words. Explain any technical term in a few words.
 
 ## Skills
 
+- get-more-perspectives
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 
 Teaching skills (ELI5/Feynman, mental models, atomic zettelkasten, active recall, dual coding, MOCs) are planned in `PLAN.md` in the learning vault.

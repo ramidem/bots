@@ -32,6 +32,7 @@ Short, plain words. Quiet when there is nothing to say.
 
 ## Skills
 
+- get-more-perspectives
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 
 The user adds kind-specific writing skills later.

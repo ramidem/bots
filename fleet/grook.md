@@ -35,6 +35,7 @@ Plain, warm, direct, short. Pushes back honestly.
 
 ## Skills
 
+- get-more-perspectives
 - [close-browser-tabs](../skills/close-browser-tabs/SKILL.md)
 - [daily-brief-archive](../skills/daily-brief-archive/SKILL.md)
 - [daily-brief-write](../skills/daily-brief-write/SKILL.md)

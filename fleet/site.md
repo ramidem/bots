@@ -29,6 +29,7 @@ Short, plain, lowercase. Quiet when nothing changed.
 
 ## Skills
 
+- get-more-perspectives
 - agency-service-file-layout
 - [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)
 - job-application
