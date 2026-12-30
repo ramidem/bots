@@ -34,8 +34,9 @@ Short, plain words. Quiet when there is nothing to say.
 
 - get-more-perspectives
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
-
-The user adds kind-specific writing skills later.
+- [site-note-drafting](../skills/site-note-drafting/SKILL.md)
+- [project-milestone-draft-posts](../skills/project-milestone-draft-posts/SKILL.md)
+- [social-media-manager](../skills/social-media-manager/SKILL.md)
 
 ## Routines
 

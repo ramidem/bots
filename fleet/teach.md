@@ -38,6 +38,11 @@ Clear, patient, concise, plain words. Explain any technical term in a few words.
 - [teach-mental-models](../skills/teach-mental-models/SKILL.md)
 - [teach-note-upgrade](../skills/teach-note-upgrade/SKILL.md)
 - [teach-zettel-atomic](../skills/teach-zettel-atomic/SKILL.md)
+- [generic-course-outline-writing](../skills/generic-course-outline-writing/SKILL.md)
+- [obsidian-vault-note-consolidation](../skills/obsidian-vault-note-consolidation/SKILL.md)
+- [app-database-reads](../skills/app-database-reads/SKILL.md)
+- [app-throwaway-test-copy](../skills/app-throwaway-test-copy/SKILL.md)
+- [learning-guide-writing](../skills/learning-guide-writing/SKILL.md)
 
 ## Routines
 

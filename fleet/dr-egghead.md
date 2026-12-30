@@ -39,8 +39,12 @@ Casual, a little mad-scientist, short lowercase. Chat replies are 160 characters
 - [close-browser-tabs](../skills/close-browser-tabs/SKILL.md)
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
+- [bot-records-repo-updates](../skills/bot-records-repo-updates/SKILL.md)
+- [retiring-openbot-bots](../skills/retiring-openbot-bots/SKILL.md)
+- [revising-installed-openbot-skills](../skills/revising-installed-openbot-skills/SKILL.md)
+- [skill-health-proposal-messages](../skills/skill-health-proposal-messages/SKILL.md)
 
-Installed with no repo copy: agent designer, bot records repo updates, retiring bots, routine creation, routine healthcheck, revising installed skills, skill-health proposals, working with teammate agents, pstack.
+Installed with no repo copy: agent designer, routine creation, routine healthcheck, working with teammate agents, pstack, get-more-perspectives.
 
 ## Routines
 

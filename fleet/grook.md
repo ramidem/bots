@@ -45,8 +45,26 @@ Plain, warm, direct, short. Pushes back honestly.
 - [improve-scan](../skills/improve-scan/SKILL.md)
 - [revenuecat-ios-sdk](../skills/revenuecat-ios-sdk/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
+- [agent-messaging-by-id](../skills/agent-messaging-by-id/SKILL.md)
+- [behavior-observations-file](../skills/behavior-observations-file/SKILL.md)
+- [browser-tool-arguments](../skills/browser-tool-arguments/SKILL.md)
+- [calendar-reads](../skills/calendar-reads/SKILL.md)
+- [calendar-writes](../skills/calendar-writes/SKILL.md)
+- [page-facebook-post-drafting](../skills/page-facebook-post-drafting/SKILL.md)
+- [page-quiz-post](../skills/page-quiz-post/SKILL.md)
+- [n8n-instance-automation](../skills/n8n-instance-automation/SKILL.md)
+- [product-social-media-drafts](../skills/product-social-media-drafts/SKILL.md)
+- [refactor-todo-review](../skills/refactor-todo-review/SKILL.md)
+- [feature-planning-discussions](../skills/feature-planning-discussions/SKILL.md)
+- [frontend-modern-web-guidance](../skills/frontend-modern-web-guidance/SKILL.md)
+- [logo-svg-to-png-export](../skills/logo-svg-to-png-export/SKILL.md)
+- [native-ios-and-android-coding](../skills/native-ios-and-android-coding/SKILL.md)
+- [nestjs-api-layer-separation](../skills/nestjs-api-layer-separation/SKILL.md)
+- [port-plan-doc-writing](../skills/port-plan-doc-writing/SKILL.md)
+- [app-grouped-commits](../skills/app-grouped-commits/SKILL.md)
+- [app-task-ui-edits](../skills/app-task-ui-edits/SKILL.md)
 
-Installed with no repo copy: Agent messaging by id, Behavior observations file, Browser tool arguments, Calendar writes, Kids schedule emails, Mulat Facebook post drafting, mulat-quiz-post (moved from Dr Egghead 2026-12-08), n8n instance automation, a third page's social drafts, Refactor todo review.
+Installed with no repo copy: some private ones, get-more-perspectives.
 
 ## Routines
 

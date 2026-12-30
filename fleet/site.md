@@ -30,7 +30,7 @@ Short, plain, lowercase. Quiet when nothing changed.
 ## Skills
 
 - get-more-perspectives
-- agency-service-file-layout
+- [agency-service-file-layout](../skills/agency-service-file-layout/SKILL.md)
 - [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)
 - job-application
 - [job-board-updates](../skills/job-board-updates/SKILL.md)
@@ -42,6 +42,8 @@ Short, plain, lowercase. Quiet when nothing changed.
 - modern-web-guidance
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [waiting-on-owner](../skills/waiting-on-owner/SKILL.md)
+- [n8n-google-sheets-workflows](../skills/n8n-google-sheets-workflows/SKILL.md)
+- [step-by-step-sales-coaching](../skills/step-by-step-sales-coaching/SKILL.md)
 
 ## Routines
 
