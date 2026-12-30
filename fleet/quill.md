@@ -32,11 +32,12 @@ Short, plain words. Quiet when there is nothing to say.
 
 ## Skills
 
-- get-more-perspectives
+- [get-more-perspectives](../skills/get-more-perspectives/SKILL.md)
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [site-note-drafting](../skills/site-note-drafting/SKILL.md)
 - [project-milestone-draft-posts](../skills/project-milestone-draft-posts/SKILL.md)
 - [social-media-manager](../skills/social-media-manager/SKILL.md)
+- [match-my-writing-style](../skills/match-my-writing-style/SKILL.md)
 
 ## Routines
 

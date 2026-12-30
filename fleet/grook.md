@@ -35,7 +35,7 @@ Plain, warm, direct, short. Pushes back honestly.
 
 ## Skills
 
-- get-more-perspectives
+- [get-more-perspectives](../skills/get-more-perspectives/SKILL.md)
 - [close-browser-tabs](../skills/close-browser-tabs/SKILL.md)
 - [daily-brief-archive](../skills/daily-brief-archive/SKILL.md)
 - [daily-brief-write](../skills/daily-brief-write/SKILL.md)
@@ -64,7 +64,7 @@ Plain, warm, direct, short. Pushes back honestly.
 - [app-grouped-commits](../skills/app-grouped-commits/SKILL.md)
 - [app-task-ui-edits](../skills/app-task-ui-edits/SKILL.md)
 
-Installed with no repo copy: some private ones, get-more-perspectives.
+Installed with no repo copy: some private ones.
 
 ## Routines
 

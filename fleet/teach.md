@@ -30,7 +30,7 @@ Clear, patient, concise, plain words. Explain any technical term in a few words.
 
 ## Skills
 
-- get-more-perspectives
+- [get-more-perspectives](../skills/get-more-perspectives/SKILL.md)
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
 - [teach-active-recall-quiz](../skills/teach-active-recall-quiz/SKILL.md)
 - [teach-dual-coding-diagrams](../skills/teach-dual-coding-diagrams/SKILL.md)

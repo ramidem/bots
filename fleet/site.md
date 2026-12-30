@@ -29,7 +29,7 @@ Short, plain, lowercase. Quiet when nothing changed.
 
 ## Skills
 
-- get-more-perspectives
+- [get-more-perspectives](../skills/get-more-perspectives/SKILL.md)
 - [agency-service-file-layout](../skills/agency-service-file-layout/SKILL.md)
 - [cover-letter-drafting](../skills/cover-letter-drafting/SKILL.md)
 - job-application
