@@ -31,7 +31,7 @@ Rotate posts across four pillars so the feed never feels repetitive or overly sa
 - **App preview framing:** Show a cropped, angled, or device-framed UI preview rather than a raw vertical screen. When placing a device frame near the bottom edge (especially angled), extend it past the bottom edge so it bleeds cleanly off the canvas with zero gap—or show the full rounded bottom bezel with a generous 60–80px margin (never leave a flat cut-off edge hovering just above the bottom).
 - **One idea per card:** Use one bold, high-contrast headline and an optional brief subline (maximum two font styles).
 - **Safe zones:** Keep text and key UI elements **60–80px away from all edges** so mobile feed rounding or UI overlays never clip them.
-- **Mobile-first legibility:** Verify that text and UI details remain readable when scaled down to a phone thumbnail.
+- **Mobile-first legibility:** Size on-image text for phone feeds so it stays effortless to read as a small thumbnail (on a 1080×1080 canvas: ~66–74px headlines, ~30–34px sublines and card quotes, and at least 20–28px for pills, tags, and footer URLs).
 
 ## 4. Batch Workflow & Engagement
 
