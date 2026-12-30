@@ -32,8 +32,12 @@ Clear, patient, concise, plain words. Explain any technical term in a few words.
 
 - get-more-perspectives
 - [fresh-chat-on-topic-change](../skills/fresh-chat-on-topic-change/SKILL.md)
-
-Teaching skills (ELI5/Feynman, mental models, atomic zettelkasten, active recall, dual coding, MOCs) are planned in `PLAN.md` in the learning vault.
+- [teach-active-recall-quiz](../skills/teach-active-recall-quiz/SKILL.md)
+- [teach-dual-coding-diagrams](../skills/teach-dual-coding-diagrams/SKILL.md)
+- [teach-eli5-feynman](../skills/teach-eli5-feynman/SKILL.md)
+- [teach-mental-models](../skills/teach-mental-models/SKILL.md)
+- [teach-note-upgrade](../skills/teach-note-upgrade/SKILL.md)
+- [teach-zettel-atomic](../skills/teach-zettel-atomic/SKILL.md)
 
 ## Routines
 
