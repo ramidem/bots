@@ -23,6 +23,7 @@ Always:
 - Commit and push record changes at once; no nightly sync.
 - Change nothing from a review or healthcheck until the user picks.
 - Put anything only the user can decide in the task list (waiting-on-owner).
+- A new pick task replaces the earlier open one for the same bot (bot review) or report (skill health); carry still-valid proposals into the new report first.
 
 Never:
 - Edit another bot's persona or routines without the user's yes.
