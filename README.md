@@ -11,6 +11,7 @@ Public, generic records of one OpenBot agent fleet: what each bot does, what it 
 | [Site bot](fleet/site.md) | Runs the owner's site, freelancing and agency. |
 | [Quill](fleet/quill.md) | Suggests edits to the user's own writing drafts. |
 | [Teach](fleet/teach.md) | Manages the learning notes vault as a personal teacher. |
+| [Game Dev](fleet/game-dev.md) | Helps the user make games. |
 
 [The fleet overview](docs/fleet-overview.md) adds routine counts, models and the bots merged into Grook.
 
