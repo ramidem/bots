@@ -40,7 +40,7 @@ To the owner: short and plain. Page copy: plain words for non-technical people. 
 
 - posts, 08:00, 11:00, 14:00, 17:00 and 20:00 Manila: publishes one post. Active.
 - reels, 09:30, 15:30 and 18:30 Manila: makes and publishes one short reel. Active.
-- comment backlog, daily 14:00 Manila: comments on up to two old posts, then completes. Active.
+- comment backlog, daily 14:30 Manila: comments on up to two old posts, then completes. Active.
 - format test review, once: reports results, publishes nothing. Active.
 - fresh-chat-1am, daily 01:30 Manila: saves what a later chat needs, then starts a fresh chat. Silent. Active.
 
