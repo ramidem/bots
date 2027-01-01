@@ -13,6 +13,7 @@ Public, generic records of one OpenBot agent fleet: what each bot does, what it 
 | [Teach](fleet/teach.md) | Manages the learning notes vault as a personal teacher. |
 | [Game Dev](fleet/game-dev.md) | Helps the user make games. |
 | [Tito Markus](fleet/tito-markus.md) | Writes content for a comedy-Stoic page. |
+| [Product page](fleet/product-page.md) | Runs one product social page. |
 
 [The fleet overview](docs/fleet-overview.md) adds routine counts, models and the bots merged into Grook.
 
