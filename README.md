@@ -14,6 +14,7 @@ Public, generic records of one OpenBot agent fleet: what each bot does, what it 
 | [Game Dev](fleet/game-dev.md) | Helps the user make games. |
 | [Tito Markus](fleet/tito-markus.md) | Writes content for a comedy-Stoic page. |
 | [Product page](fleet/product-page.md) | Runs one product social page. |
+| [Design Guy](fleet/design-guy.md) | Makes designs for the user and the page bots. |
 
 [The fleet overview](docs/fleet-overview.md) adds routine counts, models and the bots merged into Grook.
 
