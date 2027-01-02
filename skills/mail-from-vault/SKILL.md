@@ -1,6 +1,6 @@
 ---
 name: mail-from-vault
-description: Read the user's emails from the Obsidian vault copies (personal/mail/me, <child-a>, <child-b>) instead of checking Gmail. Use whenever a task needs recent mail, such as a daily brief, a job-reply scan, <institution> mail, or planned-vs-actual timestamps. Read-only.
+description: Read the user's emails from the Obsidian vault copies (personal/mail/me, <member-a>, <member-b>) instead of checking Gmail. Use whenever a task needs recent mail, such as a daily brief, a job-reply scan, <institution> mail, or planned-vs-actual timestamps. Read-only.
 example-prompt: Any job replies in my mail since yesterday?
 ---
 
@@ -13,7 +13,7 @@ Mail is copied into the vault by one hourly job (the mail-copy routine on Cadenc
 `<notes-vault>/personal/mail/`
 
 - `me/` the user's own mail, any type, incl. sent
-- `<child-a>/`, `<child-b>/` the family members' <institution> mail (only read these for family or <institution> tasks)
+- `<member-a>/`, `<member-b>/` the family members' <institution> mail (only read these for family or <institution> tasks)
 - `.status.json` in the `mail/` folder: `ok`, `finished_at` (UTC) and per-mailbox counts of the last copy run
 
 ## Two kinds of file, in the same folder (both are always written)

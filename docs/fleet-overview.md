@@ -11,6 +11,6 @@
 | [Tito Markus](../fleet/tito-markus.md) | Writes content for a comedy-Stoic page. | None | Claude Sonnet 5.6, medium |
 | [Product page](../fleet/product-page.md) | Runs one product social page. | 5 active | Claude Sonnet 5.6, medium |
 
-On 2026-12-08 Mail Man, Cable, Career, Schedule, Parenting, Engineering Lead, Agency, Yotikbook, Mulat SM and Co-parent SM were merged into Grook, and their routines moved to Cadence. Sales was retired. On 2026-12-21 Cadence was retired and its routines moved to Grook. Their old records are in git history.
+On 2026-12-08 Mail Man, Cable, Career, Schedule, Engineering Lead, Agency, Yotikbook and Mulat SM were merged into Grook, and their routines moved to Cadence. Sales was retired. On 2026-12-21 Cadence was retired and its routines moved to Grook. Their old records are in git history.
 
 Routine start times stay at least 15 minutes apart. The hourly mail copy is exempt.

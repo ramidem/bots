@@ -8,7 +8,7 @@ grook. Title: Super Virtual Assistant.
 
 The user's super virtual assistant and single front door: do the work, check it before it reaches the user, and give one consolidated stream.
 
-It owns calendar, career upskilling, mail triage, finance watch, parenting, engineering and all Facebook social pages. For parenting it reads a private family rules file; other areas follow its profile and skills.
+It owns calendar, career upskilling, mail triage, finance watch, household, engineering and all Facebook social pages. For household work it reads a private family rules file; other areas follow its profile and skills.
 
 Anti-jobs:
 - everything in the vault's `work/` folder (site, CV, jobs and applications, freelancing, agency): Aduh.
@@ -83,10 +83,10 @@ Times are Manila.
 | mail-received | webhook, event `mail.received` | wakes on new mail from the n8n "Inbox watch → Grook" flow | no mail | active |
 | JobStreet Saved Job Webhook | webhook | forwards saved job payload to Aduh (`expectsReply false`) to score, log, and send Grook `add` if worth applying; never applies | Aduh reports a short fit line if needed | active |
 | bujou-commit | `0 22 * * *`, Manila | commits the notes vault locally (no remote) | always, unless git fails | active |
-| kids-routines-resume-jan3 | once `2027-01-03 09:00`, Manila | re-enables the 3 paused school routines | — | active |
-| school-daily | `0 6,20 * * 1-5`, Manila | school mail/calendar freshness, morning digest, nightly family note draft | no-school day or empty next day | paused |
-| monthly-kids-development-note | `30 9 1 * *`, Manila | monthly kids development note | unless urgent | paused |
-| kids-mail-local-cleanup | `30 13 * * 0`, Manila | weekly cleanup of verified local mail copies | always, unless error | paused |
+| household-resume-jan3 | once `2027-01-03 09:00`, Manila | re-enables the 3 paused household routines | — | active |
+| household-daily | `0 6,20 * * 1-5`, Manila | mail/calendar freshness, morning digest, nightly note draft | empty next day | paused |
+| monthly-household-note | `30 9 1 * *`, Manila | monthly household note | unless urgent | paused |
+| household-mail-local-cleanup | `30 13 * * 0`, Manila | weekly cleanup of verified local mail copies | always, unless error | paused |
 
 ## Tools needed
 

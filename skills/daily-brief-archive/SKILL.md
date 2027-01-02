@@ -47,7 +47,7 @@ Vault: `<vault>`.
 
    The `## completed` section lists every done task from step 4, one line each, title from `row.title` (or the id when there is none). With no rows, write `none` under the heading. The `updates` and `went well` bullets use these rows as the finished work.
 
-   Keep it short, one fact per bullet. No contact details, no emails, no phone numbers, no kids' names beyond what calendar titles show. Job items stay as one link to `jobhunt/JOBBOARD.md`; never copy job details.
+   Keep it short, one fact per bullet. No contact details, no emails, no phone numbers, no family members' names beyond what calendar titles show. Job items stay as one link to `jobhunt/JOBBOARD.md`; never copy job details.
 6. Verify: read back the first line of `briefs/D-brief.md` and confirm the `# brief · D` heading is present.
 
 ## Rules
